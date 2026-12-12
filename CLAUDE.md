@@ -72,16 +72,18 @@ npm run verify        # Everything, in deploy order: data → unit → build →
 
 ## Before deploying
 
-Vercel deploys on push, so the gate is a `pre-push` hook. Enable it once per
-clone:
+Vercel deploys on push, so the gate is a `pre-push` hook. `npm install` turns
+it on (the `prepare` script, `scripts/enable-hooks.mjs`, sets
+`core.hooksPath .githooks`); the first time, also:
 
 ```bash
-git config core.hooksPath .githooks
-npx playwright install chromium   # first time only
+npx playwright install chromium
 ```
 
 It runs `npm run verify` (~5 min, mostly E2E across desktop and mobile).
-`git push --no-verify` skips it.
+`git push --no-verify` skips it. The same `verify` runs on GitHub Actions for
+every push and PR (`.github/workflows/verify.yml`), which catches pushes that
+skipped the hook.
 
 E2E covers what jsdom cannot see: list scrolling, hover on touch, avatars that
 actually load, and the read/unread wiring. Keep `test:e2e` pointed at
