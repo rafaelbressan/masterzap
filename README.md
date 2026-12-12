@@ -111,10 +111,18 @@ O projeto usa **Vitest** para testes unitários e **Playwright** para testes E2E
 
 ### Antes de subir
 
-A Vercel publica o site a cada push no `main`, então tudo passa pelo `npm run verify` (dados → testes unitários → build → E2E, uns 5 minutos):
+A Vercel publica o site a cada push no `main`, então tudo passa pelo `npm run verify`. Ele roda três etapas, nesta ordem, e para na primeira que falhar:
+
+| Etapa | Comando | O que pega |
+|---|---|---|
+| 1. Build | `npm run build` | Gera os dados (`split_data.py`, canal, export), compila o site (Vite) e pré-renderiza as páginas `/chat/<id>`. Falha se uma mensagem não cumpre o esquema de fonte e selo (ex.: `verificado` sem o PDF no repo), se um destaque cita um trecho que não existe mais na conversa, ou se um áudio aponta para um arquivo que não está em `public/audio/`. |
+| 2. Testes unitários | `npm run test` | Python (`tests/python/`: esquema das mensagens, importação dos documentos) e Vitest (`tests/unit/`: busca, dados, perfis, export, pré-render, roteamento e o resto da lógica, em jsdom). |
+| 3. E2E | `npm run test:e2e` | Playwright (`tests/e2e/`) num Chromium de verdade, em desktop e celular: lista de conversas, rolagem, busca, áudios, canal de voos, menus, tema, e as páginas pré-renderizadas. Pega o que o jsdom não vê. |
+
+Leva uns 8 minutos numa máquina boa e uns 15 no GitHub. Ele roda em dois lugares:
 
 - **Na sua máquina:** o `npm install` liga o hook `pre-push` (`.githooks/pre-push`), que roda o `verify` antes de cada push e cancela o push se algo falhar. Na primeira vez, instale o navegador dos testes: `npx playwright install chromium`. Em emergência, `git push --no-verify` pula o hook.
-- **No GitHub:** o workflow `verify` (`.github/workflows/verify.yml`) roda a mesma coisa em todo push no `main` e em todo PR. Se falhar, o relatório do Playwright fica nos artefatos da execução.
+- **No GitHub:** o workflow `verify` (`.github/workflows/verify.yml`) roda a mesma coisa em todo push no `main` e em todo PR. Se falhar, o relatório do Playwright fica nos artefatos da execução. A Vercel espera esse check (Deployment Checks) antes de pôr um push do `main` no ar: se ele falhar, o site continua na versão anterior.
 
 ## Roadmap
 

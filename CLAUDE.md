@@ -67,7 +67,7 @@ npm run test          # Run unit tests (Vitest)
 npm run test:watch    # Unit tests in watch mode
 npm run test:e2e      # E2E tests (Playwright; starts its own dev server)
 npm run test:coverage # Unit tests with coverage
-npm run verify        # Everything, in deploy order: data → unit → build → E2E
+npm run verify        # Everything, stops at the first failure: build (data + site + prerender) → unit (Python + Vitest) → E2E
 ```
 
 ## Before deploying
@@ -83,7 +83,10 @@ npx playwright install chromium
 It runs `npm run verify` (~5 min, mostly E2E across desktop and mobile).
 `git push --no-verify` skips it. The same `verify` runs on GitHub Actions for
 every push to main and every PR (`.github/workflows/verify.yml`), which catches pushes that
-skipped the hook.
+skipped the hook. Vercel's Deployment Checks wait for that job before a push to
+main goes on the production domain; a red run leaves the previous version up
+(Force Promote on the deployment page overrides it). README "Antes de subir"
+says what each step catches.
 
 E2E covers what jsdom cannot see: list scrolling, hover on touch, avatars that
 actually load, and the read/unread wiring. Keep `test:e2e` pointed at
