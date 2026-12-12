@@ -82,7 +82,7 @@ npx playwright install chromium
 
 It runs `npm run verify` (~5 min, mostly E2E across desktop and mobile).
 `git push --no-verify` skips it. The same `verify` runs on GitHub Actions for
-every push and PR (`.github/workflows/verify.yml`), which catches pushes that
+every push to main and every PR (`.github/workflows/verify.yml`), which catches pushes that
 skipped the hook.
 
 E2E covers what jsdom cannot see: list scrolling, hover on touch, avatars that

@@ -114,7 +114,7 @@ O projeto usa **Vitest** para testes unitários e **Playwright** para testes E2E
 A Vercel publica o site a cada push no `main`, então tudo passa pelo `npm run verify` (dados → testes unitários → build → E2E, uns 5 minutos):
 
 - **Na sua máquina:** o `npm install` liga o hook `pre-push` (`.githooks/pre-push`), que roda o `verify` antes de cada push e cancela o push se algo falhar. Na primeira vez, instale o navegador dos testes: `npx playwright install chromium`. Em emergência, `git push --no-verify` pula o hook.
-- **No GitHub:** o workflow `verify` (`.github/workflows/verify.yml`) roda a mesma coisa em todo push e PR. Se falhar, o relatório do Playwright fica nos artefatos da execução.
+- **No GitHub:** o workflow `verify` (`.github/workflows/verify.yml`) roda a mesma coisa em todo push no `main` e em todo PR. Se falhar, o relatório do Playwright fica nos artefatos da execução.
 
 ## Roadmap
 

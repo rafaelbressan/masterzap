@@ -4,8 +4,11 @@
 # this job before putting a build on the production domain.
 name: verify
 
+# main on push (what goes live); every other branch through its PR, so a
+# branch with an open PR is not checked twice.
 on:
   push:
+    branches: [main]
   pull_request:
 
 permissions:
@@ -17,7 +20,9 @@ concurrency:
 
 jobs:
   verify:
-    runs-on: ubuntu-latest
+    # Pinned: ubuntu-latest is 26.04, which Playwright 1.58 cannot install
+    # Chromium on. Move up together with @playwright/test.
+    runs-on: ubuntu-24.04
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
