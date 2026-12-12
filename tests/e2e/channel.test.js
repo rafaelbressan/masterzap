@@ -67,8 +67,11 @@ test('on a phone: the tab, the channel, and the details in a sheet', async ({ pa
   await expect(sheet.locator('.flight-viewer-details')).toBeHidden();
   await sheet.locator('.flight-viewer-summary').click();
   await expect(sheet.locator('.flight-viewer-details')).toBeVisible();
-  // The route stays in sight above the open sheet.
-  const pin = await page.locator('.flight-viewer .flight-map-pin').boundingBox();
+  // The route stays in sight above the open sheet. The map draws after its
+  // geometry loads, so wait for the pin before measuring it.
+  const pinEl = page.locator('.flight-viewer .flight-map-pin');
+  await expect(pinEl).toBeVisible();
+  const pin = await pinEl.boundingBox();
   const top = (await sheet.boundingBox()).y;
   expect(pin.y + pin.height).toBeLessThan(top);
   expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(390);
