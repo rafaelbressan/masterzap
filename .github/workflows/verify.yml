@@ -1,0 +1,54 @@
+# Runs the same gate as the pre-push hook (`npm run verify`) on GitHub, so a
+# push that skipped the hook (another clone, --no-verify, the web editor) is
+# still checked. Vercel deploys on push; its Deployment Checks can wait for
+# this job before putting a build on the production domain.
+name: verify
+
+# main on push (what goes live); every other branch through its PR, so a
+# branch with an open PR is not checked twice.
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: verify-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  verify:
+    # Pinned: ubuntu-latest is 26.04, which Playwright 1.58 cannot install
+    # Chromium on. Move up together with @playwright/test.
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - run: npm ci
+
+      - name: Playwright browser
+        run: npx playwright install --with-deps chromium
+
+      - run: npm run verify
+        env:
+          CI: true
+
+      - name: Playwright report
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: playwright-report
+          path: playwright-report/
+          retention-days: 7

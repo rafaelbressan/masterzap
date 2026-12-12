@@ -15,7 +15,8 @@
     "test:watch": "vitest",
     "test:coverage": "vitest run --coverage",
     "test:e2e": "playwright test --config tests/e2e/playwright.config.js",
-    "verify": "npm run build && npm run test && npm run test:e2e"
+    "verify": "npm run build && npm run test && npm run test:e2e",
+    "prepare": "node scripts/enable-hooks.mjs"
   },
   "devDependencies": {
     "@playwright/test": "^1.50.0",
