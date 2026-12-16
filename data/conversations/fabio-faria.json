@@ -8,17 +8,34 @@
     "phone": "556199910111",
     "date_range": {
       "start": "2023-10-24",
-      "end": "2024-08-26"
+      "end": "2024-10"
     },
-    "total_messages": 217,
-    "source": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF",
-    "source_id": "ipj-a-3298613-2026",
-    "verification": "verificado",
-    "note": "Trechos citados no relatório policial — a conversa completa não consta do documento. Há também mensagens de outras fontes, acrescentadas depois; cada uma diz de onde veio."
+    "total_messages": 314,
+    "sources": [
+      "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF",
+      "Relatório da PF citado pela piauí em 10–11/09/2026",
+      "UOL — Natália Portinari, 13/11/2026 — relatório rejeitado pela cúpula da PF (https://noticias.uol.com.br/colunas/natalia-portinari/2026/11/13/relatorio-rejeitado-por-cupula-da-pf-cita-suspeita-de-moraes-antecipar-voto.htm)",
+      "piauí — reportagem sobre o relatório da PF (Toffoli, Arleen, Alcídia): https://piaui.uol.com.br/web/toffoli-relatorio-pf-vorcaro-paraiso-fiscal",
+      "piauí — infográfico 'O WhatsApp de Vorcaro' (bloco 'Fábio Faria')",
+      "Diário de Pernambuco, 11/09/2026 — 'Paraíso fiscal: PF suspeita de repasses de 35 milhões entre Vorcaro e Toffoli' (https://www.diariodepernambuco.com.br/politica/2026/09/11723643-paraiso-fiscal-pf-suspeita-de-repasses-de-35-milhoes-entre-vorcaro-e-toffoli.html) — destinatário das mensagens 'Matou a gente' / 'Comecei a suar'",
+      "Jovem Pan — Raízen (ARE 1312127) concluído em 16/09/2024 (https://jovempan.com.br/politica/vorcaro-se-reuniu-com-gilmar-mendes-para-pedir-voto-em-causa-bilionaria-diz-jornal/)",
+      "Metrópoles — julgamento da Alcídia concluído em 01/10/2024 (https://www.metropoles.com/colunas/andreza-matais/celular-de-vorcaro-cita-r-500-mil-para-filho-de-nunes-marques-veja-prints)",
+      "Captura de tela anexada pelo usuário — WhatsApp Chat - Fábio Faria (28/03/2024)",
+      "Capturas de tela do usuário — 09/02/2024 (imagem 3) e 28/03/2024 (imagens 1 e 2)",
+      "Reportagem colada pelo usuário em 23/11/2026 — mensagens de 16/07/2024 (influenciador / casa em Orlando); veículo não identificado",
+      "UOL — coluna Fábio Serapião, 29/09/2026 (https://noticias.uol.com.br/colunas/fabio-serapiao/2026/09/29/vorcaro-e-ex-ministro-de-bolsonaro-tentaram-conter-crise-de-moraes-e-musk.htm)",
+      "Captura de tela do usuário (07/04/2024) — WhatsApp Chat - Fábio Faria",
+      "Captura de tela do usuário (07/04/2024, 2ª captura) — WhatsApp Chat - Fábio Faria",
+      "Reportagem fornecida pelo usuário em 26/11/2026 — mensagens de mar/2024 ('Turma não tá de brincadeira pqp') e set/2024 ('Me ligou maluco' … 'Fui pra cima do André com tudo'); veículo não identificado",
+      "Mensagem fornecida pelo usuário em 26/11/2026 — 28/03/2024 10:20:41 ('Ou no banco'); fonte original não identificada",
+      "Reportagem colada pelo usuário em 15/12/2026 — mensagens extraídas pela PF do celular de Vorcaro (conversa com Fábio Faria sobre a revista piauí: 'Seria legal a Vivi assinar', 'Não sei se o Alexandre autorizaria', 'o que merece é um aperto do Alexandre'); veículo não identificado",
+      "Capturas de tela do usuário — WhatsApp Chat - Fábio Faria (03/10/2024, 13:32–14:41, -03:00): 3 imagens"
+    ],
+    "note": "Trechos citados em relatório policial e reportagens — a conversa completa não consta dos documentos. Mensagens de 24–31/10/2023 e de 09–19/02/2024 não têm horário publicado. Paráfrases da reportagem ([teor: ...]) foram removidas; restam apenas mensagens literais. Atualização de 15/11/2026: acrescentadas 27 mensagens literais da reportagem e do infográfico da piauí (nov/2023, 29/03/2024, abr/2024, jun/2024, 14/08/2024, 26/08/2024 e set/2024); ids renumerados e as novas trazem o campo 'notes'. Datas parciais ('2023-11', '2024-04', '2024-06', '2024-09') têm timestamp e time nulos; as de 13/11 e 15/11/2023 têm data inferida pela ordem da reportagem. Os ids 'Matou a gente.', 'Comecei a suar.', 'Pqp.' não têm data na reportagem; o mês 2024-09 é estimativa baseada em fontes externas (ver notes) e ficaram no fim do arquivo. As mensagens de 23/07/2024 mantêm os caracteres '?' da captura original. Atualização de 20/11/2026: acrescentadas 8 mensagens literais de 28/03/2024 (captura de tela do WhatsApp, com horário e fuso); ids renumerados. Atualização de 20/11/2026 (2ª rodada): corrigidas e expandidas mensagens de 09/02/2024 (encaminhadas DV, chamadas, 'Qual?', chamada 02:36, imagem+ADC 81, Ok — conforme capturas IPJ-A 576/2026 e imagem 3 do usuário); acrescentadas 13 mensagens de 28/03/2024 (imagens 1 e 2 do usuário); ids renumerados sequencialmente; index atualizado. Atualização de 23/11/2026: acrescentadas 2 mensagens literais de 16/07/2024 (Vorcaro: 'bolsominion'/casa em Orlando; Faria: 'Tem que meter ele no bolo'), sem horário, posicionadas antes das mensagens com horário do mesmo dia; a pergunta de Faria ('de quem se tratava') é paráfrase e foi omitida; ids renumerados. Atualização de 24/11/2026: acrescentadas 9 mensagens literais de 07/04/2024 (captura de tela do WhatsApp, com horário e sem fuso: rascunho em inglês dirigido a 'Elon' e a troca com Vorcaro, 13:05–13:25), posicionadas entre 06/04 e 17/04; ids renumerados sequencialmente; index atualizado. Atualização de 24/11/2026 (2ª rodada): acrescentadas 16 mensagens — 8 de 06/04/2024 (≈20h, da coluna de Fábio Serapião/UOL de 29/09/2026: respostas de Faria 'Claro né'…'Pediu pra eu falar c ele', 'Vc unico (sic)', 'Pra resolver isso', trecho parcial '1 bi'/'EUA pode falar tudo' e 'É mas tem que mostrar outro lado pro Elon', esta de Vorcaro, conforme a matéria) e 8 de 07/04/2024 (2ª captura do WhatsApp, 13:25–15:09, incluindo a versão revisada do texto a Elon às 13:38); paráfrases da matéria omitidas; ids renumerados sequencialmente; index atualizado. Atualização de 26/11/2026: acrescentadas 8 mensagens literais fornecidas pelo usuário — 1 de 28/03/2024 às 10:20:41 (Faria: 'Ou no banco'), posicionada após a das 10:20:04; 1 de março de 2024 sem dia nem horário (Vorcaro: 'Turma não tá de brincadeira pqp'), com data parcial '2024-03', posicionada no início do bloco de março; e 6 de setembro de 2024 sem dia nem horário (Faria: 'Me ligou maluco' … 'Fui pra cima do André com tudo'), com data parcial '2024-09', posicionadas no fim do arquivo, após as três mensagens de 2024-09 já existentes, na ordem fornecida (ordem relativa entre os dois grupos desconhecida). Veículo das reportagens não identificado. Ids renumerados sequencialmente; index atualizado. Atualização de 15/12/2026: acrescentadas 3 mensagens literais de Faria (ids 285–287) da reportagem sobre as mensagens extraídas pela PF do celular de Vorcaro ('Seria legal a Vivi assinar'; 'Não sei se o Alexandre autorizaria'; trecho parcial '... o que merece é um aperto do Alexandre ... o recado pro Itaú'). A reportagem não informa data nem horário: timestamp e time ficam nulos, date recebe 'sem-data' e timestamp_unknown é true, sem data inventada ou inferida; as mensagens ficam no fim do arquivo, em bloco próprio no index com date 'sem-data'. Paráfrases omitidas; ids anteriores inalterados; index e total_messages atualizados. Atualização de 16/12/2026: acrescentadas 27 mensagens literais de 03/10/2024 (3 capturas de tela, com horário e fuso -03:00, 13:32:31–14:41:52) e datadas as ids 285-286 ('Seria legal a Vivi assinar', 'Não sei se o Alexandre autorizaria'), antes 'sem-data'; o trecho parcial da antiga id 287 passou a 03/10/2024 com data inferida e horário desconhecido. Bloco de 03/10/2024 = ids 285-314, posicionado após 2024-09. A primeira bolha da imagem 2 (13:32:31, DV, conteúdo cortado) não foi transcrita. Ids anteriores inalterados; index e total_messages atualizados."
   },
   "messages": [
     {
-      "id": 152,
+      "id": 1,
       "timestamp": null,
       "date": "2023-10-24",
       "time": null,
@@ -28,11 +45,10 @@
       "is_edited": false,
       "attachment": null,
       "urls": [],
-      "source_id": "fork-fabio-faria-relatorio-da-pf-citado-pela-piaui-em",
-      "verification": "imprensa"
+      "source_ref": "Relatório da PF citado pela piauí em 10–11/09/2026 (Halloween — Madame Satã)"
     },
     {
-      "id": 153,
+      "id": 2,
       "timestamp": null,
       "date": "2023-10-24",
       "time": null,
@@ -42,11 +58,10 @@
       "is_edited": false,
       "attachment": null,
       "urls": [],
-      "source_id": "fork-fabio-faria-relatorio-da-pf-citado-pela-piaui-em",
-      "verification": "imprensa"
+      "source_ref": "Relatório da PF citado pela piauí em 10–11/09/2026 (Halloween — Madame Satã)"
     },
     {
-      "id": 154,
+      "id": 3,
       "timestamp": null,
       "date": "2023-10-24",
       "time": null,
@@ -56,11 +71,10 @@
       "is_edited": false,
       "attachment": null,
       "urls": [],
-      "source_id": "fork-fabio-faria-relatorio-da-pf-citado-pela-piaui-em",
-      "verification": "imprensa"
+      "source_ref": "Relatório da PF citado pela piauí em 10–11/09/2026 (Halloween — Madame Satã)"
     },
     {
-      "id": 155,
+      "id": 4,
       "timestamp": null,
       "date": "2023-10-25",
       "time": null,
@@ -70,11 +84,10 @@
       "is_edited": false,
       "attachment": null,
       "urls": [],
-      "source_id": "fork-fabio-faria-relatorio-da-pf-citado-pela-piaui-em",
-      "verification": "imprensa"
+      "source_ref": "Relatório da PF citado pela piauí em 10–11/09/2026 (Halloween — Madame Satã)"
     },
     {
-      "id": 156,
+      "id": 5,
       "timestamp": null,
       "date": "2023-10-25",
       "time": null,
@@ -84,11 +97,10 @@
       "is_edited": false,
       "attachment": null,
       "urls": [],
-      "source_id": "fork-fabio-faria-relatorio-da-pf-citado-pela-piaui-em",
-      "verification": "imprensa"
+      "source_ref": "Relatório da PF citado pela piauí em 10–11/09/2026 (Halloween — Madame Satã)"
     },
     {
-      "id": 157,
+      "id": 6,
       "timestamp": null,
       "date": "2023-10-25",
       "time": null,
@@ -98,11 +110,10 @@
       "is_edited": false,
       "attachment": null,
       "urls": [],
-      "source_id": "fork-fabio-faria-relatorio-da-pf-citado-pela-piaui-em",
-      "verification": "imprensa"
+      "source_ref": "Relatório da PF citado pela piauí em 10–11/09/2026 (Halloween — Madame Satã)"
     },
     {
-      "id": 158,
+      "id": 7,
       "timestamp": null,
       "date": "2023-10-25",
       "time": null,
@@ -112,11 +123,10 @@
       "is_edited": false,
       "attachment": null,
       "urls": [],
-      "source_id": "fork-fabio-faria-relatorio-da-pf-citado-pela-piaui-em",
-      "verification": "imprensa"
+      "source_ref": "Relatório da PF citado pela piauí em 10–11/09/2026 (Halloween — Madame Satã)"
     },
     {
-      "id": 159,
+      "id": 8,
       "timestamp": null,
       "date": "2023-10-25",
       "time": null,
@@ -126,11 +136,10 @@
       "is_edited": false,
       "attachment": null,
       "urls": [],
-      "source_id": "fork-fabio-faria-relatorio-da-pf-citado-pela-piaui-em",
-      "verification": "imprensa"
+      "source_ref": "Relatório da PF citado pela piauí em 10–11/09/2026 (Halloween — Madame Satã)"
     },
     {
-      "id": 160,
+      "id": 9,
       "timestamp": null,
       "date": "2023-10-25",
       "time": null,
@@ -140,11 +149,10 @@
       "is_edited": false,
       "attachment": null,
       "urls": [],
-      "source_id": "fork-fabio-faria-relatorio-da-pf-citado-pela-piaui-em",
-      "verification": "imprensa"
+      "source_ref": "Relatório da PF citado pela piauí em 10–11/09/2026 (Halloween — Madame Satã)"
     },
     {
-      "id": 161,
+      "id": 10,
       "timestamp": null,
       "date": "2023-10-25",
       "time": null,
@@ -154,11 +162,10 @@
       "is_edited": false,
       "attachment": null,
       "urls": [],
-      "source_id": "fork-fabio-faria-relatorio-da-pf-citado-pela-piaui-em",
-      "verification": "imprensa"
+      "source_ref": "Relatório da PF citado pela piauí em 10–11/09/2026 (Halloween — Madame Satã)"
     },
     {
-      "id": 162,
+      "id": 11,
       "timestamp": null,
       "date": "2023-10-25",
       "time": null,
@@ -168,11 +175,10 @@
       "is_edited": false,
       "attachment": null,
       "urls": [],
-      "source_id": "fork-fabio-faria-relatorio-da-pf-citado-pela-piaui-em",
-      "verification": "imprensa"
+      "source_ref": "Relatório da PF citado pela piauí em 10–11/09/2026 (Halloween — Madame Satã)"
     },
     {
-      "id": 163,
+      "id": 12,
       "timestamp": null,
       "date": "2023-10-25",
       "time": null,
@@ -182,11 +188,10 @@
       "is_edited": false,
       "attachment": null,
       "urls": [],
-      "source_id": "fork-fabio-faria-relatorio-da-pf-citado-pela-piaui-em",
-      "verification": "imprensa"
+      "source_ref": "Relatório da PF citado pela piauí em 10–11/09/2026 (Halloween — Madame Satã)"
     },
     {
-      "id": 164,
+      "id": 13,
       "timestamp": null,
       "date": "2023-10-25",
       "time": null,
@@ -196,11 +201,10 @@
       "is_edited": false,
       "attachment": null,
       "urls": [],
-      "source_id": "fork-fabio-faria-relatorio-da-pf-citado-pela-piaui-em",
-      "verification": "imprensa"
+      "source_ref": "Relatório da PF citado pela piauí em 10–11/09/2026 (Halloween — Madame Satã)"
     },
     {
-      "id": 165,
+      "id": 14,
       "timestamp": null,
       "date": "2023-10-25",
       "time": null,
@@ -210,11 +214,10 @@
       "is_edited": false,
       "attachment": null,
       "urls": [],
-      "source_id": "fork-fabio-faria-relatorio-da-pf-citado-pela-piaui-em",
-      "verification": "imprensa"
+      "source_ref": "Relatório da PF citado pela piauí em 10–11/09/2026 (Halloween — Madame Satã)"
     },
     {
-      "id": 166,
+      "id": 15,
       "timestamp": null,
       "date": "2023-10-25",
       "time": null,
@@ -224,11 +227,10 @@
       "is_edited": false,
       "attachment": null,
       "urls": [],
-      "source_id": "fork-fabio-faria-relatorio-da-pf-citado-pela-piaui-em",
-      "verification": "imprensa"
+      "source_ref": "Relatório da PF citado pela piauí em 10–11/09/2026 (Halloween — Madame Satã)"
     },
     {
-      "id": 167,
+      "id": 16,
       "timestamp": null,
       "date": "2023-10-25",
       "time": null,
@@ -238,11 +240,10 @@
       "is_edited": false,
       "attachment": null,
       "urls": [],
-      "source_id": "fork-fabio-faria-relatorio-da-pf-citado-pela-piaui-em",
-      "verification": "imprensa"
+      "source_ref": "Relatório da PF citado pela piauí em 10–11/09/2026 (Halloween — Madame Satã)"
     },
     {
-      "id": 168,
+      "id": 17,
       "timestamp": null,
       "date": "2023-10-25",
       "time": null,
@@ -252,11 +253,10 @@
       "is_edited": false,
       "attachment": null,
       "urls": [],
-      "source_id": "fork-fabio-faria-relatorio-da-pf-citado-pela-piaui-em",
-      "verification": "imprensa"
+      "source_ref": "Relatório da PF citado pela piauí em 10–11/09/2026 (Halloween — Madame Satã)"
     },
     {
-      "id": 169,
+      "id": 18,
       "timestamp": null,
       "date": "2023-10-25",
       "time": null,
@@ -266,11 +266,10 @@
       "is_edited": false,
       "attachment": null,
       "urls": [],
-      "source_id": "fork-fabio-faria-relatorio-da-pf-citado-pela-piaui-em",
-      "verification": "imprensa"
+      "source_ref": "Relatório da PF citado pela piauí em 10–11/09/2026 (Halloween — Madame Satã)"
     },
     {
-      "id": 170,
+      "id": 19,
       "timestamp": null,
       "date": "2023-10-25",
       "time": null,
@@ -280,11 +279,10 @@
       "is_edited": false,
       "attachment": null,
       "urls": [],
-      "source_id": "fork-fabio-faria-relatorio-da-pf-citado-pela-piaui-em",
-      "verification": "imprensa"
+      "source_ref": "Relatório da PF citado pela piauí em 10–11/09/2026 (Halloween — Madame Satã)"
     },
     {
-      "id": 171,
+      "id": 20,
       "timestamp": null,
       "date": "2023-10-25",
       "time": null,
@@ -294,11 +292,10 @@
       "is_edited": false,
       "attachment": null,
       "urls": [],
-      "source_id": "fork-fabio-faria-relatorio-da-pf-citado-pela-piaui-em",
-      "verification": "imprensa"
+      "source_ref": "Relatório da PF citado pela piauí em 10–11/09/2026 (Halloween — Madame Satã)"
     },
     {
-      "id": 172,
+      "id": 21,
       "timestamp": null,
       "date": "2023-10-31",
       "time": null,
@@ -308,11 +305,10 @@
       "is_edited": false,
       "attachment": null,
       "urls": [],
-      "source_id": "fork-fabio-faria-relatorio-da-pf-citado-pela-piaui-em",
-      "verification": "imprensa"
+      "source_ref": "Relatório da PF citado pela piauí em 10–11/09/2026 (Halloween — Madame Satã)"
     },
     {
-      "id": 173,
+      "id": 22,
       "timestamp": null,
       "date": "2023-11",
       "time": null,
@@ -322,13 +318,13 @@
       "is_edited": false,
       "attachment": null,
       "urls": [],
-      "note": "Data exata não informada. Segundo a matéria, Faria sugeriu a casa de Vorcaro para o encontro com Toffoli que, para a PF, ocorreu em 14/11/2023. Data parcial; posição pela ordem da matéria.",
-      "source_id": "fork-fabio-faria-piaui-reportagem-sobre-o-relatorio-da-pf",
-      "verification": "imprensa",
-      "date_precision": "month"
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "piauí — reportagem sobre o relatório da PF (Toffoli, Arleen, Alcídia) — https://piaui.uol.com.br/web/toffoli-relatorio-pf-vorcaro-paraiso-fiscal",
+      "notes": "Data exata não informada. Segundo a matéria, Faria sugeriu a casa de Vorcaro para o encontro com Toffoli que, para a PF, ocorreu em 14/11/2023. Data parcial; posição pela ordem da matéria."
     },
     {
-      "id": 174,
+      "id": 23,
       "timestamp": null,
       "date": "2023-11",
       "time": null,
@@ -338,13 +334,13 @@
       "is_edited": false,
       "attachment": null,
       "urls": [],
-      "note": "Resposta de Vorcaro, que concordou com a casa e definiu o formato. Data exata não informada.",
-      "source_id": "fork-fabio-faria-piaui-reportagem-sobre-o-relatorio-da-pf",
-      "verification": "imprensa",
-      "date_precision": "month"
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "piauí — reportagem sobre o relatório da PF (Toffoli, Arleen, Alcídia) — https://piaui.uol.com.br/web/toffoli-relatorio-pf-vorcaro-paraiso-fiscal",
+      "notes": "Resposta de Vorcaro, que concordou com a casa e definiu o formato. Data exata não informada."
     },
     {
-      "id": 175,
+      "id": 24,
       "timestamp": null,
       "date": "2023-11-13",
       "time": null,
@@ -354,12 +350,13 @@
       "is_edited": false,
       "attachment": null,
       "urls": [],
-      "note": "Data inferida: a matéria diz que Faria 'fechou' na véspera do encontro de 14/11/2023. Horário não informado.",
-      "source_id": "fork-fabio-faria-piaui-reportagem-sobre-o-relatorio-da-pf",
-      "verification": "imprensa"
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "piauí — reportagem sobre o relatório da PF (Toffoli, Arleen, Alcídia) — https://piaui.uol.com.br/web/toffoli-relatorio-pf-vorcaro-paraiso-fiscal",
+      "notes": "Data inferida: a matéria diz que Faria 'fechou' na véspera do encontro de 14/11/2023. Horário não informado."
     },
     {
-      "id": 176,
+      "id": 25,
       "timestamp": null,
       "date": "2023-11-13",
       "time": null,
@@ -369,12 +366,13 @@
       "is_edited": false,
       "attachment": null,
       "urls": [],
-      "note": "Data inferida, como na mensagem anterior.",
-      "source_id": "fork-fabio-faria-piaui-reportagem-sobre-o-relatorio-da-pf",
-      "verification": "imprensa"
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "piauí — reportagem sobre o relatório da PF (Toffoli, Arleen, Alcídia) — https://piaui.uol.com.br/web/toffoli-relatorio-pf-vorcaro-paraiso-fiscal",
+      "notes": "Data inferida, como na mensagem anterior."
     },
     {
-      "id": 177,
+      "id": 26,
       "timestamp": null,
       "date": "2023-11-13",
       "time": null,
@@ -384,12 +382,13 @@
       "is_edited": false,
       "attachment": null,
       "urls": [],
-      "note": "Data inferida, como nas mensagens anteriores.",
-      "source_id": "fork-fabio-faria-piaui-reportagem-sobre-o-relatorio-da-pf",
-      "verification": "imprensa"
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "piauí — reportagem sobre o relatório da PF (Toffoli, Arleen, Alcídia) — https://piaui.uol.com.br/web/toffoli-relatorio-pf-vorcaro-paraiso-fiscal",
+      "notes": "Data inferida, como nas mensagens anteriores."
     },
     {
-      "id": 178,
+      "id": 27,
       "timestamp": null,
       "date": "2023-11-15",
       "time": null,
@@ -399,12 +398,13 @@
       "is_edited": false,
       "attachment": null,
       "urls": [],
-      "note": "Data inferida: a matéria diz que o segundo encontro foi 'no dia seguinte' ao de 14/11/2023 e que o convite partiu do ministro. Vorcaro escreve a Faria.",
-      "source_id": "fork-fabio-faria-piaui-reportagem-sobre-o-relatorio-da-pf",
-      "verification": "imprensa"
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "piauí — reportagem sobre o relatório da PF (Toffoli, Arleen, Alcídia) — https://piaui.uol.com.br/web/toffoli-relatorio-pf-vorcaro-paraiso-fiscal",
+      "notes": "Data inferida: a matéria diz que o segundo encontro foi 'no dia seguinte' ao de 14/11/2023 e que o convite partiu do ministro. Vorcaro escreve a Faria."
     },
     {
-      "id": 179,
+      "id": 28,
       "timestamp": null,
       "date": "2023-11-15",
       "time": null,
@@ -414,12 +414,13 @@
       "is_edited": false,
       "attachment": null,
       "urls": [],
-      "note": "Faria responde com o roteiro do dia. Data inferida, como na mensagem anterior.",
-      "source_id": "fork-fabio-faria-piaui-reportagem-sobre-o-relatorio-da-pf",
-      "verification": "imprensa"
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "piauí — reportagem sobre o relatório da PF (Toffoli, Arleen, Alcídia) — https://piaui.uol.com.br/web/toffoli-relatorio-pf-vorcaro-paraiso-fiscal",
+      "notes": "Faria responde com o roteiro do dia. Data inferida, como na mensagem anterior."
     },
     {
-      "id": 180,
+      "id": 29,
       "timestamp": null,
       "date": "2023-11-15",
       "time": null,
@@ -429,12 +430,13 @@
       "is_edited": false,
       "attachment": null,
       "urls": [],
-      "note": "Data inferida, como na mensagem anterior.",
-      "source_id": "fork-fabio-faria-piaui-reportagem-sobre-o-relatorio-da-pf",
-      "verification": "imprensa"
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "piauí — reportagem sobre o relatório da PF (Toffoli, Arleen, Alcídia) — https://piaui.uol.com.br/web/toffoli-relatorio-pf-vorcaro-paraiso-fiscal",
+      "notes": "Data inferida, como na mensagem anterior."
     },
     {
-      "id": 181,
+      "id": 30,
       "timestamp": null,
       "date": "2023-11-15",
       "time": null,
@@ -444,12 +446,13 @@
       "is_edited": false,
       "attachment": null,
       "urls": [],
-      "note": "Segundo a matéria, enviada à tarde. Data inferida.",
-      "source_id": "fork-fabio-faria-piaui-reportagem-sobre-o-relatorio-da-pf",
-      "verification": "imprensa"
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "piauí — reportagem sobre o relatório da PF (Toffoli, Arleen, Alcídia) — https://piaui.uol.com.br/web/toffoli-relatorio-pf-vorcaro-paraiso-fiscal",
+      "notes": "Segundo a matéria, enviada à tarde. Data inferida."
     },
     {
-      "id": 182,
+      "id": 31,
       "timestamp": null,
       "date": "2023-11-15",
       "time": null,
@@ -459,12 +462,13 @@
       "is_edited": false,
       "attachment": null,
       "urls": [],
-      "note": "Data inferida, como na mensagem anterior.",
-      "source_id": "fork-fabio-faria-piaui-reportagem-sobre-o-relatorio-da-pf",
-      "verification": "imprensa"
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "piauí — reportagem sobre o relatório da PF (Toffoli, Arleen, Alcídia) — https://piaui.uol.com.br/web/toffoli-relatorio-pf-vorcaro-paraiso-fiscal",
+      "notes": "Data inferida, como na mensagem anterior."
     },
     {
-      "id": 1,
+      "id": 32,
       "timestamp": "2023-12-21T09:33:55",
       "date": "2023-12-21",
       "time": "09:33:55",
@@ -475,10 +479,13 @@
       "attachment": null,
       "urls": [],
       "source_page": 19,
-      "source_figure": 14
+      "source_figure": 14,
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 2,
+      "id": 33,
       "timestamp": "2023-12-21T09:55:27",
       "date": "2023-12-21",
       "time": "09:55:27",
@@ -488,12 +495,14 @@
       "is_edited": false,
       "attachment": null,
       "urls": [],
-      "forwarded": true,
       "source_page": 19,
-      "source_figure": 14
+      "source_figure": 14,
+      "forwarded": true,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 3,
+      "id": 34,
       "timestamp": "2023-12-21T10:42:02",
       "date": "2023-12-21",
       "time": "10:42:02",
@@ -504,10 +513,13 @@
       "attachment": null,
       "urls": [],
       "source_page": 19,
-      "source_figure": 14
+      "source_figure": 14,
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 4,
+      "id": 35,
       "timestamp": "2023-12-21T10:42:07",
       "date": "2023-12-21",
       "time": "10:42:07",
@@ -518,10 +530,13 @@
       "attachment": null,
       "urls": [],
       "source_page": 19,
-      "source_figure": 14
+      "source_figure": 14,
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 5,
+      "id": 36,
       "timestamp": "2023-12-21T10:44:52",
       "date": "2023-12-21",
       "time": "10:44:52",
@@ -531,12 +546,14 @@
       "is_edited": false,
       "attachment": null,
       "urls": [],
-      "forwarded": true,
       "source_page": 19,
-      "source_figure": 14
+      "source_figure": 14,
+      "forwarded": true,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 6,
+      "id": 37,
       "timestamp": "2023-12-21T10:45:43",
       "date": "2023-12-21",
       "time": "10:45:43",
@@ -547,10 +564,13 @@
       "attachment": null,
       "urls": [],
       "source_page": 19,
-      "source_figure": 14
+      "source_figure": 14,
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 7,
+      "id": 38,
       "timestamp": "2023-12-21T16:12:08",
       "date": "2023-12-21",
       "time": "16:12:08",
@@ -562,10 +582,12 @@
       "urls": [],
       "source_page": 21,
       "source_figure": 17,
-      "duration": "00:50"
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 8,
+      "id": 39,
       "timestamp": "2023-12-21T16:57:32",
       "date": "2023-12-21",
       "time": "16:57:32",
@@ -576,10 +598,13 @@
       "attachment": null,
       "urls": [],
       "source_page": 21,
-      "source_figure": 17
+      "source_figure": 17,
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 9,
+      "id": 40,
       "timestamp": "2023-12-21T16:57:34",
       "date": "2023-12-21",
       "time": "16:57:34",
@@ -590,10 +615,13 @@
       "attachment": null,
       "urls": [],
       "source_page": 21,
-      "source_figure": 17
+      "source_figure": 17,
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 10,
+      "id": 41,
       "timestamp": "2023-12-21T18:57:48",
       "date": "2023-12-21",
       "time": "18:57:48",
@@ -603,12 +631,14 @@
       "is_edited": false,
       "attachment": null,
       "urls": [],
-      "forwarded": true,
       "source_page": 21,
-      "source_figure": 17
+      "source_figure": 17,
+      "forwarded": true,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 11,
+      "id": 42,
       "timestamp": "2023-12-21T18:57:55",
       "date": "2023-12-21",
       "time": "18:57:55",
@@ -619,10 +649,13 @@
       "attachment": null,
       "urls": [],
       "source_page": 21,
-      "source_figure": 17
+      "source_figure": 17,
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 12,
+      "id": 43,
       "timestamp": "2023-12-26T10:21:04",
       "date": "2023-12-26",
       "time": "10:21:04",
@@ -633,10 +666,13 @@
       "attachment": null,
       "urls": [],
       "source_page": 22,
-      "source_figure": 18
+      "source_figure": 18,
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 13,
+      "id": 44,
       "timestamp": "2023-12-26T10:21:07",
       "date": "2023-12-26",
       "time": "10:21:07",
@@ -647,10 +683,13 @@
       "attachment": null,
       "urls": [],
       "source_page": 22,
-      "source_figure": 18
+      "source_figure": 18,
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 14,
+      "id": 45,
       "timestamp": "2023-12-26T10:24:52",
       "date": "2023-12-26",
       "time": "10:24:52",
@@ -661,10 +700,13 @@
       "attachment": null,
       "urls": [],
       "source_page": 22,
-      "source_figure": 18
+      "source_figure": 18,
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 15,
+      "id": 46,
       "timestamp": "2023-12-26T10:24:53",
       "date": "2023-12-26",
       "time": "10:24:53",
@@ -675,10 +717,13 @@
       "attachment": null,
       "urls": [],
       "source_page": 22,
-      "source_figure": 18
+      "source_figure": 18,
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 16,
+      "id": 47,
       "timestamp": "2023-12-26T10:24:55",
       "date": "2023-12-26",
       "time": "10:24:55",
@@ -689,10 +734,13 @@
       "attachment": null,
       "urls": [],
       "source_page": 22,
-      "source_figure": 18
+      "source_figure": 18,
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 17,
+      "id": 48,
       "timestamp": "2023-12-26T10:33:16",
       "date": "2023-12-26",
       "time": "10:33:16",
@@ -703,10 +751,13 @@
       "attachment": null,
       "urls": [],
       "source_page": 22,
-      "source_figure": 18
+      "source_figure": 18,
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 18,
+      "id": 49,
       "timestamp": "2023-12-26T10:33:18",
       "date": "2023-12-26",
       "time": "10:33:18",
@@ -717,10 +768,13 @@
       "attachment": null,
       "urls": [],
       "source_page": 22,
-      "source_figure": 18
+      "source_figure": 18,
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 19,
+      "id": 50,
       "timestamp": "2023-12-26T11:43:45",
       "date": "2023-12-26",
       "time": "11:43:45",
@@ -731,10 +785,13 @@
       "attachment": null,
       "urls": [],
       "source_page": 23,
-      "source_figure": 19
+      "source_figure": 19,
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 20,
+      "id": 51,
       "timestamp": "2023-12-27T19:41:25",
       "date": "2023-12-27",
       "time": "19:41:25",
@@ -744,12 +801,14 @@
       "is_edited": false,
       "attachment": null,
       "urls": [],
-      "forwarded": true,
       "source_page": 24,
-      "source_figure": 20
+      "source_figure": 20,
+      "forwarded": true,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 21,
+      "id": 52,
       "timestamp": "2023-12-27T19:41:28",
       "date": "2023-12-27",
       "time": "19:41:28",
@@ -760,10 +819,13 @@
       "attachment": null,
       "urls": [],
       "source_page": 24,
-      "source_figure": 20
+      "source_figure": 20,
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 22,
+      "id": 53,
       "timestamp": "2023-12-27T19:41:44",
       "date": "2023-12-27",
       "time": "19:41:44",
@@ -774,10 +836,13 @@
       "attachment": null,
       "urls": [],
       "source_page": 24,
-      "source_figure": 20
+      "source_figure": 20,
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 23,
+      "id": 54,
       "timestamp": "2023-12-27T19:46:36",
       "date": "2023-12-27",
       "time": "19:46:36",
@@ -788,10 +853,13 @@
       "attachment": null,
       "urls": [],
       "source_page": 24,
-      "source_figure": 20
+      "source_figure": 20,
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 24,
+      "id": 55,
       "timestamp": "2023-12-27T19:47:11",
       "date": "2023-12-27",
       "time": "19:47:11",
@@ -802,10 +870,13 @@
       "attachment": null,
       "urls": [],
       "source_page": 24,
-      "source_figure": 20
+      "source_figure": 20,
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 25,
+      "id": 56,
       "timestamp": "2023-12-27T19:47:24",
       "date": "2023-12-27",
       "time": "19:47:24",
@@ -816,10 +887,13 @@
       "attachment": null,
       "urls": [],
       "source_page": 24,
-      "source_figure": 20
+      "source_figure": 20,
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 26,
+      "id": 57,
       "timestamp": "2023-12-27T19:47:36",
       "date": "2023-12-27",
       "time": "19:47:36",
@@ -829,12 +903,14 @@
       "is_edited": false,
       "attachment": null,
       "urls": [],
-      "forwarded": true,
       "source_page": 24,
-      "source_figure": 20
+      "source_figure": 20,
+      "forwarded": true,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 27,
+      "id": 58,
       "timestamp": "2023-12-27T19:49:06",
       "date": "2023-12-27",
       "time": "19:49:06",
@@ -844,26 +920,31 @@
       "is_edited": false,
       "attachment": null,
       "urls": [],
-      "forwarded": true,
       "source_page": 24,
-      "source_figure": 20
+      "source_figure": 20,
+      "forwarded": true,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 28,
+      "id": 59,
       "timestamp": "2023-12-27T20:54:08",
       "date": "2023-12-27",
       "time": "20:54:08",
       "sender": "DV",
-      "content": "[localização] Latitude: -22.781166076660156 / Longitude: -45.662689208984375 — Six Senses Botanique, Rua Elídio Gonçalves da Silva, 4000, Campos Do Jordao SP, 12460-000, Brazil",
+      "content": "[localização] Latitude: -22.781166076660156 / Longitude: -45.662689208984375 — Six Senses Botanique, Rua Elídio Gonçalves da Silva, 4000, Campos Do Jordão SP, 12460-000, Brazil",
       "type": "location",
       "is_edited": false,
       "attachment": null,
       "urls": [],
       "source_page": 24,
-      "source_figure": 20
+      "source_figure": 20,
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 29,
+      "id": 60,
       "timestamp": "2023-12-27T21:15:28",
       "date": "2023-12-27",
       "time": "21:15:28",
@@ -874,10 +955,13 @@
       "attachment": null,
       "urls": [],
       "source_page": 24,
-      "source_figure": 20
+      "source_figure": 20,
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 30,
+      "id": 61,
       "timestamp": "2023-12-27T22:38:37",
       "date": "2023-12-27",
       "time": "22:38:37",
@@ -888,10 +972,13 @@
       "attachment": null,
       "urls": [],
       "source_page": 24,
-      "source_figure": 20
+      "source_figure": 20,
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 31,
+      "id": 62,
       "timestamp": "2024-01-12T14:57:02",
       "date": "2024-01-12",
       "time": "14:57:02",
@@ -902,10 +989,13 @@
       "attachment": null,
       "urls": [],
       "source_page": 31,
-      "source_figure": 28
+      "source_figure": 28,
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 32,
+      "id": 63,
       "timestamp": "2024-01-15T17:38:24",
       "date": "2024-01-15",
       "time": "17:38:24",
@@ -916,10 +1006,13 @@
       "attachment": null,
       "urls": [],
       "source_page": 32,
-      "source_figure": 30
+      "source_figure": 30,
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 33,
+      "id": 64,
       "timestamp": "2024-01-15T17:40:26",
       "date": "2024-01-15",
       "time": "17:40:26",
@@ -930,10 +1023,13 @@
       "attachment": null,
       "urls": [],
       "source_page": 32,
-      "source_figure": 30
+      "source_figure": 30,
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 34,
+      "id": 65,
       "timestamp": "2024-01-15T17:40:29",
       "date": "2024-01-15",
       "time": "17:40:29",
@@ -944,10 +1040,13 @@
       "attachment": null,
       "urls": [],
       "source_page": 32,
-      "source_figure": 30
+      "source_figure": 30,
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 35,
+      "id": 66,
       "timestamp": "2024-01-15T17:40:37",
       "date": "2024-01-15",
       "time": "17:40:37",
@@ -958,10 +1057,13 @@
       "attachment": null,
       "urls": [],
       "source_page": 32,
-      "source_figure": 30
+      "source_figure": 30,
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 36,
+      "id": 67,
       "timestamp": "2024-01-15T17:44:04",
       "date": "2024-01-15",
       "time": "17:44:04",
@@ -972,10 +1074,13 @@
       "attachment": null,
       "urls": [],
       "source_page": 32,
-      "source_figure": 30
+      "source_figure": 30,
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 37,
+      "id": 68,
       "timestamp": "2024-01-15T17:44:09",
       "date": "2024-01-15",
       "time": "17:44:09",
@@ -986,10 +1091,13 @@
       "attachment": null,
       "urls": [],
       "source_page": 32,
-      "source_figure": 30
+      "source_figure": 30,
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 38,
+      "id": 69,
       "timestamp": "2024-01-17T20:47:09",
       "date": "2024-01-17",
       "time": "20:47:09",
@@ -1000,10 +1108,13 @@
       "attachment": null,
       "urls": [],
       "source_page": 33,
-      "source_figure": 33
+      "source_figure": 33,
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 39,
+      "id": 70,
       "timestamp": "2024-01-17T21:04:17",
       "date": "2024-01-17",
       "time": "21:04:17",
@@ -1014,10 +1125,13 @@
       "attachment": null,
       "urls": [],
       "source_page": 33,
-      "source_figure": 33
+      "source_figure": 33,
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 40,
+      "id": 71,
       "timestamp": "2024-01-23T07:04:54",
       "date": "2024-01-23",
       "time": "07:04:54",
@@ -1028,10 +1142,13 @@
       "attachment": null,
       "urls": [],
       "source_page": 35,
-      "source_figure": 35
+      "source_figure": 35,
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 41,
+      "id": 72,
       "timestamp": "2024-01-23T07:04:57",
       "date": "2024-01-23",
       "time": "07:04:57",
@@ -1042,10 +1159,13 @@
       "attachment": null,
       "urls": [],
       "source_page": 35,
-      "source_figure": 35
+      "source_figure": 35,
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 42,
+      "id": 73,
       "timestamp": "2024-01-23T07:05:23",
       "date": "2024-01-23",
       "time": "07:05:23",
@@ -1056,10 +1176,13 @@
       "attachment": null,
       "urls": [],
       "source_page": 35,
-      "source_figure": 35
+      "source_figure": 35,
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 43,
+      "id": 74,
       "timestamp": "2024-01-30T08:52:36",
       "date": "2024-01-30",
       "time": "08:52:36",
@@ -1069,12 +1192,14 @@
       "is_edited": false,
       "attachment": null,
       "urls": [],
-      "forwarded": true,
       "source_page": 35,
-      "source_figure": 36
+      "source_figure": 36,
+      "forwarded": true,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 44,
+      "id": 75,
       "timestamp": "2024-01-30T08:52:37",
       "date": "2024-01-30",
       "time": "08:52:37",
@@ -1084,12 +1209,14 @@
       "is_edited": false,
       "attachment": null,
       "urls": [],
-      "forwarded": true,
       "source_page": 35,
-      "source_figure": 36
+      "source_figure": 36,
+      "forwarded": true,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 45,
+      "id": 76,
       "timestamp": "2024-01-30T08:52:37",
       "date": "2024-01-30",
       "time": "08:52:37",
@@ -1099,12 +1226,14 @@
       "is_edited": false,
       "attachment": null,
       "urls": [],
-      "forwarded": true,
       "source_page": 35,
-      "source_figure": 36
+      "source_figure": 36,
+      "forwarded": true,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 46,
+      "id": 77,
       "timestamp": "2024-01-30T08:52:45",
       "date": "2024-01-30",
       "time": "08:52:45",
@@ -1115,10 +1244,13 @@
       "attachment": null,
       "urls": [],
       "source_page": 35,
-      "source_figure": 36
+      "source_figure": 36,
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 47,
+      "id": 78,
       "timestamp": "2024-01-30T08:52:54",
       "date": "2024-01-30",
       "time": "08:52:54",
@@ -1129,10 +1261,13 @@
       "attachment": null,
       "urls": [],
       "source_page": 35,
-      "source_figure": 36
+      "source_figure": 36,
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 48,
+      "id": 79,
       "timestamp": "2024-01-30T08:53:27",
       "date": "2024-01-30",
       "time": "08:53:27",
@@ -1143,10 +1278,13 @@
       "attachment": null,
       "urls": [],
       "source_page": 35,
-      "source_figure": 36
+      "source_figure": 36,
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 49,
+      "id": 80,
       "timestamp": "2024-01-30T08:53:56",
       "date": "2024-01-30",
       "time": "08:53:56",
@@ -1157,10 +1295,13 @@
       "attachment": null,
       "urls": [],
       "source_page": 35,
-      "source_figure": 36
+      "source_figure": 36,
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 50,
+      "id": 81,
       "timestamp": "2024-01-30T09:11:03",
       "date": "2024-01-30",
       "time": "09:11:03",
@@ -1171,10 +1312,13 @@
       "attachment": null,
       "urls": [],
       "source_page": 35,
-      "source_figure": 36
+      "source_figure": 36,
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 51,
+      "id": 82,
       "timestamp": "2024-01-30T09:11:06",
       "date": "2024-01-30",
       "time": "09:11:06",
@@ -1185,10 +1329,13 @@
       "attachment": null,
       "urls": [],
       "source_page": 35,
-      "source_figure": 36
+      "source_figure": 36,
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 52,
+      "id": 83,
       "timestamp": "2024-01-30T09:14:36",
       "date": "2024-01-30",
       "time": "09:14:36",
@@ -1199,10 +1346,13 @@
       "attachment": null,
       "urls": [],
       "source_page": 35,
-      "source_figure": 36
+      "source_figure": 36,
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 53,
+      "id": 84,
       "timestamp": "2024-01-31T16:29:00",
       "date": "2024-01-31",
       "time": "16:29:00",
@@ -1213,10 +1363,13 @@
       "attachment": null,
       "urls": [],
       "source_page": 36,
-      "source_figure": 37
+      "source_figure": 37,
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 54,
+      "id": 85,
       "timestamp": "2024-01-31T16:30:10",
       "date": "2024-01-31",
       "time": "16:30:10",
@@ -1229,10 +1382,13 @@
         "https://maps.app.goo.gl/Su88jvyxcnpwqCyh9?g_st=iwb"
       ],
       "source_page": 36,
-      "source_figure": 37
+      "source_figure": 37,
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 55,
+      "id": 86,
       "timestamp": "2024-01-31T16:30:14",
       "date": "2024-01-31",
       "time": "16:30:14",
@@ -1243,10 +1399,13 @@
       "attachment": null,
       "urls": [],
       "source_page": 36,
-      "source_figure": 37
+      "source_figure": 37,
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 56,
+      "id": 87,
       "timestamp": "2024-01-31T16:30:17",
       "date": "2024-01-31",
       "time": "16:30:17",
@@ -1257,10 +1416,13 @@
       "attachment": null,
       "urls": [],
       "source_page": 36,
-      "source_figure": 37
+      "source_figure": 37,
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 57,
+      "id": 88,
       "timestamp": "2024-01-31T16:30:29",
       "date": "2024-01-31",
       "time": "16:30:29",
@@ -1272,12 +1434,14 @@
       "urls": [
         "https://maps.app.goo.gl/Su88jvyxcnpwqCyh9?g_st=iwb"
       ],
-      "forwarded": true,
       "source_page": 36,
-      "source_figure": 37
+      "source_figure": 37,
+      "forwarded": true,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 58,
+      "id": 89,
       "timestamp": "2024-01-31T16:42:45",
       "date": "2024-01-31",
       "time": "16:42:45",
@@ -1288,10 +1452,13 @@
       "attachment": null,
       "urls": [],
       "source_page": 36,
-      "source_figure": 37
+      "source_figure": 37,
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 59,
+      "id": 90,
       "timestamp": "2024-01-31T16:42:52",
       "date": "2024-01-31",
       "time": "16:42:52",
@@ -1302,24 +1469,154 @@
       "attachment": null,
       "urls": [],
       "source_page": 36,
-      "source_figure": 37
+      "source_figure": 37,
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 183,
-      "timestamp": null,
+      "id": 91,
+      "timestamp": "2024-02-09T12:43:14-03:00",
       "date": "2024-02-09",
-      "time": null,
+      "time": "12:43:14",
       "sender": "DV",
       "content": "Notícia ruim. O André Mendonça foi contra. Está 3 a 2",
       "type": "text",
       "is_edited": false,
       "attachment": null,
       "urls": [],
-      "source_id": "uol-portinari-2026-11-13",
-      "verification": "imprensa"
+      "forwarded": true,
+      "quoted": null,
+      "source_ref": "Captura de tela — IPJ-A nº 576/2026 SAPJ/CINQ/DICOR/PF (Figura 14)",
+      "notes": "Mensagem encaminhada por DV a Fábio Faria. Captura confirma 'Encaminhada'."
     },
     {
-      "id": 184,
+      "id": 92,
+      "timestamp": "2024-02-09T12:43:14-03:00",
+      "date": "2024-02-09",
+      "time": "12:43:14",
+      "sender": "DV",
+      "content": "O Moraes pediu vista",
+      "type": "text",
+      "is_edited": false,
+      "attachment": null,
+      "urls": [],
+      "forwarded": true,
+      "quoted": null,
+      "source_ref": "Captura de tela — IPJ-A nº 576/2026 SAPJ/CINQ/DICOR/PF (Figura 14)",
+      "notes": "Mensagem encaminhada por DV. Mesmo timestamp da anterior."
+    },
+    {
+      "id": 93,
+      "timestamp": "2024-02-09T12:43:17-03:00",
+      "date": "2024-02-09",
+      "time": "12:43:17",
+      "sender": "DV",
+      "content": "Bom dia",
+      "type": "text",
+      "is_edited": false,
+      "attachment": null,
+      "urls": [],
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "Captura de tela — IPJ-A nº 576/2026 SAPJ/CINQ/DICOR/PF (Figura 14)"
+    },
+    {
+      "id": 94,
+      "timestamp": "2024-02-09T12:43:30-03:00",
+      "date": "2024-02-09",
+      "time": "12:43:30",
+      "sender": "Fábio Faria",
+      "content": "Chamada de voz perdida",
+      "type": "call",
+      "is_edited": false,
+      "attachment": null,
+      "urls": [],
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "Captura de tela — IPJ-A nº 576/2026 SAPJ/CINQ/DICOR/PF (Figura 14)",
+      "notes": "Fábio Faria ligou para DV; chamada não atendida."
+    },
+    {
+      "id": 95,
+      "timestamp": "2024-02-09T12:43:41-03:00",
+      "date": "2024-02-09",
+      "time": "12:43:41",
+      "sender": "Fábio Faria",
+      "content": "Qual?",
+      "type": "text",
+      "is_edited": false,
+      "attachment": null,
+      "urls": [],
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "Captura de tela — IPJ-A nº 576/2026 SAPJ/CINQ/DICOR/PF (Figura 14)"
+    },
+    {
+      "id": 96,
+      "timestamp": "2024-02-09T12:43:44-03:00",
+      "date": "2024-02-09",
+      "time": "12:43:44",
+      "sender": null,
+      "content": "Chamada de voz — duração 02:36",
+      "type": "call",
+      "is_edited": false,
+      "attachment": null,
+      "urls": [],
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "Captura de tela do usuário (imagem 3 — 09/02/2024)",
+      "notes": "Chamada azul (recebida por DV); duração 02:36."
+    },
+    {
+      "id": 97,
+      "timestamp": "2024-02-09T12:57:46-03:00",
+      "date": "2024-02-09",
+      "time": "12:57:46",
+      "sender": "DV",
+      "content": "[imagem encaminhada]",
+      "type": "image",
+      "is_edited": false,
+      "attachment": null,
+      "urls": [],
+      "forwarded": true,
+      "quoted": null,
+      "source_ref": "Captura de tela do usuário (imagem 3 — 09/02/2024)",
+      "notes": "Imagem encaminhada por DV; conteúdo não visível na captura."
+    },
+    {
+      "id": 98,
+      "timestamp": "2024-02-09T12:57:46-03:00",
+      "date": "2024-02-09",
+      "time": "12:57:46",
+      "sender": "DV",
+      "content": "ADC 81",
+      "type": "text",
+      "is_edited": false,
+      "attachment": null,
+      "urls": [],
+      "forwarded": true,
+      "quoted": null,
+      "source_ref": "Captura de tela do usuário (imagem 3 — 09/02/2024)",
+      "notes": "Mensagem encaminhada por DV. Mesmo timestamp da imagem anterior."
+    },
+    {
+      "id": 99,
+      "timestamp": "2024-02-09T12:58:25-03:00",
+      "date": "2024-02-09",
+      "time": "12:58:25",
+      "sender": "Fábio Faria",
+      "content": "Ok",
+      "type": "text",
+      "is_edited": false,
+      "attachment": null,
+      "urls": [],
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "Captura de tela do usuário (imagem 3 — 09/02/2024)"
+    },
+    {
+      "id": 100,
       "timestamp": null,
       "date": "2024-02-18",
       "time": null,
@@ -1329,11 +1626,12 @@
       "is_edited": false,
       "attachment": null,
       "urls": [],
-      "source_id": "uol-portinari-2026-11-13",
-      "verification": "imprensa"
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "UOL — Natália Portinari, 13/11/2026 — relatório rejeitado pela cúpula da PF (https://noticias.uol.com.br/colunas/natalia-portinari/2026/11/13/relatorio-rejeitado-por-cupula-da-pf-cita-suspeita-de-moraes-antecipar-voto.htm)"
     },
     {
-      "id": 185,
+      "id": 101,
       "timestamp": null,
       "date": "2024-02-19",
       "time": null,
@@ -1343,11 +1641,12 @@
       "is_edited": false,
       "attachment": null,
       "urls": [],
-      "source_id": "uol-portinari-2026-11-13",
-      "verification": "imprensa"
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "UOL — Natália Portinari, 13/11/2026 — relatório rejeitado pela cúpula da PF (https://noticias.uol.com.br/colunas/natalia-portinari/2026/11/13/relatorio-rejeitado-por-cupula-da-pf-cita-suspeita-de-moraes-antecipar-voto.htm)"
     },
     {
-      "id": 186,
+      "id": 102,
       "timestamp": null,
       "date": "2024-02-19",
       "time": null,
@@ -1357,39 +1656,58 @@
       "is_edited": false,
       "attachment": null,
       "urls": [],
-      "source_id": "uol-portinari-2026-11-13",
-      "verification": "imprensa"
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "UOL — Natália Portinari, 13/11/2026 — relatório rejeitado pela cúpula da PF (https://noticias.uol.com.br/colunas/natalia-portinari/2026/11/13/relatorio-rejeitado-por-cupula-da-pf-cita-suspeita-de-moraes-antecipar-voto.htm)"
     },
     {
-      "id": 187,
+      "id": 103,
       "timestamp": "2024-02-19T15:16:00",
       "date": "2024-02-19",
       "time": "15:16:00",
-      "sender": "system",
+      "sender": null,
       "content": "Chamada — duração 06:31",
-      "type": "system",
+      "type": "call",
       "is_edited": false,
       "attachment": null,
       "urls": [],
-      "source_id": "uol-portinari-2026-11-13",
-      "verification": "imprensa"
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "UOL — Natália Portinari, 13/11/2026 — relatório rejeitado pela cúpula da PF (https://noticias.uol.com.br/colunas/natalia-portinari/2026/11/13/relatorio-rejeitado-por-cupula-da-pf-cita-suspeita-de-moraes-antecipar-voto.htm)"
     },
     {
-      "id": 188,
+      "id": 104,
       "timestamp": "2024-02-19T16:57:00",
       "date": "2024-02-19",
       "time": "16:57:00",
-      "sender": "system",
+      "sender": null,
       "content": "Chamada — duração 03:24",
-      "type": "system",
+      "type": "call",
       "is_edited": false,
       "attachment": null,
       "urls": [],
-      "source_id": "uol-portinari-2026-11-13",
-      "verification": "imprensa"
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "UOL — Natália Portinari, 13/11/2026 — relatório rejeitado pela cúpula da PF (https://noticias.uol.com.br/colunas/natalia-portinari/2026/11/13/relatorio-rejeitado-por-cupula-da-pf-cita-suspeita-de-moraes-antecipar-voto.htm)"
     },
     {
-      "id": 60,
+      "id": 105,
+      "timestamp": null,
+      "date": "2024-03",
+      "time": null,
+      "sender": "DV",
+      "content": "Turma não tá de brincadeira pqp",
+      "type": "text",
+      "is_edited": false,
+      "attachment": null,
+      "urls": [],
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "Reportagem fornecida pelo usuário em 26/11/2026 — veículo original não identificado",
+      "notes": "Data parcial: a reportagem informa apenas março de 2024; dia e horário não informados. Posicionada no início do bloco de março por ordem de data parcial, como nos demais blocos com data parcial. Contexto da mensagem não informado."
+    },
+    {
+      "id": 106,
       "timestamp": "2024-03-13T10:04:19",
       "date": "2024-03-13",
       "time": "10:04:19",
@@ -1400,10 +1718,13 @@
       "attachment": null,
       "urls": [],
       "source_page": 173,
-      "source_figure": 172
+      "source_figure": 172,
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 61,
+      "id": 107,
       "timestamp": "2024-03-13T10:09:35",
       "date": "2024-03-13",
       "time": "10:09:35",
@@ -1414,10 +1735,13 @@
       "attachment": null,
       "urls": [],
       "source_page": 173,
-      "source_figure": 172
+      "source_figure": 172,
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 62,
+      "id": 108,
       "timestamp": "2024-03-13T13:08:41",
       "date": "2024-03-13",
       "time": "13:08:41",
@@ -1427,12 +1751,14 @@
       "is_edited": false,
       "attachment": null,
       "urls": [],
-      "forwarded": true,
       "source_page": 173,
-      "source_figure": 172
+      "source_figure": 172,
+      "forwarded": true,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 63,
+      "id": 109,
       "timestamp": "2024-03-13T13:08:46",
       "date": "2024-03-13",
       "time": "13:08:46",
@@ -1443,10 +1769,13 @@
       "attachment": null,
       "urls": [],
       "source_page": 173,
-      "source_figure": 172
+      "source_figure": 172,
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 64,
+      "id": 110,
       "timestamp": "2024-03-13T13:09:29",
       "date": "2024-03-13",
       "time": "13:09:29",
@@ -1457,10 +1786,13 @@
       "attachment": null,
       "urls": [],
       "source_page": 173,
-      "source_figure": 172
+      "source_figure": 172,
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 65,
+      "id": 111,
       "timestamp": "2024-03-13T13:09:47",
       "date": "2024-03-13",
       "time": "13:09:47",
@@ -1471,10 +1803,13 @@
       "attachment": null,
       "urls": [],
       "source_page": 173,
-      "source_figure": 172
+      "source_figure": 172,
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 66,
+      "id": 112,
       "timestamp": "2024-03-13T13:09:55",
       "date": "2024-03-13",
       "time": "13:09:55",
@@ -1485,10 +1820,13 @@
       "attachment": null,
       "urls": [],
       "source_page": 173,
-      "source_figure": 172
+      "source_figure": 172,
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 67,
+      "id": 113,
       "timestamp": "2024-03-13T13:10:23",
       "date": "2024-03-13",
       "time": "13:10:23",
@@ -1499,10 +1837,13 @@
       "attachment": null,
       "urls": [],
       "source_page": 173,
-      "source_figure": 172
+      "source_figure": 172,
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 68,
+      "id": 114,
       "timestamp": "2024-03-13T13:10:25",
       "date": "2024-03-13",
       "time": "13:10:25",
@@ -1513,10 +1854,13 @@
       "attachment": null,
       "urls": [],
       "source_page": 173,
-      "source_figure": 172
+      "source_figure": 172,
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 69,
+      "id": 115,
       "timestamp": "2024-03-13T13:10:49",
       "date": "2024-03-13",
       "time": "13:10:49",
@@ -1527,10 +1871,13 @@
       "attachment": null,
       "urls": [],
       "source_page": 173,
-      "source_figure": 172
+      "source_figure": 172,
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 70,
+      "id": 116,
       "timestamp": "2024-03-13T13:10:57",
       "date": "2024-03-13",
       "time": "13:10:57",
@@ -1541,10 +1888,13 @@
       "attachment": null,
       "urls": [],
       "source_page": 173,
-      "source_figure": 172
+      "source_figure": 172,
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 71,
+      "id": 117,
       "timestamp": "2024-03-13T13:21:52",
       "date": "2024-03-13",
       "time": "13:21:52",
@@ -1555,10 +1905,13 @@
       "attachment": null,
       "urls": [],
       "source_page": 173,
-      "source_figure": 172
+      "source_figure": 172,
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 72,
+      "id": 118,
       "timestamp": "2024-03-13T13:41:02",
       "date": "2024-03-13",
       "time": "13:41:02",
@@ -1569,10 +1922,13 @@
       "attachment": null,
       "urls": [],
       "source_page": 173,
-      "source_figure": 172
+      "source_figure": 172,
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 73,
+      "id": 119,
       "timestamp": "2024-03-13T13:41:07",
       "date": "2024-03-13",
       "time": "13:41:07",
@@ -1583,10 +1939,13 @@
       "attachment": null,
       "urls": [],
       "source_page": 173,
-      "source_figure": 172
+      "source_figure": 172,
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 74,
+      "id": 120,
       "timestamp": "2024-03-13T17:07:33",
       "date": "2024-03-13",
       "time": "17:07:33",
@@ -1597,10 +1956,13 @@
       "attachment": null,
       "urls": [],
       "source_page": 174,
-      "source_figure": 173
+      "source_figure": 173,
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 75,
+      "id": 121,
       "timestamp": "2024-03-13T17:07:34",
       "date": "2024-03-13",
       "time": "17:07:34",
@@ -1611,10 +1973,13 @@
       "attachment": null,
       "urls": [],
       "source_page": 174,
-      "source_figure": 173
+      "source_figure": 173,
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 76,
+      "id": 122,
       "timestamp": "2024-03-13T17:07:39",
       "date": "2024-03-13",
       "time": "17:07:39",
@@ -1625,10 +1990,13 @@
       "attachment": null,
       "urls": [],
       "source_page": 174,
-      "source_figure": 173
+      "source_figure": 173,
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 77,
+      "id": 123,
       "timestamp": "2024-03-13T17:07:45",
       "date": "2024-03-13",
       "time": "17:07:45",
@@ -1638,13 +2006,14 @@
       "is_edited": false,
       "attachment": null,
       "urls": [],
-      "quoted": "Melhor encarar e entender rapido",
-      "quoted_sender": "DV",
       "source_page": 174,
-      "source_figure": 173
+      "source_figure": 173,
+      "forwarded": false,
+      "quoted": "Melhor encarar e entender rapido",
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 78,
+      "id": 124,
       "timestamp": "2024-03-13T17:07:49",
       "date": "2024-03-13",
       "time": "17:07:49",
@@ -1655,10 +2024,13 @@
       "attachment": null,
       "urls": [],
       "source_page": 174,
-      "source_figure": 173
+      "source_figure": 173,
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 79,
+      "id": 125,
       "timestamp": "2024-03-13T17:07:53",
       "date": "2024-03-13",
       "time": "17:07:53",
@@ -1669,10 +2041,13 @@
       "attachment": null,
       "urls": [],
       "source_page": 174,
-      "source_figure": 173
+      "source_figure": 173,
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 80,
+      "id": 126,
       "timestamp": "2024-03-13T17:07:54",
       "date": "2024-03-13",
       "time": "17:07:54",
@@ -1683,10 +2058,13 @@
       "attachment": null,
       "urls": [],
       "source_page": 174,
-      "source_figure": 173
+      "source_figure": 173,
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 81,
+      "id": 127,
       "timestamp": "2024-03-13T17:08:02",
       "date": "2024-03-13",
       "time": "17:08:02",
@@ -1697,10 +2075,13 @@
       "attachment": null,
       "urls": [],
       "source_page": 174,
-      "source_figure": 173
+      "source_figure": 173,
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 82,
+      "id": 128,
       "timestamp": "2024-03-15T14:56:24",
       "date": "2024-03-15",
       "time": "14:56:24",
@@ -1711,10 +2092,13 @@
       "attachment": null,
       "urls": [],
       "source_page": 151,
-      "source_figure": 150
+      "source_figure": 150,
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 83,
+      "id": 129,
       "timestamp": "2024-03-15T14:58:03",
       "date": "2024-03-15",
       "time": "14:58:03",
@@ -1725,10 +2109,13 @@
       "attachment": null,
       "urls": [],
       "source_page": 151,
-      "source_figure": 150
+      "source_figure": 150,
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 84,
+      "id": 130,
       "timestamp": "2024-03-15T14:58:23",
       "date": "2024-03-15",
       "time": "14:58:23",
@@ -1739,10 +2126,13 @@
       "attachment": null,
       "urls": [],
       "source_page": 151,
-      "source_figure": 150
+      "source_figure": 150,
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 85,
+      "id": 131,
       "timestamp": "2024-03-15T14:58:41",
       "date": "2024-03-15",
       "time": "14:58:41",
@@ -1753,10 +2143,13 @@
       "attachment": null,
       "urls": [],
       "source_page": 151,
-      "source_figure": 150
+      "source_figure": 150,
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 86,
+      "id": 132,
       "timestamp": "2024-03-15T15:06:35",
       "date": "2024-03-15",
       "time": "15:06:35",
@@ -1767,10 +2160,13 @@
       "attachment": null,
       "urls": [],
       "source_page": 151,
-      "source_figure": 150
+      "source_figure": 150,
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 87,
+      "id": 133,
       "timestamp": "2024-03-15T15:06:39",
       "date": "2024-03-15",
       "time": "15:06:39",
@@ -1781,10 +2177,13 @@
       "attachment": null,
       "urls": [],
       "source_page": 151,
-      "source_figure": 150
+      "source_figure": 150,
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 88,
+      "id": 134,
       "timestamp": "2024-03-15T15:06:47",
       "date": "2024-03-15",
       "time": "15:06:47",
@@ -1795,10 +2194,13 @@
       "attachment": null,
       "urls": [],
       "source_page": 151,
-      "source_figure": 150
+      "source_figure": 150,
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 89,
+      "id": 135,
       "timestamp": "2024-03-15T15:06:59",
       "date": "2024-03-15",
       "time": "15:06:59",
@@ -1809,10 +2211,13 @@
       "attachment": null,
       "urls": [],
       "source_page": 151,
-      "source_figure": 150
+      "source_figure": 150,
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 90,
+      "id": 136,
       "timestamp": "2024-03-15T15:07:02",
       "date": "2024-03-15",
       "time": "15:07:02",
@@ -1823,10 +2228,13 @@
       "attachment": null,
       "urls": [],
       "source_page": 151,
-      "source_figure": 150
+      "source_figure": 150,
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 91,
+      "id": 137,
       "timestamp": "2024-03-15T15:07:07",
       "date": "2024-03-15",
       "time": "15:07:07",
@@ -1837,10 +2245,13 @@
       "attachment": null,
       "urls": [],
       "source_page": 151,
-      "source_figure": 150
+      "source_figure": 150,
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 92,
+      "id": 138,
       "timestamp": "2024-03-15T15:07:11",
       "date": "2024-03-15",
       "time": "15:07:11",
@@ -1851,10 +2262,13 @@
       "attachment": null,
       "urls": [],
       "source_page": 151,
-      "source_figure": 150
+      "source_figure": 150,
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 93,
+      "id": 139,
       "timestamp": "2024-03-15T15:07:21",
       "date": "2024-03-15",
       "time": "15:07:21",
@@ -1865,10 +2279,13 @@
       "attachment": null,
       "urls": [],
       "source_page": 151,
-      "source_figure": 150
+      "source_figure": 150,
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 94,
+      "id": 140,
       "timestamp": "2024-03-15T15:07:34",
       "date": "2024-03-15",
       "time": "15:07:34",
@@ -1879,10 +2296,13 @@
       "attachment": null,
       "urls": [],
       "source_page": 151,
-      "source_figure": 150
+      "source_figure": 150,
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 95,
+      "id": 141,
       "timestamp": "2024-03-15T15:08:02",
       "date": "2024-03-15",
       "time": "15:08:02",
@@ -1893,10 +2313,13 @@
       "attachment": null,
       "urls": [],
       "source_page": 151,
-      "source_figure": 150
+      "source_figure": 150,
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 96,
+      "id": 142,
       "timestamp": "2024-03-15T15:09:08",
       "date": "2024-03-15",
       "time": "15:09:08",
@@ -1907,10 +2330,13 @@
       "attachment": null,
       "urls": [],
       "source_page": 151,
-      "source_figure": 150
+      "source_figure": 150,
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 97,
+      "id": 143,
       "timestamp": "2024-03-15T15:09:14",
       "date": "2024-03-15",
       "time": "15:09:14",
@@ -1921,10 +2347,359 @@
       "attachment": null,
       "urls": [],
       "source_page": 151,
-      "source_figure": 150
+      "source_figure": 150,
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 189,
+      "id": 144,
+      "timestamp": "2024-03-28T10:15:17-03:00",
+      "date": "2024-03-28",
+      "time": "10:15:17",
+      "sender": "DV",
+      "content": "Se quiser pode ate colocar como brazil journal summit conjur voto",
+      "type": "text",
+      "is_edited": false,
+      "attachment": null,
+      "urls": [],
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "Captura de tela do usuário (imagem 2 — 28/03/2024)"
+    },
+    {
+      "id": 145,
+      "timestamp": "2024-03-28T10:15:43-03:00",
+      "date": "2024-03-28",
+      "time": "10:15:43",
+      "sender": "DV",
+      "content": "Ai ele vai fazer uma puta materia legal do alex",
+      "type": "text",
+      "is_edited": false,
+      "attachment": null,
+      "urls": [],
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "Captura de tela do usuário (imagem 2 — 28/03/2024)"
+    },
+    {
+      "id": 146,
+      "timestamp": "2024-03-28T10:15:47-03:00",
+      "date": "2024-03-28",
+      "time": "10:15:47",
+      "sender": "DV",
+      "content": "Apos evento",
+      "type": "text",
+      "is_edited": false,
+      "attachment": null,
+      "urls": [],
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "Captura de tela do usuário (imagem 2 — 28/03/2024)"
+    },
+    {
+      "id": 147,
+      "timestamp": "2024-03-28T10:15:51-03:00",
+      "date": "2024-03-28",
+      "time": "10:15:51",
+      "sender": "DV",
+      "content": "Ja combinei",
+      "type": "text",
+      "is_edited": false,
+      "attachment": null,
+      "urls": [],
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "Captura de tela do usuário (imagem 2 — 28/03/2024)"
+    },
+    {
+      "id": 148,
+      "timestamp": "2024-03-28T10:16:04-03:00",
+      "date": "2024-03-28",
+      "time": "10:16:04",
+      "sender": "DV",
+      "content": "Cara merece ne, apanha demais sem motivo",
+      "type": "text",
+      "is_edited": false,
+      "attachment": null,
+      "urls": [],
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "Captura de tela do usuário (imagem 2 — 28/03/2024)"
+    },
+    {
+      "id": 149,
+      "timestamp": "2024-03-28T10:16:07-03:00",
+      "date": "2024-03-28",
+      "time": "10:16:07",
+      "sender": "Fábio Faria",
+      "content": "Bora",
+      "type": "text",
+      "is_edited": false,
+      "attachment": null,
+      "urls": [],
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "Captura de tela do usuário (imagem 2 — 28/03/2024)"
+    },
+    {
+      "id": 150,
+      "timestamp": "2024-03-28T10:16:20-03:00",
+      "date": "2024-03-28",
+      "time": "10:16:20",
+      "sender": "Fábio Faria",
+      "content": "Vai achar que eu vou montar um instituto kkk",
+      "type": "text",
+      "is_edited": false,
+      "attachment": null,
+      "urls": [],
+      "forwarded": true,
+      "quoted": null,
+      "source_ref": "Captura de tela anexada pelo usuário",
+      "notes": "Captura de tela do WhatsApp Chat - Fábio Faria - 556199910111 (28/03/2024, fuso -03:00). Mensagem encaminhada por Moraes.",
+      "source_context": "Mensagem encaminhada por Moraes."
+    },
+    {
+      "id": 151,
+      "timestamp": "2024-03-28T10:16:21-03:00",
+      "date": "2024-03-28",
+      "time": "10:16:21",
+      "sender": "Fábio Faria",
+      "content": "Pode né!\nUm em Londres eh legal.",
+      "type": "text",
+      "is_edited": false,
+      "attachment": null,
+      "urls": [],
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "Captura de tela anexada pelo usuário",
+      "notes": "Captura de tela do WhatsApp Chat - Fábio Faria - 556199910111 (28/03/2024, fuso -03:00)."
+    },
+    {
+      "id": 152,
+      "timestamp": "2024-03-28T10:16:21-03:00",
+      "date": "2024-03-28",
+      "time": "10:16:21",
+      "sender": "Fábio Faria",
+      "content": "Vambora",
+      "type": "text",
+      "is_edited": false,
+      "attachment": null,
+      "urls": [],
+      "forwarded": true,
+      "quoted": null,
+      "source_ref": "Captura de tela anexada pelo usuário",
+      "notes": "Captura de tela do WhatsApp Chat - Fábio Faria - 556199910111 (28/03/2024, fuso -03:00). Mensagem encaminhada por Moraes.",
+      "source_context": "Mensagem encaminhada por Moraes."
+    },
+    {
+      "id": 153,
+      "timestamp": "2024-03-28T10:16:33-03:00",
+      "date": "2024-03-28",
+      "time": "10:16:33",
+      "sender": "DV",
+      "content": "Quem?",
+      "type": "text",
+      "is_edited": false,
+      "attachment": null,
+      "urls": [],
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "Captura de tela anexada pelo usuário",
+      "notes": "Captura de tela do WhatsApp Chat - Fábio Faria - 556199910111 (28/03/2024, fuso -03:00)."
+    },
+    {
+      "id": 154,
+      "timestamp": "2024-03-28T10:16:36-03:00",
+      "date": "2024-03-28",
+      "time": "10:16:36",
+      "sender": "Fábio Faria",
+      "content": "Gilmar ficou cabreiro não por causa do André. Por causa do IDP. Concorrência kkkk",
+      "type": "text",
+      "is_edited": false,
+      "attachment": null,
+      "urls": [],
+      "forwarded": true,
+      "quoted": null,
+      "source_ref": "Captura de tela anexada pelo usuário",
+      "notes": "Captura de tela do WhatsApp Chat - Fábio Faria - 556199910111 (28/03/2024, fuso -03:00). Mensagem encaminhada por Moraes.",
+      "source_context": "Mensagem encaminhada por Moraes."
+    },
+    {
+      "id": 155,
+      "timestamp": "2024-03-28T10:16:41-03:00",
+      "date": "2024-03-28",
+      "time": "10:16:41",
+      "sender": "Fábio Faria",
+      "content": "Alex mandou",
+      "type": "text",
+      "is_edited": false,
+      "attachment": null,
+      "urls": [],
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "Captura de tela anexada pelo usuário",
+      "notes": "Captura de tela do WhatsApp Chat - Fábio Faria - 556199910111 (28/03/2024, fuso -03:00)."
+    },
+    {
+      "id": 156,
+      "timestamp": "2024-03-28T10:16:43-03:00",
+      "date": "2024-03-28",
+      "time": "10:16:43",
+      "sender": "DV",
+      "content": "Kkkk",
+      "type": "text",
+      "is_edited": false,
+      "attachment": null,
+      "urls": [],
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "Captura de tela anexada pelo usuário",
+      "notes": "Captura de tela do WhatsApp Chat - Fábio Faria - 556199910111 (28/03/2024, fuso -03:00)."
+    },
+    {
+      "id": 157,
+      "timestamp": "2024-03-28T10:16:46-03:00",
+      "date": "2024-03-28",
+      "time": "10:16:46",
+      "sender": "DV",
+      "content": "Hahahaj",
+      "type": "text",
+      "is_edited": false,
+      "attachment": null,
+      "urls": [],
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "Captura de tela anexada pelo usuário",
+      "notes": "Captura de tela do WhatsApp Chat - Fábio Faria - 556199910111 (28/03/2024, fuso -03:00)."
+    },
+    {
+      "id": 158,
+      "timestamp": "2024-03-28T10:16:55-03:00",
+      "date": "2024-03-28",
+      "time": "10:16:55",
+      "sender": "Fábio Faria",
+      "content": "VMs montar um instituto pra ele el Londres",
+      "type": "text",
+      "is_edited": false,
+      "attachment": null,
+      "urls": [],
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "Captura de tela do usuário (imagem 1 — 28/03/2024)",
+      "notes": "Grafia original da captura ('el' provavelmente erro por 'em')."
+    },
+    {
+      "id": 159,
+      "timestamp": "2024-03-28T10:17:11-03:00",
+      "date": "2024-03-28",
+      "time": "10:17:11",
+      "sender": "Fábio Faria",
+      "content": "Andre Mendonça montou um",
+      "type": "text",
+      "is_edited": false,
+      "attachment": null,
+      "urls": [],
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "Captura de tela do usuário (imagem 1 — 28/03/2024)"
+    },
+    {
+      "id": 160,
+      "timestamp": "2024-03-28T10:17:15-03:00",
+      "date": "2024-03-28",
+      "time": "10:17:15",
+      "sender": "Fábio Faria",
+      "content": "Todos estão montando",
+      "type": "text",
+      "is_edited": false,
+      "attachment": null,
+      "urls": [],
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "Captura de tela do usuário (imagem 1 — 28/03/2024)"
+    },
+    {
+      "id": 161,
+      "timestamp": "2024-03-28T10:17:26-03:00",
+      "date": "2024-03-28",
+      "time": "10:17:26",
+      "sender": "Fábio Faria",
+      "content": "Tu tem o número do cara do Conjur?",
+      "type": "text",
+      "is_edited": false,
+      "attachment": null,
+      "urls": [],
+      "forwarded": true,
+      "quoted": null,
+      "source_ref": "Captura de tela do usuário (imagem 1 — 28/03/2024)",
+      "notes": "Mensagem encaminhada."
+    },
+    {
+      "id": 162,
+      "timestamp": "2024-03-28T10:17:26-03:00",
+      "date": "2024-03-28",
+      "time": "10:17:26",
+      "sender": "Fábio Faria",
+      "content": "Se ele não me ligar eu ligo pra ele",
+      "type": "text",
+      "is_edited": false,
+      "attachment": null,
+      "urls": [],
+      "forwarded": true,
+      "quoted": null,
+      "source_ref": "Captura de tela do usuário (imagem 1 — 28/03/2024)",
+      "notes": "Mensagem encaminhada. Mesmo timestamp da anterior."
+    },
+    {
+      "id": 163,
+      "timestamp": "2024-03-28T10:17:32-03:00",
+      "date": "2024-03-28",
+      "time": "10:17:32",
+      "sender": "Fábio Faria",
+      "content": "O cara não ligou pra Laura",
+      "type": "text",
+      "is_edited": false,
+      "attachment": null,
+      "urls": [],
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "Captura de tela do usuário (imagem 1 — 28/03/2024)"
+    },
+    {
+      "id": 164,
+      "timestamp": "2024-03-28T10:20:04-03:00",
+      "date": "2024-03-28",
+      "time": "10:20:04",
+      "sender": "Fábio Faria",
+      "content": "Dani, veja aí segunda dois horários na sua agenda pra Renata e pro Pai da Juju.\nSe quiser pode ser no escritório.",
+      "type": "text",
+      "is_edited": false,
+      "attachment": null,
+      "urls": [],
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "Captura de tela do usuário (imagem 1 — 28/03/2024)",
+      "notes": "Faria fala com assistente/terceiro sobre agenda. 'Pai da Juju' não identificado."
+    },
+    {
+      "id": 165,
+      "timestamp": "2024-03-28T10:20:41",
+      "date": "2024-03-28",
+      "time": "10:20:41",
+      "sender": "Fábio Faria",
+      "content": "Ou no banco",
+      "type": "text",
+      "is_edited": false,
+      "attachment": null,
+      "urls": [],
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "Mensagem fornecida pelo usuário em 26/11/2026 — fonte original não identificada",
+      "notes": "Horário 10:20:41 informado pelo usuário; fuso não informado (as demais mensagens do dia, de capturas, estão em -03:00). Posicionada após a mensagem das 10:20:04, que termina com 'Se quiser pode ser no escritório.', da qual parece ser continuação."
+    },
+    {
+      "id": 166,
       "timestamp": null,
       "date": "2024-03-29",
       "time": null,
@@ -1934,12 +2709,13 @@
       "is_edited": false,
       "attachment": null,
       "urls": [],
-      "note": "TRECHO PARCIAL literal. A matéria diz que Faria contou a Vorcaro que Toffoli o chamou para almoçar no dia seguinte 'lá na fazenda dele', com Bruno Dantas (TCU). O restante é paráfrase e foi omitido, assim como a pergunta de Faria sobre usar um helicóptero da Prime You. Horário não informado.",
-      "source_id": "fork-fabio-faria-piaui-reportagem-sobre-o-relatorio-da-pf",
-      "verification": "imprensa"
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "piauí — reportagem sobre o relatório da PF (Toffoli, Arleen, Alcídia) — https://piaui.uol.com.br/web/toffoli-relatorio-pf-vorcaro-paraiso-fiscal",
+      "notes": "TRECHO PARCIAL literal. A matéria diz que Faria contou a Vorcaro que Toffoli o chamou para almoçar no dia seguinte 'lá na fazenda dele', com Bruno Dantas (TCU). O restante é paráfrase e foi omitido, assim como a pergunta de Faria sobre usar um helicóptero da Prime You. Horário não informado."
     },
     {
-      "id": 190,
+      "id": 167,
       "timestamp": null,
       "date": "2024-03-29",
       "time": null,
@@ -1949,12 +2725,13 @@
       "is_edited": false,
       "attachment": null,
       "urls": [],
-      "note": "Resposta de Vorcaro; para a matéria, referência ao Tayayá. Horário não informado.",
-      "source_id": "fork-fabio-faria-piaui-reportagem-sobre-o-relatorio-da-pf",
-      "verification": "imprensa"
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "piauí — reportagem sobre o relatório da PF (Toffoli, Arleen, Alcídia) — https://piaui.uol.com.br/web/toffoli-relatorio-pf-vorcaro-paraiso-fiscal",
+      "notes": "Resposta de Vorcaro; para a matéria, referência ao Tayayá. Horário não informado."
     },
     {
-      "id": 191,
+      "id": 168,
       "timestamp": null,
       "date": "2024-03-29",
       "time": null,
@@ -1964,12 +2741,13 @@
       "is_edited": false,
       "attachment": null,
       "urls": [],
-      "note": "Vorcaro oferece o helicóptero dele. Horário não informado.",
-      "source_id": "fork-fabio-faria-piaui-reportagem-sobre-o-relatorio-da-pf",
-      "verification": "imprensa"
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "piauí — reportagem sobre o relatório da PF (Toffoli, Arleen, Alcídia) — https://piaui.uol.com.br/web/toffoli-relatorio-pf-vorcaro-paraiso-fiscal",
+      "notes": "Vorcaro oferece o helicóptero dele. Horário não informado."
     },
     {
-      "id": 192,
+      "id": 169,
       "timestamp": null,
       "date": "2024-03-29",
       "time": null,
@@ -1979,12 +2757,13 @@
       "is_edited": false,
       "attachment": null,
       "urls": [],
-      "note": "Horário não informado.",
-      "source_id": "fork-fabio-faria-piaui-reportagem-sobre-o-relatorio-da-pf",
-      "verification": "imprensa"
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "piauí — reportagem sobre o relatório da PF (Toffoli, Arleen, Alcídia) — https://piaui.uol.com.br/web/toffoli-relatorio-pf-vorcaro-paraiso-fiscal",
+      "notes": "Horário não informado."
     },
     {
-      "id": 193,
+      "id": 170,
       "timestamp": null,
       "date": "2024-03-29",
       "time": null,
@@ -1994,12 +2773,13 @@
       "is_edited": false,
       "attachment": null,
       "urls": [],
-      "note": "Horário não informado.",
-      "source_id": "fork-fabio-faria-piaui-reportagem-sobre-o-relatorio-da-pf",
-      "verification": "imprensa"
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "piauí — reportagem sobre o relatório da PF (Toffoli, Arleen, Alcídia) — https://piaui.uol.com.br/web/toffoli-relatorio-pf-vorcaro-paraiso-fiscal",
+      "notes": "Horário não informado."
     },
     {
-      "id": 194,
+      "id": 171,
       "timestamp": null,
       "date": "2024-04",
       "time": null,
@@ -2009,13 +2789,13 @@
       "is_edited": false,
       "attachment": null,
       "urls": [],
-      "note": "Data parcial: a matéria diz só 'em abril' de 2024. Faria avisa Vorcaro que ia almoçar com Toffoli e com Alberto Leite. Posicionada no início do bloco de abril por ordem de data parcial.",
-      "source_id": "fork-fabio-faria-piaui-reportagem-sobre-o-relatorio-da-pf",
-      "verification": "imprensa",
-      "date_precision": "month"
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "piauí — reportagem sobre o relatório da PF (Toffoli, Arleen, Alcídia) — https://piaui.uol.com.br/web/toffoli-relatorio-pf-vorcaro-paraiso-fiscal",
+      "notes": "Data parcial: a matéria diz só 'em abril' de 2024. Faria avisa Vorcaro que ia almoçar com Toffoli e com Alberto Leite. Posicionada no início do bloco de abril por ordem de data parcial."
     },
     {
-      "id": 98,
+      "id": 172,
       "timestamp": "2024-04-03T09:29:51",
       "date": "2024-04-03",
       "time": "09:29:51",
@@ -2025,12 +2805,14 @@
       "is_edited": false,
       "attachment": null,
       "urls": [],
-      "forwarded": true,
       "source_page": 212,
-      "source_figure": 224
+      "source_figure": 224,
+      "forwarded": true,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 99,
+      "id": 173,
       "timestamp": "2024-04-03T09:29:51",
       "date": "2024-04-03",
       "time": "09:29:51",
@@ -2040,12 +2822,14 @@
       "is_edited": false,
       "attachment": null,
       "urls": [],
-      "forwarded": true,
       "source_page": 212,
-      "source_figure": 224
+      "source_figure": 224,
+      "forwarded": true,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 100,
+      "id": 174,
       "timestamp": "2024-04-03T09:29:51",
       "date": "2024-04-03",
       "time": "09:29:51",
@@ -2055,12 +2839,14 @@
       "is_edited": false,
       "attachment": null,
       "urls": [],
-      "forwarded": true,
       "source_page": 212,
-      "source_figure": 224
+      "source_figure": 224,
+      "forwarded": true,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 101,
+      "id": 175,
       "timestamp": "2024-04-03T09:29:51",
       "date": "2024-04-03",
       "time": "09:29:51",
@@ -2071,10 +2857,13 @@
       "attachment": null,
       "urls": [],
       "source_page": 212,
-      "source_figure": 224
+      "source_figure": 224,
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 102,
+      "id": 176,
       "timestamp": "2024-04-03T09:29:51",
       "date": "2024-04-03",
       "time": "09:29:51",
@@ -2085,10 +2874,13 @@
       "attachment": null,
       "urls": [],
       "source_page": 212,
-      "source_figure": 224
+      "source_figure": 224,
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 103,
+      "id": 177,
       "timestamp": "2024-04-03T09:34:09",
       "date": "2024-04-03",
       "time": "09:34:09",
@@ -2098,12 +2890,14 @@
       "is_edited": false,
       "attachment": null,
       "urls": [],
-      "forwarded": true,
       "source_page": 212,
-      "source_figure": 224
+      "source_figure": 224,
+      "forwarded": true,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 104,
+      "id": 178,
       "timestamp": "2024-04-03T09:34:33",
       "date": "2024-04-03",
       "time": "09:34:33",
@@ -2113,14 +2907,14 @@
       "is_edited": false,
       "attachment": null,
       "urls": [],
-      "quoted": "Podem entrar em contato lá na PF. Ele aceitou",
       "source_page": 212,
       "source_figure": 224,
-      "quoted_id": 103,
-      "quoted_sender": "Fábio Faria"
+      "forwarded": false,
+      "quoted": "Podem entrar em contato lá na PF. Ele aceitou",
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 105,
+      "id": 179,
       "timestamp": "2024-04-03T09:37:19",
       "date": "2024-04-03",
       "time": "09:37:19",
@@ -2130,12 +2924,14 @@
       "is_edited": false,
       "attachment": null,
       "urls": [],
-      "forwarded": true,
       "source_page": 212,
-      "source_figure": 224
+      "source_figure": 224,
+      "forwarded": true,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 106,
+      "id": 180,
       "timestamp": "2024-04-03T09:38:38",
       "date": "2024-04-03",
       "time": "09:38:38",
@@ -2146,10 +2942,13 @@
       "attachment": null,
       "urls": [],
       "source_page": 213,
-      "source_figure": 225
+      "source_figure": 225,
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 107,
+      "id": 181,
       "timestamp": "2024-04-03T09:38:53",
       "date": "2024-04-03",
       "time": "09:38:53",
@@ -2160,10 +2959,13 @@
       "attachment": null,
       "urls": [],
       "source_page": 213,
-      "source_figure": 225
+      "source_figure": 225,
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 108,
+      "id": 182,
       "timestamp": "2024-04-03T09:39:40",
       "date": "2024-04-03",
       "time": "09:39:40",
@@ -2173,14 +2975,14 @@
       "is_edited": false,
       "attachment": null,
       "urls": [],
-      "quoted": "Vc falou c andre ontem? Ele disse algo da reuniao?",
       "source_page": 213,
       "source_figure": 225,
-      "quoted_id": 107,
-      "quoted_sender": "DV"
+      "forwarded": false,
+      "quoted": "Vc falou c andre ontem? Ele disse algo da reuniao?",
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 109,
+      "id": 183,
       "timestamp": "2024-04-03T09:40:03",
       "date": "2024-04-03",
       "time": "09:40:03",
@@ -2191,10 +2993,13 @@
       "attachment": null,
       "urls": [],
       "source_page": 213,
-      "source_figure": 225
+      "source_figure": 225,
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 110,
+      "id": 184,
       "timestamp": "2024-04-03T09:40:06",
       "date": "2024-04-03",
       "time": "09:40:06",
@@ -2205,10 +3010,13 @@
       "attachment": null,
       "urls": [],
       "source_page": 213,
-      "source_figure": 225
+      "source_figure": 225,
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 111,
+      "id": 185,
       "timestamp": "2024-04-03T09:41:18",
       "date": "2024-04-03",
       "time": "09:41:18",
@@ -2219,10 +3027,13 @@
       "attachment": null,
       "urls": [],
       "source_page": 213,
-      "source_figure": 225
+      "source_figure": 225,
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 112,
+      "id": 186,
       "timestamp": "2024-04-06T11:13:30",
       "date": "2024-04-06",
       "time": "11:13:30",
@@ -2232,12 +3043,14 @@
       "is_edited": false,
       "attachment": null,
       "urls": [],
-      "forwarded": true,
       "source_page": 183,
-      "source_figure": 189
+      "source_figure": 189,
+      "forwarded": true,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 113,
+      "id": 187,
       "timestamp": "2024-04-06T11:13:31",
       "date": "2024-04-06",
       "time": "11:13:31",
@@ -2247,12 +3060,14 @@
       "is_edited": false,
       "attachment": null,
       "urls": [],
-      "forwarded": true,
       "source_page": 183,
-      "source_figure": 189
+      "source_figure": 189,
+      "forwarded": true,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 114,
+      "id": 188,
       "timestamp": "2024-04-06T14:55:00",
       "date": "2024-04-06",
       "time": "14:55:00",
@@ -2262,12 +3077,14 @@
       "is_edited": false,
       "attachment": null,
       "urls": [],
-      "forwarded": true,
       "source_page": 183,
-      "source_figure": 189
+      "source_figure": 189,
+      "forwarded": true,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 115,
+      "id": 189,
       "timestamp": "2024-04-06T14:55:09",
       "date": "2024-04-06",
       "time": "14:55:09",
@@ -2278,10 +3095,13 @@
       "attachment": null,
       "urls": [],
       "source_page": 183,
-      "source_figure": 189
+      "source_figure": 189,
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 116,
+      "id": 190,
       "timestamp": "2024-04-06T14:55:12",
       "date": "2024-04-06",
       "time": "14:55:12",
@@ -2292,10 +3112,13 @@
       "attachment": null,
       "urls": [],
       "source_page": 183,
-      "source_figure": 189
+      "source_figure": 189,
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 117,
+      "id": 191,
       "timestamp": "2024-04-06T14:55:33",
       "date": "2024-04-06",
       "time": "14:55:33",
@@ -2306,10 +3129,13 @@
       "attachment": null,
       "urls": [],
       "source_page": 183,
-      "source_figure": 189
+      "source_figure": 189,
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 118,
+      "id": 192,
       "timestamp": "2024-04-06T14:55:45",
       "date": "2024-04-06",
       "time": "14:55:45",
@@ -2320,10 +3146,13 @@
       "attachment": null,
       "urls": [],
       "source_page": 183,
-      "source_figure": 189
+      "source_figure": 189,
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 119,
+      "id": 193,
       "timestamp": "2024-04-06T14:57:09",
       "date": "2024-04-06",
       "time": "14:57:09",
@@ -2333,12 +3162,14 @@
       "is_edited": false,
       "attachment": null,
       "urls": [],
-      "forwarded": true,
       "source_page": 183,
-      "source_figure": 189
+      "source_figure": 189,
+      "forwarded": true,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 120,
+      "id": 194,
       "timestamp": "2024-04-06T14:57:13",
       "date": "2024-04-06",
       "time": "14:57:13",
@@ -2349,10 +3180,413 @@
       "attachment": null,
       "urls": [],
       "source_page": 183,
-      "source_figure": 189
+      "source_figure": 189,
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 121,
+      "id": 195,
+      "timestamp": null,
+      "date": "2024-04-06",
+      "time": null,
+      "sender": "Fábio Faria",
+      "content": "Claro né",
+      "type": "text",
+      "is_edited": false,
+      "attachment": null,
+      "urls": [],
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "UOL — coluna Fábio Serapião, 29/09/2026 (https://noticias.uol.com.br/colunas/fabio-serapiao/2026/09/29/vorcaro-e-ex-ministro-de-bolsonaro-tentaram-conter-crise-de-moraes-e-musk.htm)",
+      "notes": "Data 06/04/2024 e horário aproximado (por volta das 20h) conforme a matéria; horário exato não informado. Segundo a matéria, antes disso Vorcaro enviou prints sobre o tema a Faria e perguntou se ele acompanhava o assunto (paráfrase omitida). Primeira de quatro respostas seguidas de Faria."
+    },
+    {
+      "id": 196,
+      "timestamp": null,
+      "date": "2024-04-06",
+      "time": null,
+      "sender": "Fábio Faria",
+      "content": "Desde manhã falando com Alex",
+      "type": "text",
+      "is_edited": false,
+      "attachment": null,
+      "urls": [],
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "UOL — coluna Fábio Serapião, 29/09/2026 (https://noticias.uol.com.br/colunas/fabio-serapiao/2026/09/29/vorcaro-e-ex-ministro-de-bolsonaro-tentaram-conter-crise-de-moraes-e-musk.htm)",
+      "notes": "Segunda das quatro respostas seguidas de Faria; horário aproximado (~20h). Identificação de 'Alex' como Alexandre de Moraes conforme informado pelo usuário, com base em outras conversas entre Vorcaro e Faria."
+    },
+    {
+      "id": 197,
+      "timestamp": null,
+      "date": "2024-04-06",
+      "time": null,
+      "sender": "Fábio Faria",
+      "content": "Ele me mandou logo",
+      "type": "text",
+      "is_edited": false,
+      "attachment": null,
+      "urls": [],
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "UOL — coluna Fábio Serapião, 29/09/2026 (https://noticias.uol.com.br/colunas/fabio-serapiao/2026/09/29/vorcaro-e-ex-ministro-de-bolsonaro-tentaram-conter-crise-de-moraes-e-musk.htm)",
+      "notes": "Terceira das quatro respostas seguidas de Faria; horário aproximado (~20h)."
+    },
+    {
+      "id": 198,
+      "timestamp": null,
+      "date": "2024-04-06",
+      "time": null,
+      "sender": "Fábio Faria",
+      "content": "Pediu pra eu falar c ele",
+      "type": "text",
+      "is_edited": false,
+      "attachment": null,
+      "urls": [],
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "UOL — coluna Fábio Serapião, 29/09/2026 (https://noticias.uol.com.br/colunas/fabio-serapiao/2026/09/29/vorcaro-e-ex-ministro-de-bolsonaro-tentaram-conter-crise-de-moraes-e-musk.htm)",
+      "notes": "Quarta das quatro respostas seguidas de Faria; horário aproximado (~20h)."
+    },
+    {
+      "id": 199,
+      "timestamp": null,
+      "date": "2024-04-06",
+      "time": null,
+      "sender": "DV",
+      "content": "Vc unico (sic)",
+      "type": "text",
+      "is_edited": false,
+      "attachment": null,
+      "urls": [],
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "UOL — coluna Fábio Serapião, 29/09/2026 (https://noticias.uol.com.br/colunas/fabio-serapiao/2026/09/29/vorcaro-e-ex-ministro-de-bolsonaro-tentaram-conter-crise-de-moraes-e-musk.htm)",
+      "notes": "Resposta de Vorcaro; '(sic)' conforme a matéria. Horário aproximado (~20h)."
+    },
+    {
+      "id": 200,
+      "timestamp": null,
+      "date": "2024-04-06",
+      "time": null,
+      "sender": "DV",
+      "content": "Pra resolver isso",
+      "type": "text",
+      "is_edited": false,
+      "attachment": null,
+      "urls": [],
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "UOL — coluna Fábio Serapião, 29/09/2026 (https://noticias.uol.com.br/colunas/fabio-serapiao/2026/09/29/vorcaro-e-ex-ministro-de-bolsonaro-tentaram-conter-crise-de-moraes-e-musk.htm)",
+      "notes": "Horário aproximado (~20h)."
+    },
+    {
+      "id": 201,
+      "timestamp": null,
+      "date": "2024-04-06",
+      "time": null,
+      "sender": "Fábio Faria",
+      "content": "... 1 bi ... EUA pode falar tudo",
+      "type": "text",
+      "is_edited": false,
+      "attachment": null,
+      "urls": [],
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "UOL — coluna Fábio Serapião, 29/09/2026 (https://noticias.uol.com.br/colunas/fabio-serapiao/2026/09/29/vorcaro-e-ex-ministro-de-bolsonaro-tentaram-conter-crise-de-moraes-e-musk.htm)",
+      "notes": "TRECHO PARCIAL literal: apenas os fragmentos '1 bi' e 'EUA pode falar tudo' (entre aspas na matéria); as reticências marcam o texto omitido. Segundo a matéria, Faria explica que a briga é ruim para Moraes porque Musk tem '1 bi' de seguidores e que nos 'EUA pode falar tudo'; o restante é paráfrase e foi omitido, assim como a defesa de Moraes por Vorcaro (X não pode ser usado para cometer crimes). Horário aproximado (~20h)."
+    },
+    {
+      "id": 202,
+      "timestamp": null,
+      "date": "2024-04-06",
+      "time": null,
+      "sender": "DV",
+      "content": "É mas tem que mostrar outro lado pro Elon",
+      "type": "text",
+      "is_edited": false,
+      "attachment": null,
+      "urls": [],
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "UOL — coluna Fábio Serapião, 29/09/2026 (https://noticias.uol.com.br/colunas/fabio-serapiao/2026/09/29/vorcaro-e-ex-ministro-de-bolsonaro-tentaram-conter-crise-de-moraes-e-musk.htm)",
+      "notes": "Remetente: Vorcaro, conforme a matéria (UOL, Serapião, 29/09/2026: 'responde Vorcaro') e confirmado pelo usuário. Segundo a matéria, vem após a defesa de Moraes (X não pode ser usado para cometer crimes; paráfrase omitida). Horário aproximado (~20h)."
+    },
+    {
+      "id": 203,
+      "timestamp": "2024-04-07T13:05:00",
+      "date": "2024-04-07",
+      "time": "13:05:00",
+      "sender": "Fábio Faria",
+      "content": "Hi Elon!\n\nGood news: we signed a contract yesterday and our company will be a Starlink reseller. We will make payment tomorrow. The field here is very open, with interest from the federal government, state governments on the right and on the left. It has everything to be a great success. In fact, Nokia's Latam CEO left there to be our CEO.\n\nI'm following your posts on X about Brazil. Despite being Bolsonaro's former minister, I have great relations with the government and the opposition and, mainly, with the Supreme Court, which I became very close to during the 5G auction.\n\nI am helping to find a way out of this conflict situation between the two sides and I believe that we have made good progress in recent months.\n\nI also want to help preserve X's strong presence here, which is very important for Brazil. I received messages from many ministers, businesspeople, investors asking me to try to broker a solution.\n\nI will be in London this month to participate in an event that I helped organize, with the presence of 5 ministers from the Supreme Court, ministers from the Lula government, opposition parliamentarians, bankers, and businesspeople. I'll be speaking on a panel about AI in elections.\n\nI would like to suggest, if you think it's appropriate, that you have a conversation with Brazilian authorities, including the aforementioned minister Alexandre of the Supreme Court, via video or in person, in the United States, if you're willing.\n\nI am at your disposal.\n\nBest",
+      "type": "text",
+      "is_edited": false,
+      "attachment": null,
+      "urls": [],
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "Captura de tela do usuário (07/04/2024) — WhatsApp Chat - Fábio Faria",
+      "notes": "Captura de tela do WhatsApp (07/04/2024); fuso e segundos não informados (':00' é preenchimento). Versão inicial do texto em inglês, dirigido a 'Elon' (rascunho de mensagem), enviado por Faria a Vorcaro para opinião; mensagem única, com parágrafos separados por linha em branco. Segundo a matéria (UOL, Serapião, 29/09/2026), no mesmo dia Musk postou no X, por volta das 12h, novo ataque a Moraes, e Faria mandou o texto em inglês em resposta a um print enviado por Vorcaro."
+    },
+    {
+      "id": 204,
+      "timestamp": "2024-04-07T13:05:00",
+      "date": "2024-04-07",
+      "time": "13:05:00",
+      "sender": "Fábio Faria",
+      "content": "Oq acha?",
+      "type": "text",
+      "is_edited": false,
+      "attachment": null,
+      "urls": [],
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "Captura de tela do usuário (07/04/2024) — WhatsApp Chat - Fábio Faria",
+      "notes": "Captura de tela do WhatsApp (07/04/2024); fuso e segundos não informados (':00' é preenchimento)."
+    },
+    {
+      "id": 205,
+      "timestamp": "2024-04-07T13:07:00",
+      "date": "2024-04-07",
+      "time": "13:07:00",
+      "sender": "DV",
+      "content": "Achei o texto muito bom",
+      "type": "text",
+      "is_edited": false,
+      "attachment": null,
+      "urls": [],
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "Captura de tela do usuário (07/04/2024) — WhatsApp Chat - Fábio Faria",
+      "notes": "Captura de tela do WhatsApp (07/04/2024); fuso e segundos não informados (':00' é preenchimento). Rótulo da captura: 'Daniel Vorcaro'."
+    },
+    {
+      "id": 206,
+      "timestamp": "2024-04-07T13:07:00",
+      "date": "2024-04-07",
+      "time": "13:07:00",
+      "sender": "DV",
+      "content": "Isso seria via whats app?",
+      "type": "text",
+      "is_edited": false,
+      "attachment": null,
+      "urls": [],
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "Captura de tela do usuário (07/04/2024) — WhatsApp Chat - Fábio Faria",
+      "notes": "Captura de tela do WhatsApp (07/04/2024); fuso e segundos não informados (':00' é preenchimento)."
+    },
+    {
+      "id": 207,
+      "timestamp": "2024-04-07T13:08:00",
+      "date": "2024-04-07",
+      "time": "13:08:00",
+      "sender": "DV",
+      "content": "Acho que tinha que falar um pouco mais da skylink",
+      "type": "text",
+      "is_edited": false,
+      "attachment": null,
+      "urls": [],
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "Captura de tela do usuário (07/04/2024) — WhatsApp Chat - Fábio Faria",
+      "notes": "Captura de tela do WhatsApp (07/04/2024); fuso e segundos não informados (':00' é preenchimento). Grafia conforme a captura ('skylink')."
+    },
+    {
+      "id": 208,
+      "timestamp": "2024-04-07T13:08:00",
+      "date": "2024-04-07",
+      "time": "13:08:00",
+      "sender": "DV",
+      "content": "Mas ta otimo",
+      "type": "text",
+      "is_edited": false,
+      "attachment": null,
+      "urls": [],
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "Captura de tela do usuário (07/04/2024) — WhatsApp Chat - Fábio Faria",
+      "notes": "Captura de tela do WhatsApp (07/04/2024); fuso e segundos não informados (':00' é preenchimento)."
+    },
+    {
+      "id": 209,
+      "timestamp": "2024-04-07T13:10:00",
+      "date": "2024-04-07",
+      "time": "13:10:00",
+      "sender": "Fábio Faria",
+      "content": "Signal",
+      "type": "text",
+      "is_edited": false,
+      "attachment": null,
+      "urls": [],
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "Captura de tela do usuário (07/04/2024) — WhatsApp Chat - Fábio Faria",
+      "notes": "Captura de tela do WhatsApp (07/04/2024); fuso e segundos não informados (':00' é preenchimento)."
+    },
+    {
+      "id": 210,
+      "timestamp": "2024-04-07T13:25:00",
+      "date": "2024-04-07",
+      "time": "13:25:00",
+      "sender": "Fábio Faria",
+      "content": "Falei c Alex",
+      "type": "text",
+      "is_edited": false,
+      "attachment": null,
+      "urls": [],
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "Captura de tela do usuário (07/04/2024) — WhatsApp Chat - Fábio Faria",
+      "notes": "Captura de tela do WhatsApp (07/04/2024); fuso e segundos não informados (':00' é preenchimento). Identificação de 'Alex' como Alexandre de Moraes conforme informado pelo usuário, com base em outras conversas entre Vorcaro e Faria."
+    },
+    {
+      "id": 211,
+      "timestamp": "2024-04-07T13:25:00",
+      "date": "2024-04-07",
+      "time": "13:25:00",
+      "sender": "Fábio Faria",
+      "content": "Ele quer que mande a mensagem",
+      "type": "text",
+      "is_edited": false,
+      "attachment": null,
+      "urls": [],
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "Captura de tela do usuário (07/04/2024) — WhatsApp Chat - Fábio Faria",
+      "notes": "Captura de tela do WhatsApp (07/04/2024); fuso e segundos não informados (':00' é preenchimento)."
+    },
+    {
+      "id": 212,
+      "timestamp": "2024-04-07T13:25:00",
+      "date": "2024-04-07",
+      "time": "13:25:00",
+      "sender": "Fábio Faria",
+      "content": "Oq acha que poderia incluir?",
+      "type": "text",
+      "is_edited": false,
+      "attachment": null,
+      "urls": [],
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "Captura de tela do usuário (07/04/2024, 2ª captura) — WhatsApp Chat - Fábio Faria",
+      "notes": "Captura de tela do WhatsApp (07/04/2024, 2ª captura); fuso e segundos não informados (':00' é preenchimento)."
+    },
+    {
+      "id": 213,
+      "timestamp": "2024-04-07T13:29:00",
+      "date": "2024-04-07",
+      "time": "13:29:00",
+      "sender": "DV",
+      "content": "Acho que ta bom",
+      "type": "text",
+      "is_edited": false,
+      "attachment": null,
+      "urls": [],
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "Captura de tela do usuário (07/04/2024, 2ª captura) — WhatsApp Chat - Fábio Faria",
+      "notes": "Captura de tela do WhatsApp (07/04/2024, 2ª captura); fuso e segundos não informados (':00' é preenchimento). Rótulo da captura: 'Daniel Vorcaro'."
+    },
+    {
+      "id": 214,
+      "timestamp": "2024-04-07T13:29:00",
+      "date": "2024-04-07",
+      "time": "13:29:00",
+      "sender": "DV",
+      "content": "Manda sim",
+      "type": "text",
+      "is_edited": false,
+      "attachment": null,
+      "urls": [],
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "Captura de tela do usuário (07/04/2024, 2ª captura) — WhatsApp Chat - Fábio Faria",
+      "notes": "Captura de tela do WhatsApp (07/04/2024, 2ª captura); fuso e segundos não informados (':00' é preenchimento)."
+    },
+    {
+      "id": 215,
+      "timestamp": "2024-04-07T13:30:00",
+      "date": "2024-04-07",
+      "time": "13:30:00",
+      "sender": "DV",
+      "content": "So coloca um exclamacao no inicio",
+      "type": "text",
+      "is_edited": false,
+      "attachment": null,
+      "urls": [],
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "Captura de tela do usuário (07/04/2024, 2ª captura) — WhatsApp Chat - Fábio Faria",
+      "notes": "Captura de tela do WhatsApp (07/04/2024, 2ª captura); fuso e segundos não informados (':00' é preenchimento). Grafia conforme a captura."
+    },
+    {
+      "id": 216,
+      "timestamp": "2024-04-07T13:30:00",
+      "date": "2024-04-07",
+      "time": "13:30:00",
+      "sender": "DV",
+      "content": "Pea mostrar que ta empolgado com negocjo",
+      "type": "text",
+      "is_edited": false,
+      "attachment": null,
+      "urls": [],
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "Captura de tela do usuário (07/04/2024, 2ª captura) — WhatsApp Chat - Fábio Faria",
+      "notes": "Captura de tela do WhatsApp (07/04/2024, 2ª captura); fuso e segundos não informados (':00' é preenchimento). Grafia conforme a captura ('Pea', 'negocjo')."
+    },
+    {
+      "id": 217,
+      "timestamp": "2024-04-07T13:30:00",
+      "date": "2024-04-07",
+      "time": "13:30:00",
+      "sender": "DV",
+      "content": "Nao falaria do pgto, pra mostrar que ta concluido ja, isso e detalhe",
+      "type": "text",
+      "is_edited": false,
+      "attachment": null,
+      "urls": [],
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "Captura de tela do usuário (07/04/2024, 2ª captura) — WhatsApp Chat - Fábio Faria",
+      "notes": "Captura de tela do WhatsApp (07/04/2024, 2ª captura); fuso e segundos não informados (':00' é preenchimento)."
+    },
+    {
+      "id": 218,
+      "timestamp": "2024-04-07T13:38:00",
+      "date": "2024-04-07",
+      "time": "13:38:00",
+      "sender": "Fábio Faria",
+      "content": "Hi Elon!\n\n! ! ! Good news: we signed a contract yesterday and our company will be a Starlink reseller. We are all very excited. The field here is very open, with interest from the federal government, state governments on the right and on the left. It has everything to be a great success. In fact, Nokia's Latam CEO left there to be our CEO.\n\nI'm following your posts on X about Brazil. Despite being Bolsonaro's former minister, I have great relations with the government and the opposition and, mainly, with the Supreme Court, which I became very close to during the 5G auction.\n\nI am helping to find a way out of this conflict situation between the two sides and I believe that we have made good progress in recent months.\n\nI also want to help preserve X's strong presence here, which is very important for Brazil. I received messages from many ministers, businesspeople, investors asking me to try to broker a solution.\n\nI will be in London this month to participate in an event that I helped organize, with the presence of 5 ministers from the Supreme Court, ministers from the Lula government, opposition parliamentarians, bankers, and businesspeople. I'll be speaking on a panel about AI in elections.\n\nI would like to suggest, if you think it's appropriate, that you have a conversation with Brazilian authorities, including the aforementioned minister Alexandre of the Supreme Court, via video or in person, in the United States, if you're willing.\n\nI am at your disposal.\n\nBest",
+      "type": "text",
+      "is_edited": false,
+      "attachment": null,
+      "urls": [],
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "Captura de tela do usuário (07/04/2024, 2ª captura) — WhatsApp Chat - Fábio Faria",
+      "notes": "Captura de tela do WhatsApp (07/04/2024, 2ª captura); fuso e segundos não informados (':00' é preenchimento). Versão revisada do texto das 13:05, enviada por Faria; em relação à versão inicial, acrescenta '! ! !' antes de 'Good news:' e 'We are all very excited.', e não traz mais a frase 'We will make payment tomorrow.'; demais parágrafos iguais."
+    },
+    {
+      "id": 219,
+      "timestamp": "2024-04-07T15:09:00",
+      "date": "2024-04-07",
+      "time": "15:09:00",
+      "sender": "DV",
+      "content": "Boa",
+      "type": "text",
+      "is_edited": false,
+      "attachment": null,
+      "urls": [],
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "Captura de tela do usuário (07/04/2024, 2ª captura) — WhatsApp Chat - Fábio Faria",
+      "notes": "Captura de tela do WhatsApp (07/04/2024, 2ª captura); fuso e segundos não informados (':00' é preenchimento)."
+    },
+    {
+      "id": 220,
       "timestamp": "2024-04-17T19:25:19",
       "date": "2024-04-17",
       "time": "19:25:19",
@@ -2362,12 +3596,14 @@
       "is_edited": false,
       "attachment": null,
       "urls": [],
-      "forwarded": true,
       "source_page": 174,
-      "source_figure": 174
+      "source_figure": 174,
+      "forwarded": true,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 122,
+      "id": 221,
       "timestamp": "2024-04-17T19:25:34",
       "date": "2024-04-17",
       "time": "19:25:34",
@@ -2378,10 +3614,13 @@
       "attachment": null,
       "urls": [],
       "source_page": 174,
-      "source_figure": 174
+      "source_figure": 174,
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 123,
+      "id": 222,
       "timestamp": "2024-04-17T19:57:34",
       "date": "2024-04-17",
       "time": "19:57:34",
@@ -2392,10 +3631,13 @@
       "attachment": null,
       "urls": [],
       "source_page": 174,
-      "source_figure": 174
+      "source_figure": 174,
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 124,
+      "id": 223,
       "timestamp": "2024-04-17T19:57:43",
       "date": "2024-04-17",
       "time": "19:57:43",
@@ -2406,10 +3648,13 @@
       "attachment": null,
       "urls": [],
       "source_page": 174,
-      "source_figure": 174
+      "source_figure": 174,
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 125,
+      "id": 224,
       "timestamp": "2024-04-17T19:57:50",
       "date": "2024-04-17",
       "time": "19:57:50",
@@ -2420,10 +3665,13 @@
       "attachment": null,
       "urls": [],
       "source_page": 174,
-      "source_figure": 174
+      "source_figure": 174,
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 126,
+      "id": 225,
       "timestamp": "2024-04-17T19:58:05",
       "date": "2024-04-17",
       "time": "19:58:05",
@@ -2434,10 +3682,13 @@
       "attachment": null,
       "urls": [],
       "source_page": 174,
-      "source_figure": 174
+      "source_figure": 174,
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 127,
+      "id": 226,
       "timestamp": "2024-04-17T19:58:13",
       "date": "2024-04-17",
       "time": "19:58:13",
@@ -2448,10 +3699,13 @@
       "attachment": null,
       "urls": [],
       "source_page": 174,
-      "source_figure": 174
+      "source_figure": 174,
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 128,
+      "id": 227,
       "timestamp": "2024-04-18T18:13:07",
       "date": "2024-04-18",
       "time": "18:13:07",
@@ -2462,10 +3716,13 @@
       "attachment": null,
       "urls": [],
       "source_page": 188,
-      "source_figure": 195
+      "source_figure": 195,
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 129,
+      "id": 228,
       "timestamp": "2024-04-18T18:13:26",
       "date": "2024-04-18",
       "time": "18:13:26",
@@ -2476,10 +3733,13 @@
       "attachment": null,
       "urls": [],
       "source_page": 188,
-      "source_figure": 195
+      "source_figure": 195,
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 130,
+      "id": 229,
       "timestamp": "2024-04-18T18:13:34",
       "date": "2024-04-18",
       "time": "18:13:34",
@@ -2490,10 +3750,13 @@
       "attachment": null,
       "urls": [],
       "source_page": 188,
-      "source_figure": 195
+      "source_figure": 195,
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 131,
+      "id": 230,
       "timestamp": "2024-04-18T18:13:41",
       "date": "2024-04-18",
       "time": "18:13:41",
@@ -2504,10 +3767,13 @@
       "attachment": null,
       "urls": [],
       "source_page": 188,
-      "source_figure": 195
+      "source_figure": 195,
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 132,
+      "id": 231,
       "timestamp": "2024-04-18T18:13:46",
       "date": "2024-04-18",
       "time": "18:13:46",
@@ -2518,10 +3784,13 @@
       "attachment": null,
       "urls": [],
       "source_page": 188,
-      "source_figure": 195
+      "source_figure": 195,
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 133,
+      "id": 232,
       "timestamp": "2024-04-18T18:14:14",
       "date": "2024-04-18",
       "time": "18:14:14",
@@ -2532,10 +3801,13 @@
       "attachment": null,
       "urls": [],
       "source_page": 188,
-      "source_figure": 195
+      "source_figure": 195,
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 134,
+      "id": 233,
       "timestamp": "2024-04-25T16:15:56",
       "date": "2024-04-25",
       "time": "16:15:56",
@@ -2546,10 +3818,13 @@
       "attachment": null,
       "urls": [],
       "source_page": 198,
-      "source_figure": 207
+      "source_figure": 207,
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 135,
+      "id": 234,
       "timestamp": "2024-04-25T16:40:43",
       "date": "2024-04-25",
       "time": "16:40:43",
@@ -2561,12 +3836,14 @@
       "urls": [
         "https://braziljournal.com/moraes-fala-sobre-regular-as-big-techs-e-os-riscos-da-ia/"
       ],
-      "forwarded": true,
       "source_page": 198,
-      "source_figure": 207
+      "source_figure": 207,
+      "forwarded": true,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 136,
+      "id": 235,
       "timestamp": "2024-04-25T16:40:50",
       "date": "2024-04-25",
       "time": "16:40:50",
@@ -2577,10 +3854,13 @@
       "attachment": null,
       "urls": [],
       "source_page": 198,
-      "source_figure": 207
+      "source_figure": 207,
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 137,
+      "id": 236,
       "timestamp": "2024-04-25T16:41:30",
       "date": "2024-04-25",
       "time": "16:41:30",
@@ -2591,10 +3871,13 @@
       "attachment": null,
       "urls": [],
       "source_page": 198,
-      "source_figure": 207
+      "source_figure": 207,
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 138,
+      "id": 237,
       "timestamp": "2024-04-25T16:41:43",
       "date": "2024-04-25",
       "time": "16:41:43",
@@ -2605,10 +3888,13 @@
       "attachment": null,
       "urls": [],
       "source_page": 198,
-      "source_figure": 207
+      "source_figure": 207,
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 139,
+      "id": 238,
       "timestamp": "2024-04-25T16:41:57",
       "date": "2024-04-25",
       "time": "16:41:57",
@@ -2618,12 +3904,14 @@
       "is_edited": false,
       "attachment": null,
       "urls": [],
-      "forwarded": true,
       "source_page": 198,
-      "source_figure": 207
+      "source_figure": 207,
+      "forwarded": true,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 140,
+      "id": 239,
       "timestamp": "2024-04-25T16:44:25",
       "date": "2024-04-25",
       "time": "16:44:25",
@@ -2634,10 +3922,13 @@
       "attachment": null,
       "urls": [],
       "source_page": 198,
-      "source_figure": 207
+      "source_figure": 207,
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 141,
+      "id": 240,
       "timestamp": "2024-04-25T16:44:27",
       "date": "2024-04-25",
       "time": "16:44:27",
@@ -2648,10 +3939,13 @@
       "attachment": null,
       "urls": [],
       "source_page": 198,
-      "source_figure": 207
+      "source_figure": 207,
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 142,
+      "id": 241,
       "timestamp": "2024-04-25T16:44:41",
       "date": "2024-04-25",
       "time": "16:44:41",
@@ -2662,10 +3956,13 @@
       "attachment": null,
       "urls": [],
       "source_page": 198,
-      "source_figure": 207
+      "source_figure": 207,
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 143,
+      "id": 242,
       "timestamp": "2024-04-25T16:52:33",
       "date": "2024-04-25",
       "time": "16:52:33",
@@ -2676,10 +3973,13 @@
       "attachment": null,
       "urls": [],
       "source_page": 198,
-      "source_figure": 207
+      "source_figure": 207,
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 144,
+      "id": 243,
       "timestamp": "2024-04-25T16:52:57",
       "date": "2024-04-25",
       "time": "16:52:57",
@@ -2690,10 +3990,13 @@
       "attachment": null,
       "urls": [],
       "source_page": 198,
-      "source_figure": 207
+      "source_figure": 207,
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 145,
+      "id": 244,
       "timestamp": "2024-04-25T17:13:08",
       "date": "2024-04-25",
       "time": "17:13:08",
@@ -2703,12 +4006,14 @@
       "is_edited": false,
       "attachment": null,
       "urls": [],
-      "forwarded": true,
       "source_page": 198,
-      "source_figure": 207
+      "source_figure": 207,
+      "forwarded": true,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 195,
+      "id": 245,
       "timestamp": null,
       "date": "2024-06",
       "time": null,
@@ -2718,13 +4023,13 @@
       "is_edited": false,
       "attachment": null,
       "urls": [],
-      "note": "Dia não informado (jun/2024). Reação de Vorcaro, segundo a matéria, à selfie de Alberto Leite com Toffoli no camarote da final da Liga dos Campeões, em Londres; Vorcaro não estava na cena. Horário não informado.",
-      "source_id": "fork-fabio-faria-piaui-reportagem-sobre-o-relatorio-da-pf",
-      "verification": "imprensa",
-      "date_precision": "month"
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "piauí — reportagem sobre o relatório da PF (Toffoli, Arleen, Alcídia) — https://piaui.uol.com.br/web/toffoli-relatorio-pf-vorcaro-paraiso-fiscal",
+      "notes": "Dia não informado (jun/2024). Reação de Vorcaro, segundo a matéria, à selfie de Alberto Leite com Toffoli no camarote da final da Liga dos Campeões, em Londres; Vorcaro não estava na cena. Horário não informado."
     },
     {
-      "id": 196,
+      "id": 246,
       "timestamp": null,
       "date": "2024-06",
       "time": null,
@@ -2734,13 +4039,45 @@
       "is_edited": false,
       "attachment": null,
       "urls": [],
-      "note": "Resposta de Faria à mensagem anterior. Para a matéria, a frase pressupõe hábito. Horário não informado.",
-      "source_id": "fork-fabio-faria-piaui-reportagem-sobre-o-relatorio-da-pf",
-      "verification": "imprensa",
-      "date_precision": "month"
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "piauí — reportagem sobre o relatório da PF (Toffoli, Arleen, Alcídia) — https://piaui.uol.com.br/web/toffoli-relatorio-pf-vorcaro-paraiso-fiscal",
+      "notes": "Resposta de Faria à mensagem anterior. Para a matéria, a frase pressupõe hábito. Horário não informado."
     },
     {
-      "id": 146,
+      "id": 247,
+      "timestamp": null,
+      "date": "2024-07-16",
+      "time": null,
+      "sender": "DV",
+      "content": "Tem um 'bolsominion' fazendo vídeo fake news. Mostrando casa Orlando, falando que roubei a Caixa (sic). Queria ver se não põe esse cara no bolo",
+      "type": "text",
+      "is_edited": false,
+      "attachment": null,
+      "urls": [],
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "Reportagem fornecida pelo usuário (texto colado em 23/11/2026) — veículo original não identificado",
+      "notes": "Data 16/07/2024 vem da reportagem; horário não informado. Vorcaro reclama de vídeos de um influenciador que, segundo ele, fazia acusações sobre uma casa em Orlando (EUA) e dizia que ele teria roubado a Caixa. '(sic)' conforme a matéria. Posicionada antes das mensagens com horário do mesmo dia."
+    },
+    {
+      "id": 248,
+      "timestamp": null,
+      "date": "2024-07-16",
+      "time": null,
+      "sender": "Fábio Faria",
+      "content": "Nunca ouvi falar. Tem que meter ele no bolo. Rápido. Fakenews",
+      "type": "text",
+      "is_edited": false,
+      "attachment": null,
+      "urls": [],
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "Reportagem fornecida pelo usuário (texto colado em 23/11/2026) — veículo original não identificado",
+      "notes": "Resposta de Faria, após perguntar de quem se tratava (pergunta não transcrita literalmente na matéria, por isso omitida). Horário não informado."
+    },
+    {
+      "id": 249,
       "timestamp": "2024-07-16T21:12:35",
       "date": "2024-07-16",
       "time": "21:12:35",
@@ -2750,12 +4087,14 @@
       "is_edited": false,
       "attachment": null,
       "urls": [],
-      "forwarded": true,
       "source_page": 175,
-      "source_figure": 175
+      "source_figure": 175,
+      "forwarded": true,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 147,
+      "id": 250,
       "timestamp": "2024-07-16T21:12:36",
       "date": "2024-07-16",
       "time": "21:12:36",
@@ -2765,12 +4104,14 @@
       "is_edited": false,
       "attachment": null,
       "urls": [],
-      "forwarded": true,
       "source_page": 175,
-      "source_figure": 175
+      "source_figure": 175,
+      "forwarded": true,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 148,
+      "id": 251,
       "timestamp": "2024-07-16T21:12:42",
       "date": "2024-07-16",
       "time": "21:12:42",
@@ -2781,10 +4122,13 @@
       "attachment": null,
       "urls": [],
       "source_page": 175,
-      "source_figure": 175
+      "source_figure": 175,
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 149,
+      "id": 252,
       "timestamp": "2024-07-16T21:12:46",
       "date": "2024-07-16",
       "time": "21:12:46",
@@ -2795,10 +4139,13 @@
       "attachment": null,
       "urls": [],
       "source_page": 175,
-      "source_figure": 175
+      "source_figure": 175,
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 150,
+      "id": 253,
       "timestamp": "2024-07-17T09:55:15",
       "date": "2024-07-17",
       "time": "09:55:15",
@@ -2809,10 +4156,13 @@
       "attachment": null,
       "urls": [],
       "source_page": 175,
-      "source_figure": 176
+      "source_figure": 176,
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 151,
+      "id": 254,
       "timestamp": "2024-07-17T09:55:20",
       "date": "2024-07-17",
       "time": "09:55:20",
@@ -2823,11 +4173,14 @@
       "attachment": null,
       "urls": [],
       "source_page": 175,
-      "source_figure": 176
+      "source_figure": 176,
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "IPJ-A nº 3298613/2026 — NADIP/DFIN/CGRC/DICOR/PF"
     },
     {
-      "id": 197,
-      "timestamp": "2024-07-23T15:36:14",
+      "id": 255,
+      "timestamp": "2024-07-23T15:36:14-03:00",
       "date": "2024-07-23",
       "time": "15:36:14",
       "sender": "Fábio Faria",
@@ -2836,12 +4189,11 @@
       "is_edited": false,
       "attachment": null,
       "urls": [],
-      "source_id": "fork-fabio-faria-captura-de-tela-anexada-pelo-usuario",
-      "verification": "nao-verificado"
+      "source_ref": "Captura de tela anexada pelo usuário"
     },
     {
-      "id": 198,
-      "timestamp": "2024-07-23T21:12:10",
+      "id": 256,
+      "timestamp": "2024-07-23T21:12:10-03:00",
       "date": "2024-07-23",
       "time": "21:12:10",
       "sender": "DV",
@@ -2850,12 +4202,11 @@
       "is_edited": false,
       "attachment": null,
       "urls": [],
-      "source_id": "fork-fabio-faria-captura-de-tela-anexada-pelo-usuario",
-      "verification": "nao-verificado"
+      "source_ref": "Captura de tela anexada pelo usuário"
     },
     {
-      "id": 199,
-      "timestamp": "2024-07-23T21:12:14",
+      "id": 257,
+      "timestamp": "2024-07-23T21:12:14-03:00",
       "date": "2024-07-23",
       "time": "21:12:14",
       "sender": "DV",
@@ -2864,12 +4215,11 @@
       "is_edited": false,
       "attachment": null,
       "urls": [],
-      "source_id": "fork-fabio-faria-captura-de-tela-anexada-pelo-usuario",
-      "verification": "nao-verificado"
+      "source_ref": "Captura de tela anexada pelo usuário"
     },
     {
-      "id": 200,
-      "timestamp": "2024-07-23T21:13:18",
+      "id": 258,
+      "timestamp": "2024-07-23T21:13:18-03:00",
       "date": "2024-07-23",
       "time": "21:13:18",
       "sender": "Fábio Faria",
@@ -2878,12 +4228,11 @@
       "is_edited": false,
       "attachment": null,
       "urls": [],
-      "source_id": "fork-fabio-faria-captura-de-tela-anexada-pelo-usuario",
-      "verification": "nao-verificado"
+      "source_ref": "Captura de tela anexada pelo usuário"
     },
     {
-      "id": 201,
-      "timestamp": "2024-07-23T21:13:25",
+      "id": 259,
+      "timestamp": "2024-07-23T21:13:25-03:00",
       "date": "2024-07-23",
       "time": "21:13:25",
       "sender": "Fábio Faria",
@@ -2892,12 +4241,11 @@
       "is_edited": false,
       "attachment": null,
       "urls": [],
-      "source_id": "fork-fabio-faria-captura-de-tela-anexada-pelo-usuario",
-      "verification": "nao-verificado"
+      "source_ref": "Captura de tela anexada pelo usuário"
     },
     {
-      "id": 202,
-      "timestamp": "2024-07-23T21:13:45",
+      "id": 260,
+      "timestamp": "2024-07-23T21:13:45-03:00",
       "date": "2024-07-23",
       "time": "21:13:45",
       "sender": "Fábio Faria",
@@ -2906,12 +4254,11 @@
       "is_edited": false,
       "attachment": null,
       "urls": [],
-      "source_id": "fork-fabio-faria-captura-de-tela-anexada-pelo-usuario",
-      "verification": "nao-verificado"
+      "source_ref": "Captura de tela anexada pelo usuário"
     },
     {
-      "id": 203,
-      "timestamp": "2024-07-23T21:15:17",
+      "id": 261,
+      "timestamp": "2024-07-23T21:15:17-03:00",
       "date": "2024-07-23",
       "time": "21:15:17",
       "sender": "Fábio Faria",
@@ -2920,12 +4267,11 @@
       "is_edited": false,
       "attachment": null,
       "urls": [],
-      "source_id": "fork-fabio-faria-captura-de-tela-anexada-pelo-usuario",
-      "verification": "nao-verificado"
+      "source_ref": "Captura de tela anexada pelo usuário"
     },
     {
-      "id": 204,
-      "timestamp": "2024-07-23T21:20:00",
+      "id": 262,
+      "timestamp": "2024-07-23T21:20:00-03:00",
       "date": "2024-07-23",
       "time": "21:20:00",
       "sender": "Fábio Faria",
@@ -2934,12 +4280,11 @@
       "is_edited": false,
       "attachment": null,
       "urls": [],
-      "source_id": "fork-fabio-faria-captura-de-tela-anexada-pelo-usuario",
-      "verification": "nao-verificado"
+      "source_ref": "Captura de tela anexada pelo usuário"
     },
     {
-      "id": 205,
-      "timestamp": "2024-07-23T22:59:24",
+      "id": 263,
+      "timestamp": "2024-07-23T22:59:24-03:00",
       "date": "2024-07-23",
       "time": "22:59:24",
       "sender": "DV",
@@ -2948,12 +4293,11 @@
       "is_edited": false,
       "attachment": null,
       "urls": [],
-      "source_id": "fork-fabio-faria-captura-de-tela-anexada-pelo-usuario",
-      "verification": "nao-verificado"
+      "source_ref": "Captura de tela anexada pelo usuário"
     },
     {
-      "id": 206,
-      "timestamp": "2024-07-23T22:59:30",
+      "id": 264,
+      "timestamp": "2024-07-23T22:59:30-03:00",
       "date": "2024-07-23",
       "time": "22:59:30",
       "sender": "DV",
@@ -2962,12 +4306,11 @@
       "is_edited": false,
       "attachment": null,
       "urls": [],
-      "source_id": "fork-fabio-faria-captura-de-tela-anexada-pelo-usuario",
-      "verification": "nao-verificado"
+      "source_ref": "Captura de tela anexada pelo usuário"
     },
     {
-      "id": 207,
-      "timestamp": "2024-07-23T22:59:35",
+      "id": 265,
+      "timestamp": "2024-07-23T22:59:35-03:00",
       "date": "2024-07-23",
       "time": "22:59:35",
       "sender": "DV",
@@ -2976,12 +4319,11 @@
       "is_edited": false,
       "attachment": null,
       "urls": [],
-      "source_id": "fork-fabio-faria-captura-de-tela-anexada-pelo-usuario",
-      "verification": "nao-verificado"
+      "source_ref": "Captura de tela anexada pelo usuário"
     },
     {
-      "id": 208,
-      "timestamp": "2024-07-23T23:00:16",
+      "id": 266,
+      "timestamp": "2024-07-23T23:00:16-03:00",
       "date": "2024-07-23",
       "time": "23:00:16",
       "sender": "Fábio Faria",
@@ -2990,12 +4332,11 @@
       "is_edited": false,
       "attachment": null,
       "urls": [],
-      "source_id": "fork-fabio-faria-captura-de-tela-anexada-pelo-usuario",
-      "verification": "nao-verificado"
+      "source_ref": "Captura de tela anexada pelo usuário"
     },
     {
-      "id": 209,
-      "timestamp": "2024-07-23T23:00:22",
+      "id": 267,
+      "timestamp": "2024-07-23T23:00:22-03:00",
       "date": "2024-07-23",
       "time": "23:00:22",
       "sender": "Fábio Faria",
@@ -3004,12 +4345,11 @@
       "is_edited": false,
       "attachment": null,
       "urls": [],
-      "source_id": "fork-fabio-faria-captura-de-tela-anexada-pelo-usuario",
-      "verification": "nao-verificado"
+      "source_ref": "Captura de tela anexada pelo usuário"
     },
     {
-      "id": 210,
-      "timestamp": "2024-07-23T23:00:36",
+      "id": 268,
+      "timestamp": "2024-07-23T23:00:36-03:00",
       "date": "2024-07-23",
       "time": "23:00:36",
       "sender": "Fábio Faria",
@@ -3018,12 +4358,11 @@
       "is_edited": false,
       "attachment": null,
       "urls": [],
-      "source_id": "fork-fabio-faria-captura-de-tela-anexada-pelo-usuario",
-      "verification": "nao-verificado"
+      "source_ref": "Captura de tela anexada pelo usuário"
     },
     {
-      "id": 211,
-      "timestamp": "2024-07-23T23:00:48",
+      "id": 269,
+      "timestamp": "2024-07-23T23:00:48-03:00",
       "date": "2024-07-23",
       "time": "23:00:48",
       "sender": "Fábio Faria",
@@ -3032,11 +4371,10 @@
       "is_edited": false,
       "attachment": null,
       "urls": [],
-      "source_id": "fork-fabio-faria-captura-de-tela-anexada-pelo-usuario",
-      "verification": "nao-verificado"
+      "source_ref": "Captura de tela anexada pelo usuário"
     },
     {
-      "id": 212,
+      "id": 270,
       "timestamp": "2024-08-14T08:28:00",
       "date": "2024-08-14",
       "time": "08:28:00",
@@ -3046,12 +4384,13 @@
       "is_edited": false,
       "attachment": null,
       "urls": [],
-      "note": "Segundo a matéria, Faria liga a Vorcaro às 8h28 e falam por sete minutos; o conteúdo da conversa é desconhecido. Segundos e duração exata não informados (':00' é preenchimento).",
-      "source_id": "fork-fabio-faria-piaui-reportagem-sobre-o-relatorio-da-pf",
-      "verification": "imprensa"
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "piauí — reportagem sobre o relatório da PF (Toffoli, Arleen, Alcídia) — https://piaui.uol.com.br/web/toffoli-relatorio-pf-vorcaro-paraiso-fiscal",
+      "notes": "Segundo a matéria, Faria liga a Vorcaro às 8h28 e falam por sete minutos; o conteúdo da conversa é desconhecido. Segundos e duração exata não informados (':00' é preenchimento)."
     },
     {
-      "id": 213,
+      "id": 271,
       "timestamp": "2024-08-14T08:41:00",
       "date": "2024-08-14",
       "time": "08:41:00",
@@ -3061,12 +4400,13 @@
       "is_edited": false,
       "attachment": null,
       "urls": [],
-      "note": "Horário do infográfico (08:41); segundos não informados. Grafia conforme o infográfico; a reportagem traz 'Toffoli'. Data 14/08/2024 vem da reportagem. Vorcaro avisa Faria antes de escrever a Toffoli.",
-      "source_id": "fork-fabio-faria-piaui-infografico-o-whatsapp-de-vorcaro",
-      "verification": "imprensa"
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "piauí — infográfico 'O WhatsApp de Vorcaro' (bloco 'Fábio Faria')",
+      "notes": "Horário do infográfico (08:41); segundos não informados. Grafia conforme o infográfico; a reportagem traz 'Toffoli'. Data 14/08/2024 vem da reportagem. Vorcaro avisa Faria antes de escrever a Toffoli."
     },
     {
-      "id": 214,
+      "id": 272,
       "timestamp": "2024-08-14T08:41:00",
       "date": "2024-08-14",
       "time": "08:41:00",
@@ -3076,27 +4416,29 @@
       "is_edited": false,
       "attachment": null,
       "urls": [],
-      "note": "Grafia conforme o infográfico; a reportagem traz 'aí'. Segundo a matéria, dita ao constatar que o pagamento ligado ao Tayayá foi feito mas não chegou ao destino final.",
-      "source_id": "fork-fabio-faria-piaui-infografico-o-whatsapp-de-vorcaro",
-      "verification": "imprensa"
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "piauí — infográfico 'O WhatsApp de Vorcaro' (bloco 'Fábio Faria')",
+      "notes": "Grafia conforme o infográfico; a reportagem traz 'aí'. Segundo a matéria, dita ao constatar que o pagamento ligado ao Tayayá foi feito mas não chegou ao destino final."
     },
     {
-      "id": 215,
+      "id": 273,
       "timestamp": "2024-08-14T09:02:00",
       "date": "2024-08-14",
       "time": "09:02:00",
       "sender": "Fábio Faria",
       "content": "[áudio de visualização única]",
-      "type": "audio",
+      "type": "audio_view_once",
       "is_edited": false,
       "attachment": null,
       "urls": [],
-      "note": "Áudio de visualização única. Conteúdo do áudio não disponível. Horário do infográfico (09:02).",
-      "source_id": "fork-fabio-faria-piaui-infografico-o-whatsapp-de-vorcaro",
-      "verification": "imprensa"
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "piauí — infográfico 'O WhatsApp de Vorcaro' (bloco 'Fábio Faria')",
+      "notes": "Conteúdo do áudio não disponível. Horário do infográfico (09:02)."
     },
     {
-      "id": 216,
+      "id": 274,
       "timestamp": "2024-08-14T09:02:00",
       "date": "2024-08-14",
       "time": "09:02:00",
@@ -3106,12 +4448,13 @@
       "is_edited": false,
       "attachment": null,
       "urls": [],
-      "note": "Horário do infográfico (09:02). O infográfico não identifica 'Bianco' nem 'T'. A matéria diz que Faria pede a Vorcaro que resolva o assunto até o dia seguinte.",
-      "source_id": "fork-fabio-faria-piaui-infografico-o-whatsapp-de-vorcaro",
-      "verification": "imprensa"
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "piauí — infográfico 'O WhatsApp de Vorcaro' (bloco 'Fábio Faria')",
+      "notes": "Horário do infográfico (09:02). O infográfico não identifica 'Bianco' nem 'T'. A matéria diz que Faria pede a Vorcaro que resolva o assunto até o dia seguinte."
     },
     {
-      "id": 217,
+      "id": 275,
       "timestamp": null,
       "date": "2024-08-26",
       "time": null,
@@ -3121,9 +4464,634 @@
       "is_edited": false,
       "attachment": null,
       "urls": [],
-      "note": "Horário não informado. Segundo a matéria, Vorcaro respondeu que tinha compromisso e sugeriu o fim da tarde, e Faria disse que confirmaria (paráfrases omitidas). Sem registro do desfecho.",
-      "source_id": "fork-fabio-faria-piaui-reportagem-sobre-o-relatorio-da-pf",
-      "verification": "imprensa"
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "piauí — reportagem sobre o relatório da PF (Toffoli, Arleen, Alcídia) — https://piaui.uol.com.br/web/toffoli-relatorio-pf-vorcaro-paraiso-fiscal",
+      "notes": "Horário não informado. Segundo a matéria, Vorcaro respondeu que tinha compromisso e sugeriu o fim da tarde, e Faria disse que confirmaria (paráfrases omitidas). Sem registro do desfecho."
+    },
+    {
+      "id": 276,
+      "timestamp": null,
+      "date": "2024-09",
+      "time": null,
+      "sender": "Fábio Faria",
+      "content": "Matou a gente.",
+      "type": "text",
+      "is_edited": false,
+      "attachment": null,
+      "urls": [],
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "piauí — reportagem sobre o relatório da PF (Toffoli, Arleen, Alcídia) — https://piaui.uol.com.br/web/toffoli-relatorio-pf-vorcaro-paraiso-fiscal",
+      "notes": "Sem data na reportagem da piauí, que situa a mensagem 'dias antes' do julgamento original da Alcídia, depois da virada de voto de Toffoli. O mês 2024-09 é ESTIMATIVA a partir de fontes externas: o julgamento da Raízen (ARE 1312127), em que a União venceu, foi concluído em 16/09/2024, e o da Alcídia, adiado após vista de Kassio Nunes Marques, foi retomado e concluído em 01/10/2024. Dia e horário desconhecidos. Destinatário: Vorcaro, conforme Diário de Pernambuco e O Globo (11/09/2026). Posicionada no fim do arquivo."
+    },
+    {
+      "id": 277,
+      "timestamp": null,
+      "date": "2024-09",
+      "time": null,
+      "sender": "Fábio Faria",
+      "content": "Comecei a suar.",
+      "type": "text",
+      "is_edited": false,
+      "attachment": null,
+      "urls": [],
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "piauí — reportagem sobre o relatório da PF (Toffoli, Arleen, Alcídia) — https://piaui.uol.com.br/web/toffoli-relatorio-pf-vorcaro-paraiso-fiscal",
+      "notes": "Mesma situação da mensagem anterior (mês estimado, dia e horário desconhecidos)."
+    },
+    {
+      "id": 278,
+      "timestamp": null,
+      "date": "2024-09",
+      "time": null,
+      "sender": "Fábio Faria",
+      "content": "Pqp.",
+      "type": "text",
+      "is_edited": false,
+      "attachment": null,
+      "urls": [],
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "piauí — reportagem sobre o relatório da PF (Toffoli, Arleen, Alcídia) — https://piaui.uol.com.br/web/toffoli-relatorio-pf-vorcaro-paraiso-fiscal",
+      "notes": "Mesma situação da mensagem anterior (mês estimado, dia e horário desconhecidos)."
+    },
+    {
+      "id": 279,
+      "timestamp": null,
+      "date": "2024-09",
+      "time": null,
+      "sender": "Fábio Faria",
+      "content": "Me ligou maluco",
+      "type": "text",
+      "is_edited": false,
+      "attachment": null,
+      "urls": [],
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "Reportagem fornecida pelo usuário em 26/11/2026 — veículo original não identificado",
+      "notes": "Data parcial: a reportagem informa setembro de 2024, sem dia nem horário. Posicionada após as três mensagens de 2024-09 já existentes ('Matou a gente.', 'Comecei a suar.', 'Pqp.'), cuja data é estimativa; a ordem relativa entre os dois grupos é desconhecida. Primeira de seis mensagens seguidas de Faria, na ordem fornecida. Quem ligou não é identificado no trecho."
+    },
+    {
+      "id": 280,
+      "timestamp": null,
+      "date": "2024-09",
+      "time": null,
+      "sender": "Fábio Faria",
+      "content": "Ele tá dentro com a gente. Foi bom pra saber.",
+      "type": "text",
+      "is_edited": false,
+      "attachment": null,
+      "urls": [],
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "Reportagem fornecida pelo usuário em 26/11/2026 — veículo original não identificado",
+      "notes": "Mesma situação da mensagem anterior (setembro de 2024, dia e horário não informados). 'Ele' não é identificado no trecho."
+    },
+    {
+      "id": 281,
+      "timestamp": null,
+      "date": "2024-09",
+      "time": null,
+      "sender": "Fábio Faria",
+      "content": "O Kassio achou que tinha boi na linha",
+      "type": "text",
+      "is_edited": false,
+      "attachment": null,
+      "urls": [],
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "Reportagem fornecida pelo usuário em 26/11/2026 — veículo original não identificado",
+      "notes": "Mesma situação da mensagem anterior. 'Kassio' não identificado no trecho."
+    },
+    {
+      "id": 282,
+      "timestamp": null,
+      "date": "2024-09",
+      "time": null,
+      "sender": "Fábio Faria",
+      "content": "O Esteves é amigo do Gilmar",
+      "type": "text",
+      "is_edited": false,
+      "attachment": null,
+      "urls": [],
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "Reportagem fornecida pelo usuário em 26/11/2026 — veículo original não identificado",
+      "notes": "Mesma situação da mensagem anterior. 'Esteves' e 'Gilmar' não identificados no trecho; 'Esteves' também aparece na mensagem de 03/04/2024 ('Seu amigo Esteves vai dar pulos de raiva rsrs')."
+    },
+    {
+      "id": 283,
+      "timestamp": null,
+      "date": "2024-09",
+      "time": null,
+      "sender": "Fábio Faria",
+      "content": "Foi só achismo do Kassio e já falei que o André estava firme",
+      "type": "text",
+      "is_edited": false,
+      "attachment": null,
+      "urls": [],
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "Reportagem fornecida pelo usuário em 26/11/2026 — veículo original não identificado",
+      "notes": "Mesma situação da mensagem anterior. 'Kassio' e 'André' não identificados no trecho."
+    },
+    {
+      "id": 284,
+      "timestamp": null,
+      "date": "2024-09",
+      "time": null,
+      "sender": "Fábio Faria",
+      "content": "Fui pra cima do André com tudo",
+      "type": "text",
+      "is_edited": false,
+      "attachment": null,
+      "urls": [],
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "Reportagem fornecida pelo usuário em 26/11/2026 — veículo original não identificado",
+      "notes": "Mesma situação da mensagem anterior. Última das seis mensagens seguidas de Faria."
+    },
+    {
+      "id": 285,
+      "timestamp": "2024-10-03T13:32:31-03:00",
+      "date": "2024-10-03",
+      "time": "13:32:31",
+      "sender": "DV",
+      "content": "Itau passou dos limites",
+      "type": "text",
+      "is_edited": false,
+      "attachment": null,
+      "urls": [],
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "Captura de tela do usuário (imagem 2 — 03/10/2024) — WhatsApp Chat - Fábio Faria",
+      "notes": "Captura de tela do WhatsApp (03/10/2024, fuso -03:00)."
+    },
+    {
+      "id": 286,
+      "timestamp": "2024-10-03T13:32:38-03:00",
+      "date": "2024-10-03",
+      "time": "13:32:38",
+      "sender": "DV",
+      "content": "Olha a materia que vem do itau",
+      "type": "text",
+      "is_edited": false,
+      "attachment": null,
+      "urls": [],
+      "forwarded": true,
+      "quoted": null,
+      "source_ref": "Captura de tela do usuário (imagem 2 — 03/10/2024) — WhatsApp Chat - Fábio Faria",
+      "notes": "Captura de tela do WhatsApp (03/10/2024, fuso -03:00)."
+    },
+    {
+      "id": 287,
+      "timestamp": "2024-10-03T13:32:42-03:00",
+      "date": "2024-10-03",
+      "time": "13:32:42",
+      "sender": "DV",
+      "content": "Manda pro alex e pro rodrigo",
+      "type": "text",
+      "is_edited": false,
+      "attachment": null,
+      "urls": [],
+      "forwarded": true,
+      "quoted": null,
+      "source_ref": "Captura de tela do usuário (imagem 2 — 03/10/2024) — WhatsApp Chat - Fábio Faria",
+      "notes": "Captura de tela do WhatsApp (03/10/2024, fuso -03:00)."
+    },
+    {
+      "id": 288,
+      "timestamp": "2024-10-03T13:32:50-03:00",
+      "date": "2024-10-03",
+      "time": "13:32:50",
+      "sender": "DV",
+      "content": "Eu vou entrsr na justiça contra pedro na fisica",
+      "type": "text",
+      "is_edited": false,
+      "attachment": null,
+      "urls": [],
+      "forwarded": true,
+      "quoted": null,
+      "source_ref": "Captura de tela do usuário (imagem 2 — 03/10/2024) — WhatsApp Chat - Fábio Faria",
+      "notes": "Captura de tela do WhatsApp (03/10/2024, fuso -03:00). Grafia conforme a captura ('entrsr')."
+    },
+    {
+      "id": 289,
+      "timestamp": "2024-10-03T13:39:47-03:00",
+      "date": "2024-10-03",
+      "time": "13:39:47",
+      "sender": "Fábio Faria",
+      "content": "Que fdp",
+      "type": "text",
+      "is_edited": false,
+      "attachment": null,
+      "urls": [],
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "Captura de tela do usuário (imagem 2 — 03/10/2024) — WhatsApp Chat - Fábio Faria",
+      "notes": "Captura de tela do WhatsApp (03/10/2024, fuso -03:00)."
+    },
+    {
+      "id": 290,
+      "timestamp": "2024-10-03T13:40:05-03:00",
+      "date": "2024-10-03",
+      "time": "13:40:05",
+      "sender": "Fábio Faria",
+      "content": "A Consuelo se coloca como a PF",
+      "type": "text",
+      "is_edited": false,
+      "attachment": null,
+      "urls": [],
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "Captura de tela do usuário (imagem 2 — 03/10/2024) — WhatsApp Chat - Fábio Faria",
+      "notes": "Captura de tela do WhatsApp (03/10/2024, fuso -03:00)."
+    },
+    {
+      "id": 291,
+      "timestamp": "2024-10-03T13:40:10-03:00",
+      "date": "2024-10-03",
+      "time": "13:40:10",
+      "sender": "Fábio Faria",
+      "content": "Ou o MP",
+      "type": "text",
+      "is_edited": false,
+      "attachment": null,
+      "urls": [],
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "Captura de tela do usuário (imagem 2 — 03/10/2024) — WhatsApp Chat - Fábio Faria",
+      "notes": "Captura de tela do WhatsApp (03/10/2024, fuso -03:00)."
+    },
+    {
+      "id": 292,
+      "timestamp": "2024-10-03T13:40:53-03:00",
+      "date": "2024-10-03",
+      "time": "13:40:53",
+      "sender": "Fábio Faria",
+      "content": "Mandei pro Alexandre",
+      "type": "text",
+      "is_edited": false,
+      "attachment": null,
+      "urls": [],
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "Captura de tela do usuário (imagem 2 — 03/10/2024) — WhatsApp Chat - Fábio Faria",
+      "notes": "Captura de tela do WhatsApp (03/10/2024, fuso -03:00)."
+    },
+    {
+      "id": 293,
+      "timestamp": "2024-10-03T13:41:05-03:00",
+      "date": "2024-10-03",
+      "time": "13:41:05",
+      "sender": "Fábio Faria",
+      "content": "Pedi pra ele mandar pro Rodrigo",
+      "type": "text",
+      "is_edited": false,
+      "attachment": null,
+      "urls": [],
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "Captura de tela do usuário (imagem 2 — 03/10/2024) — WhatsApp Chat - Fábio Faria",
+      "notes": "Captura de tela do WhatsApp (03/10/2024, fuso -03:00)."
+    },
+    {
+      "id": 294,
+      "timestamp": "2024-10-03T13:41:38-03:00",
+      "date": "2024-10-03",
+      "time": "13:41:38",
+      "sender": "DV",
+      "content": "Vao se arrepender",
+      "type": "text",
+      "is_edited": false,
+      "attachment": null,
+      "urls": [],
+      "forwarded": true,
+      "quoted": null,
+      "source_ref": "Captura de tela do usuário (imagem 1 — 03/10/2024) — WhatsApp Chat - Fábio Faria",
+      "notes": "Captura de tela do WhatsApp (03/10/2024, fuso -03:00)."
+    },
+    {
+      "id": 295,
+      "timestamp": "2024-10-03T13:42:04-03:00",
+      "date": "2024-10-03",
+      "time": "13:42:04",
+      "sender": "Fábio Faria",
+      "content": "Ja saiu a revista?",
+      "type": "text",
+      "is_edited": false,
+      "attachment": null,
+      "urls": [],
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "Captura de tela do usuário (imagem 1 — 03/10/2024) — WhatsApp Chat - Fábio Faria",
+      "notes": "Captura de tela do WhatsApp (03/10/2024, fuso -03:00)."
+    },
+    {
+      "id": 296,
+      "timestamp": "2024-10-03T13:42:10-03:00",
+      "date": "2024-10-03",
+      "time": "13:42:10",
+      "sender": "Fábio Faria",
+      "content": "Tem a matéria aí?",
+      "type": "text",
+      "is_edited": false,
+      "attachment": null,
+      "urls": [],
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "Captura de tela do usuário (imagem 1 — 03/10/2024) — WhatsApp Chat - Fábio Faria",
+      "notes": "Captura de tela do WhatsApp (03/10/2024, fuso -03:00). Mesmo horário da mensagem seguinte; ordem conforme a captura."
+    },
+    {
+      "id": 297,
+      "timestamp": "2024-10-03T13:42:10-03:00",
+      "date": "2024-10-03",
+      "time": "13:42:10",
+      "sender": "DV",
+      "content": "Sai amanha cedo",
+      "type": "text",
+      "is_edited": false,
+      "attachment": null,
+      "urls": [],
+      "forwarded": true,
+      "quoted": null,
+      "source_ref": "Captura de tela do usuário (imagem 1 — 03/10/2024) — WhatsApp Chat - Fábio Faria",
+      "notes": "Captura de tela do WhatsApp (03/10/2024, fuso -03:00)."
+    },
+    {
+      "id": 298,
+      "timestamp": "2024-10-03T13:42:16-03:00",
+      "date": "2024-10-03",
+      "time": "13:42:16",
+      "sender": "DV",
+      "content": "Presente aniversário",
+      "type": "text",
+      "is_edited": false,
+      "attachment": null,
+      "urls": [],
+      "forwarded": true,
+      "quoted": null,
+      "source_ref": "Captura de tela do usuário (imagem 1 — 03/10/2024) — WhatsApp Chat - Fábio Faria",
+      "notes": "Captura de tela do WhatsApp (03/10/2024, fuso -03:00)."
+    },
+    {
+      "id": 299,
+      "timestamp": "2024-10-03T13:42:44-03:00",
+      "date": "2024-10-03",
+      "time": "13:42:44",
+      "sender": "DV",
+      "content": "vou por o pedro e filho no leo dias. Esse cara vai levantar da cadeira",
+      "type": "text",
+      "is_edited": false,
+      "attachment": null,
+      "urls": [],
+      "forwarded": true,
+      "quoted": null,
+      "source_ref": "Captura de tela do usuário (imagem 1 — 03/10/2024) — WhatsApp Chat - Fábio Faria",
+      "notes": "Captura de tela do WhatsApp (03/10/2024, fuso -03:00)."
+    },
+    {
+      "id": 300,
+      "timestamp": "2024-10-03T13:42:59-03:00",
+      "date": "2024-10-03",
+      "time": "13:42:59",
+      "sender": "Fábio Faria",
+      "content": "Tem que ir pra cima",
+      "type": "text",
+      "is_edited": false,
+      "attachment": null,
+      "urls": [],
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "Captura de tela do usuário (imagem 1 — 03/10/2024) — WhatsApp Chat - Fábio Faria",
+      "notes": "Captura de tela do WhatsApp (03/10/2024, fuso -03:00)."
+    },
+    {
+      "id": 301,
+      "timestamp": "2024-10-03T13:43:11-03:00",
+      "date": "2024-10-03",
+      "time": "13:43:11",
+      "sender": "Fábio Faria",
+      "content": "Guerra eh guerra",
+      "type": "text",
+      "is_edited": false,
+      "attachment": null,
+      "urls": [],
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "Captura de tela do usuário (imagem 1 — 03/10/2024) — WhatsApp Chat - Fábio Faria",
+      "notes": "Captura de tela do WhatsApp (03/10/2024, fuso -03:00)."
+    },
+    {
+      "id": 302,
+      "timestamp": "2024-10-03T14:13:34-03:00",
+      "date": "2024-10-03",
+      "time": "14:13:34",
+      "sender": "DV",
+      "content": "Esses caras vao arrepender muito",
+      "type": "text",
+      "is_edited": false,
+      "attachment": null,
+      "urls": [],
+      "forwarded": true,
+      "quoted": null,
+      "source_ref": "Captura de tela do usuário (imagem 1 — 03/10/2024) — WhatsApp Chat - Fábio Faria",
+      "notes": "Captura de tela do WhatsApp (03/10/2024, fuso -03:00)."
+    },
+    {
+      "id": 303,
+      "timestamp": "2024-10-03T14:13:41-03:00",
+      "date": "2024-10-03",
+      "time": "14:13:41",
+      "sender": "DV",
+      "content": "Eu to entrando contra eles na fisica agora",
+      "type": "text",
+      "is_edited": false,
+      "attachment": null,
+      "urls": [],
+      "forwarded": true,
+      "quoted": null,
+      "source_ref": "Captura de tela do usuário (imagem 3 — 03/10/2024) — WhatsApp Chat - Fábio Faria",
+      "notes": "Captura de tela do WhatsApp (03/10/2024, fuso -03:00)."
+    },
+    {
+      "id": 304,
+      "timestamp": "2024-10-03T14:16:13-03:00",
+      "date": "2024-10-03",
+      "time": "14:16:13",
+      "sender": "Fábio Faria",
+      "content": "Seria legal a Vivi assinar",
+      "type": "text",
+      "is_edited": false,
+      "attachment": null,
+      "urls": [],
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "Captura de tela do usuário (imagem 3 — 03/10/2024) — WhatsApp Chat - Fábio Faria",
+      "notes": "Captura de tela do WhatsApp (03/10/2024, fuso -03:00). Antes registrada sem data (reportagem colada em 15/12/2026); data e horário agora confirmados pela captura de tela."
+    },
+    {
+      "id": 305,
+      "timestamp": "2024-10-03T14:16:21-03:00",
+      "date": "2024-10-03",
+      "time": "14:16:21",
+      "sender": "Fábio Faria",
+      "content": "Não sei se o Alexandre autorizaria",
+      "type": "text",
+      "is_edited": false,
+      "attachment": null,
+      "urls": [],
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "Captura de tela do usuário (imagem 3 — 03/10/2024) — WhatsApp Chat - Fábio Faria",
+      "notes": "Captura de tela do WhatsApp (03/10/2024, fuso -03:00). Antes registrada sem data; data e horário agora confirmados pela captura de tela."
+    },
+    {
+      "id": 306,
+      "timestamp": "2024-10-03T14:29:49-03:00",
+      "date": "2024-10-03",
+      "time": "14:29:49",
+      "sender": "DV",
+      "content": "Lpois e",
+      "type": "text",
+      "is_edited": false,
+      "attachment": null,
+      "urls": [],
+      "forwarded": true,
+      "quoted": null,
+      "source_ref": "Captura de tela do usuário (imagem 3 — 03/10/2024) — WhatsApp Chat - Fábio Faria",
+      "notes": "Captura de tela do WhatsApp (03/10/2024, fuso -03:00). Grafia conforme a captura."
+    },
+    {
+      "id": 307,
+      "timestamp": "2024-10-03T14:29:51-03:00",
+      "date": "2024-10-03",
+      "time": "14:29:51",
+      "sender": "DV",
+      "content": "Seria mesmo",
+      "type": "text",
+      "is_edited": false,
+      "attachment": null,
+      "urls": [],
+      "forwarded": true,
+      "quoted": null,
+      "source_ref": "Captura de tela do usuário (imagem 3 — 03/10/2024) — WhatsApp Chat - Fábio Faria",
+      "notes": "Captura de tela do WhatsApp (03/10/2024, fuso -03:00)."
+    },
+    {
+      "id": 308,
+      "timestamp": "2024-10-03T14:39:47-03:00",
+      "date": "2024-10-03",
+      "time": "14:39:47",
+      "sender": "DV",
+      "content": "Ciro tem boa relaxao com rodrigo maia?",
+      "type": "text",
+      "is_edited": false,
+      "attachment": null,
+      "urls": [],
+      "forwarded": true,
+      "quoted": null,
+      "source_ref": "Captura de tela do usuário (imagem 3 — 03/10/2024) — WhatsApp Chat - Fábio Faria",
+      "notes": "Captura de tela do WhatsApp (03/10/2024, fuso -03:00). Grafia conforme a captura ('relaxao')."
+    },
+    {
+      "id": 309,
+      "timestamp": "2024-10-03T14:40:29-03:00",
+      "date": "2024-10-03",
+      "time": "14:40:29",
+      "sender": "Fábio Faria",
+      "content": "Igual a mim",
+      "type": "text",
+      "is_edited": false,
+      "attachment": null,
+      "urls": [],
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "Captura de tela do usuário (imagem 3 — 03/10/2024) — WhatsApp Chat - Fábio Faria",
+      "notes": "Captura de tela do WhatsApp (03/10/2024, fuso -03:00)."
+    },
+    {
+      "id": 310,
+      "timestamp": "2024-10-03T14:40:38-03:00",
+      "date": "2024-10-03",
+      "time": "14:40:38",
+      "sender": "Fábio Faria",
+      "content": "Ciro apoiou o Artur",
+      "type": "text",
+      "is_edited": false,
+      "attachment": null,
+      "urls": [],
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "Captura de tela do usuário (imagem 3 — 03/10/2024) — WhatsApp Chat - Fábio Faria",
+      "notes": "Captura de tela do WhatsApp (03/10/2024, fuso -03:00)."
+    },
+    {
+      "id": 311,
+      "timestamp": "2024-10-03T14:40:50-03:00",
+      "date": "2024-10-03",
+      "time": "14:40:50",
+      "sender": "Fábio Faria",
+      "content": "Rodrigo o Baleia",
+      "type": "text",
+      "is_edited": false,
+      "attachment": null,
+      "urls": [],
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "Captura de tela do usuário (imagem 3 — 03/10/2024) — WhatsApp Chat - Fábio Faria",
+      "notes": "Captura de tela do WhatsApp (03/10/2024, fuso -03:00)."
+    },
+    {
+      "id": 312,
+      "timestamp": "2024-10-03T14:41:44-03:00",
+      "date": "2024-10-03",
+      "time": "14:41:44",
+      "sender": "DV",
+      "content": "Ligacao do ciro pra ele",
+      "type": "text",
+      "is_edited": false,
+      "attachment": null,
+      "urls": [],
+      "forwarded": true,
+      "quoted": null,
+      "source_ref": "Captura de tela do usuário (imagem 3 — 03/10/2024) — WhatsApp Chat - Fábio Faria",
+      "notes": "Captura de tela do WhatsApp (03/10/2024, fuso -03:00)."
+    },
+    {
+      "id": 313,
+      "timestamp": "2024-10-03T14:41:52-03:00",
+      "date": "2024-10-03",
+      "time": "14:41:52",
+      "sender": "DV",
+      "content": "Pode ser complementar ao alexandre nao acha?",
+      "type": "text",
+      "is_edited": false,
+      "attachment": null,
+      "urls": [],
+      "forwarded": true,
+      "quoted": null,
+      "source_ref": "Captura de tela do usuário (imagem 3 — 03/10/2024) — WhatsApp Chat - Fábio Faria",
+      "notes": "Captura de tela do WhatsApp (03/10/2024, fuso -03:00)."
+    },
+    {
+      "id": 314,
+      "timestamp": null,
+      "date": "2024-10-03",
+      "time": null,
+      "sender": "Fábio Faria",
+      "content": "... o que merece é um aperto do Alexandre ... o recado pro Itaú",
+      "type": "text",
+      "is_edited": false,
+      "attachment": null,
+      "urls": [],
+      "forwarded": false,
+      "quoted": null,
+      "source_ref": "Reportagem colada pelo usuário em 15/12/2026 — mensagens extraídas pela PF do celular de Vorcaro (conversa com Fábio Faria sobre a revista piauí); veículo original não identificado",
+      "notes": "TRECHO PARCIAL literal: apenas os fragmentos 'o que merece é um aperto do Alexandre' e 'o recado pro Itaú' (entre aspas na reportagem); as reticências marcam o texto omitido. Segundo a reportagem, Faria discordou da sugestão de Vorcaro de que 'Ciro' conversasse com Maia e escreveu isso para que Maia levasse o recado ao Itaú; para a PF, 'Ciro' seria o senador Ciro Nogueira (PP-PI) e Maia seria Rodrigo Maia, então presidente da Confederação Nacional das Instituições Financeiras. O restante é paráfrase e foi omitido (envio de reportagem da piauí a 'Alexandre' com pedido de encaminhamento a 'Rodrigo'; resposta de Vorcaro de que achava difícil Moraes pressionar alguém). Data e horário não informados; ordem em relação às anteriores segue a da reportagem. Atualização: data 03/10/2024 INFERIDA — as capturas de tela do mesmo episódio (Vorcaro: 'Ciro tem boa relaxao com rodrigo maia?', 14:39:47) mostram a troca descrita pela reportagem, mas a mensagem em si não aparece nas capturas; horário desconhecido. Posicionada após 14:41:52 por ser a última da sequência; a ordem exata em relação às mensagens das 14:39–14:41 é desconhecida."
     }
   ],
   "index": {
@@ -3131,200 +5099,230 @@
       {
         "date": "2023-10-24",
         "message_count": 3,
-        "first_message_id": 152,
-        "last_message_id": 154
+        "first_message_id": 1,
+        "last_message_id": 3
       },
       {
         "date": "2023-10-25",
         "message_count": 17,
-        "first_message_id": 155,
-        "last_message_id": 171
+        "first_message_id": 4,
+        "last_message_id": 20
       },
       {
         "date": "2023-10-31",
         "message_count": 1,
-        "first_message_id": 172,
-        "last_message_id": 172
+        "first_message_id": 21,
+        "last_message_id": 21
       },
       {
         "date": "2023-11",
         "message_count": 2,
-        "first_message_id": 173,
-        "last_message_id": 174
+        "first_message_id": 22,
+        "last_message_id": 23
       },
       {
         "date": "2023-11-13",
         "message_count": 3,
-        "first_message_id": 175,
-        "last_message_id": 177
+        "first_message_id": 24,
+        "last_message_id": 26
       },
       {
         "date": "2023-11-15",
         "message_count": 5,
-        "first_message_id": 178,
-        "last_message_id": 182
+        "first_message_id": 27,
+        "last_message_id": 31
       },
       {
         "date": "2023-12-21",
         "message_count": 11,
-        "first_message_id": 1,
-        "last_message_id": 11
+        "first_message_id": 32,
+        "last_message_id": 42
       },
       {
         "date": "2023-12-26",
         "message_count": 8,
-        "first_message_id": 12,
-        "last_message_id": 19
+        "first_message_id": 43,
+        "last_message_id": 50
       },
       {
         "date": "2023-12-27",
         "message_count": 11,
-        "first_message_id": 20,
-        "last_message_id": 30
+        "first_message_id": 51,
+        "last_message_id": 61
       },
       {
         "date": "2024-01-12",
         "message_count": 1,
-        "first_message_id": 31,
-        "last_message_id": 31
+        "first_message_id": 62,
+        "last_message_id": 62
       },
       {
         "date": "2024-01-15",
         "message_count": 6,
-        "first_message_id": 32,
-        "last_message_id": 37
+        "first_message_id": 63,
+        "last_message_id": 68
       },
       {
         "date": "2024-01-17",
         "message_count": 2,
-        "first_message_id": 38,
-        "last_message_id": 39
+        "first_message_id": 69,
+        "last_message_id": 70
       },
       {
         "date": "2024-01-23",
         "message_count": 3,
-        "first_message_id": 40,
-        "last_message_id": 42
+        "first_message_id": 71,
+        "last_message_id": 73
       },
       {
         "date": "2024-01-30",
         "message_count": 10,
-        "first_message_id": 43,
-        "last_message_id": 52
+        "first_message_id": 74,
+        "last_message_id": 83
       },
       {
         "date": "2024-01-31",
         "message_count": 7,
-        "first_message_id": 53,
-        "last_message_id": 59
+        "first_message_id": 84,
+        "last_message_id": 90
       },
       {
         "date": "2024-02-09",
-        "message_count": 1,
-        "first_message_id": 183,
-        "last_message_id": 183
+        "message_count": 9,
+        "first_message_id": 91,
+        "last_message_id": 99
       },
       {
         "date": "2024-02-18",
         "message_count": 1,
-        "first_message_id": 184,
-        "last_message_id": 184
+        "first_message_id": 100,
+        "last_message_id": 100
       },
       {
         "date": "2024-02-19",
         "message_count": 4,
-        "first_message_id": 185,
-        "last_message_id": 188
+        "first_message_id": 101,
+        "last_message_id": 104
+      },
+      {
+        "date": "2024-03",
+        "message_count": 1,
+        "first_message_id": 105,
+        "last_message_id": 105
       },
       {
         "date": "2024-03-13",
         "message_count": 22,
-        "first_message_id": 60,
-        "last_message_id": 81
+        "first_message_id": 106,
+        "last_message_id": 127
       },
       {
         "date": "2024-03-15",
         "message_count": 16,
-        "first_message_id": 82,
-        "last_message_id": 97
+        "first_message_id": 128,
+        "last_message_id": 143
+      },
+      {
+        "date": "2024-03-28",
+        "message_count": 22,
+        "first_message_id": 144,
+        "last_message_id": 165
       },
       {
         "date": "2024-03-29",
         "message_count": 5,
-        "first_message_id": 189,
-        "last_message_id": 193
+        "first_message_id": 166,
+        "last_message_id": 170
       },
       {
         "date": "2024-04",
         "message_count": 1,
-        "first_message_id": 194,
-        "last_message_id": 194
+        "first_message_id": 171,
+        "last_message_id": 171
       },
       {
         "date": "2024-04-03",
         "message_count": 14,
-        "first_message_id": 98,
-        "last_message_id": 111
+        "first_message_id": 172,
+        "last_message_id": 185
       },
       {
         "date": "2024-04-06",
-        "message_count": 9,
-        "first_message_id": 112,
-        "last_message_id": 120
+        "message_count": 17,
+        "first_message_id": 186,
+        "last_message_id": 202
+      },
+      {
+        "date": "2024-04-07",
+        "message_count": 17,
+        "first_message_id": 203,
+        "last_message_id": 219
       },
       {
         "date": "2024-04-17",
         "message_count": 7,
-        "first_message_id": 121,
-        "last_message_id": 127
+        "first_message_id": 220,
+        "last_message_id": 226
       },
       {
         "date": "2024-04-18",
         "message_count": 6,
-        "first_message_id": 128,
-        "last_message_id": 133
+        "first_message_id": 227,
+        "last_message_id": 232
       },
       {
         "date": "2024-04-25",
         "message_count": 12,
-        "first_message_id": 134,
-        "last_message_id": 145
+        "first_message_id": 233,
+        "last_message_id": 244
       },
       {
         "date": "2024-06",
         "message_count": 2,
-        "first_message_id": 195,
-        "last_message_id": 196
+        "first_message_id": 245,
+        "last_message_id": 246
       },
       {
         "date": "2024-07-16",
-        "message_count": 4,
-        "first_message_id": 146,
-        "last_message_id": 149
+        "message_count": 6,
+        "first_message_id": 247,
+        "last_message_id": 252
       },
       {
         "date": "2024-07-17",
         "message_count": 2,
-        "first_message_id": 150,
-        "last_message_id": 151
+        "first_message_id": 253,
+        "last_message_id": 254
       },
       {
         "date": "2024-07-23",
         "message_count": 15,
-        "first_message_id": 197,
-        "last_message_id": 211
+        "first_message_id": 255,
+        "last_message_id": 269
       },
       {
         "date": "2024-08-14",
         "message_count": 5,
-        "first_message_id": 212,
-        "last_message_id": 216
+        "first_message_id": 270,
+        "last_message_id": 274
       },
       {
         "date": "2024-08-26",
         "message_count": 1,
-        "first_message_id": 217,
-        "last_message_id": 217
+        "first_message_id": 275,
+        "last_message_id": 275
+      },
+      {
+        "date": "2024-09",
+        "message_count": 9,
+        "first_message_id": 276,
+        "last_message_id": 284
+      },
+      {
+        "date": "2024-10-03",
+        "message_count": 30,
+        "first_message_id": 285,
+        "last_message_id": 314
       }
     ]
   }
