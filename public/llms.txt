@@ -1,6 +1,6 @@
 # MasterWhats
 
-> Visualizador interativo das 93.827 mensagens de WhatsApp extraídas dos celulares apreendidos de Daniel Vorcaro (Banco Master), em 82 conversas — das trocas com Martha Graeff ao relatório da Polícia Federal sobre os contatos com o ministro Alexandre de Moraes.
+> Visualizador interativo das 93.990 mensagens de WhatsApp extraídas dos celulares apreendidos de Daniel Vorcaro (Banco Master), em 85 conversas — das trocas com Martha Graeff ao relatório da Polícia Federal sobre os contatos com o ministro Alexandre de Moraes.
 
 ## O que é
 MasterWhats é um projeto web que replica a interface do WhatsApp Web para permitir a navegação pelas conversas que vieram a público no escândalo do Banco Master. O projeto foi criado por %AUTHOR_NAME% com Claude Code. Cada contato tem um perfil que explica quem é a pessoa, o que o material revela e de onde vem a informação, com fontes.
@@ -10,12 +10,12 @@ O conteúdo vem dos celulares apreendidos de Vorcaro na Operação Compliance Ze
 
 - **Março de 2026 — as conversas com Martha Graeff.** 65.772 mensagens (fevereiro de 2024 a agosto de 2025) trocadas com a então noiva vazaram para a imprensa. Revelaram conexões com autoridades dos Três Poderes, detalhes de operações financeiras e uma linguagem afetiva que viralizou nas redes.
 - **Setembro de 2026 — o relatório da PF sobre Alexandre de Moraes.** Em 1º de setembro caiu o sigilo da IPJ-A nº 3298613/2026, 218 páginas em que a Polícia Federal reconstrói, a partir do iPhone de Vorcaro, seus contatos com o ministro do STF e outras 22 pessoas: diretores do banco, advogados, jornalistas, um diretor do Banco Central. São 615 mensagens em 23 conversas. Vorcaro escrevia no bloco de notas, tirava print e enviava em visualização única; a PF recuperou 52 dessas notas cruzando logs. A PF ressalva que não fez diligências contra magistrados e que o relatório não conclui pela prática de crime.
-- **Depois — imprensa, outros inquéritos e fontes anônimas.** Mais 27.440 mensagens: trechos publicados pela imprensa (O Globo, piauí, Veja, UOL, Poder360, Metrópoles e outros), duas representações da PF ao STF (Inq 5.026 e Pet 15.497), quatro grupos de WhatsApp e as conversas inteiras com Ana Matos, Flávio Carneiro, Fred Kachar e Lilian Tahan, de fonte anônima. Cada mensagem traz o selo da sua fonte: Verificado (documento oficial com o PDF no repositório), Imprensa, Não verificado (sem fonte verificável) ou Reconstruído (paráfrase).
+- **Depois — imprensa, outros inquéritos, fontes anônimas e vazamentos exclusivos.** Mais 27.603 mensagens: trechos publicados pela imprensa (O Globo, piauí, Veja, UOL, Poder360, Metrópoles e outros), duas representações da PF ao STF (Inq 5.026 e Pet 15.497), quatro grupos de WhatsApp e as conversas inteiras com Ana Matos, Flávio Carneiro, Fred Kachar e Lilian Tahan, de fonte anônima. Cada mensagem traz o selo da sua fonte: Verificado (documento oficial com o PDF no repositório), Imprensa, Não verificado (sem fonte verificável) ou Reconstruído (paráfrase). O MasterWhats também publica vazamentos exclusivos, material que nenhum veículo publicou antes: cada mensagem assim é marcada como "Exclusivo do MasterWhats", e a origem não é divulgada.
 
 Se outros vazamentos vierem a público, entram como mais uma conversa.
 
 ## Funcionalidades
-- 82 conversas, de janeiro de 2019 a novembro de 2025
+- 85 conversas, de janeiro de 2019 a novembro de 2025
 - Busca com suporte a acentos (pesquisa "voce" encontra "você"), isolada por conversa
 - Navegação por data com calendário
 - Compartilhamento de trechos via link direto — quem clica cai na mensagem exata
@@ -47,7 +47,7 @@ Daniel Vorcaro, dono do Banco Master, foi preso pela Polícia Federal em novembr
 %CONVERSATIONS%
 
 ## Conteúdo completo em texto
-- %SITE_URL%/llms-full.txt — sobre, os 82 perfis com fontes, os destaques, e o link do Markdown de cada conversa
+- %SITE_URL%/llms-full.txt — sobre, os 85 perfis com fontes, os destaques, e o link do Markdown de cada conversa
 - Cada conversa tem página própria em %SITE_URL%/chat/<id>, em HTML puro: proveniência, perfil com fontes e todas as mensagens com página e figura do laudo. A conversa com Martha Graeff (65 mil mensagens) tem uma página por mês — %SITE_URL%/chat/martha-graeff/2024-12 — listadas na página principal, e um Markdown por mês: %SITE_URL%/export/masterwhats-martha-graeff-2024-12.md
 - Pessoas citadas: %SITE_URL%/quem — uma página por pessoa (ex.: %SITE_URL%/quem/paulo-gonet) com toda menção, por conversa, datada e apontando para a mensagem
 

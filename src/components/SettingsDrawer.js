@@ -71,7 +71,7 @@ export function showSettingsDrawer(container, { onClose, actions = {} } = {}) {
 
   const logoSub = document.createElement('div');
   logoSub.className = 'settings-logo-sub';
-  logoSub.textContent = '93.827 mensagens · 82 conversas · jan 2019 a nov 2025';
+  logoSub.textContent = '93.990 mensagens · 85 conversas · jan 2019 a nov 2025';
   logoSection.appendChild(logoSub);
 
   body.appendChild(logoSection);

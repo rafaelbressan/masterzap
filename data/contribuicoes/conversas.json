@@ -1,1 +1,18 @@
-{}
+{
+  "jarbas": {
+    "name": "Jarbas",
+    "saved_as": null,
+    "phone": null,
+    "source_id": "masterwhats-exclusivo",
+    "verification": "exclusivo",
+    "note": "Conversa entre DV e contato salvo como 'Jarbas'. Três mensagens visíveis em 24/05/2025: convite ao lançamento do Instituto Iter em BH e convite especial individual para evento em MG no dia 02/06/2025."
+  },
+  "rodrigo-salomao": {
+    "name": "Rodrigo Salomão",
+    "saved_as": null,
+    "phone": "5521993938649",
+    "source_id": "masterwhats-exclusivo",
+    "verification": "exclusivo",
+    "note": "A mensagem 14 não exibe o horário; o dia foi inferido pela posição entre mensagens de 02/02/2024."
+  }
+}
