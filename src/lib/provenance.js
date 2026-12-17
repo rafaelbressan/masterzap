@@ -24,10 +24,16 @@ export const SEALS = {
     label: 'Reconstruído',
     explanation: 'Texto reconstituído por terceiros; ordem ou trechos podem ter sido inferidos.',
   },
+  // Not a degree of trust: material the MasterWhats published first.
+  exclusivo: {
+    label: 'Exclusivo do MasterWhats',
+    explanation: 'Publicado primeiro pelo MasterWhats; a origem não é divulgada.',
+  },
 };
 
 /** Seals that are always marked on the bubble, even as a conversation's default. */
-const WEAK = new Set(['nao-verificado', 'reconstruido']);
+/** Exclusive material is marked on every bubble too: that is the point of it. */
+const WEAK = new Set(['nao-verificado', 'reconstruido', 'exclusivo']);
 
 // 14px glyphs in WhatsApp's own style — a thin contour with a solid core, as
 // its ⓘ — whose contour (1.8 on 24, ~1px at 14px) matches the weight of the
@@ -42,6 +48,9 @@ export const SEAL_ICONS = {
   imprensa: glyph('<path d="M4 21.3h15.5a1.8 1.8 0 0 0 1.8-1.8V4.5a1.8 1.8 0 0 0-1.8-1.8H8.5a1.8 1.8 0 0 0-1.8 1.8v15a1.8 1.8 0 0 1-1.8 1.8zm0 0a1.8 1.8 0 0 1-1.8-1.8v-8.5a1.8 1.8 0 0 1 1.8-1.8h2.7"/><rect x="10" y="6" width="8" height="4.2" rx=".6" fill="currentColor" stroke="none"/><path d="M10 14h8M10 17.5h5" stroke-width="1.8"/>'),
   'nao-verificado': glyph(`${RING}<path d="M9.6 9.6a2.45 2.45 0 0 1 4.8.6c0 1.6-2.3 2.05-2.3 3.1" stroke-width="2"/><circle cx="12.1" cy="16.5" r="1.15" fill="currentColor" stroke="none"/>`),
   reconstruido: glyph('<path d="M19.4 14.9a2.5 2.5 0 1 0 0-5H18V7a2 2 0 0 0-2-2h-2.9a2.5 2.5 0 1 0-5 0H5a2 2 0 0 0-2 2v3.1a2.5 2.5 0 1 1 0 5V18a2 2 0 0 0 2 2h3.1a2.5 2.5 0 1 1 5 0H16a2 2 0 0 0 2-2v-3.1z"/><circle cx="10.5" cy="12.5" r="1.6" fill="currentColor" stroke="none"/>'),
+  // A cut gem: what came out here first. Not a star: a star by the time is
+  // WhatsApp's "Mensagem importante".
+  exclusivo: glyph('<polygon points="6.5 3.5 17.5 3.5 21.5 9.2 12 20.8 2.5 9.2"/><path d="M2.5 9.2h19M9.5 3.5 8 9.2l4 11.6 4-11.6-1.5-5.7" stroke-width="1.6"/>'),
 };
 
 /**

@@ -11,6 +11,9 @@ esquema abaixo.
 | `messages.json` | A conversa com Martha Graeff (export de WhatsApp) |
 | `conversations/*.json` | Uma conversa por arquivo, geradas por `scripts/build_ipj_data.py` a partir de `ipj-3298613/` |
 | `ipj-3298613/` | Transcrição do relatório da PF (ver o README de lá) |
+| `entrada/` | Onde quem contribui grava uma conversa, no formato de entrada; o build não lê (ver `entrada/LEIA-ME.md`) |
+| `contribuicoes/` | Conversas e acréscimos mandados diretamente desde 2026-12, convertidos de `entrada/` por `scripts/importar_entrada.py`; mesmo formato de `fork/` |
+| `fork/` | O que veio do fork 1uc4sm4theus/masterzap até 2026-11 (congelado) |
 | `source/` | Os PDFs de origem, versionados; o `sha256` em `sources.json` é conferido no build |
 
 ## Fontes — `sources.json`
@@ -30,7 +33,7 @@ esquema abaixo.
 }
 ```
 
-- `kind`: `laudo-pf` · `peticao-stf` · `imprensa` · `vazamento` · `print` · `iped` · `fornecido`.
+- `kind`: `laudo-pf` · `peticao-stf` · `imprensa` · `vazamento` · `print` · `iped` · `fornecido` · `exclusivo`.
 - `data`: `AAAA-MM-DD`, `AAAA-MM` ou `AAAA` — o quanto se sabe, sem inventar o resto.
 - `file` + `sha256`: quando o documento está no repositório. O build recalcula o hash e falha se não bater.
 - `archive_url`: cópia arquivada (Wayback Machine, archive.today) de uma matéria, para quando o link original cair.
@@ -61,6 +64,7 @@ O selo (`verification`):
 | `imprensa` | Publicado por veículo de imprensa; não consta de documento oficial |
 | `nao-verificado` | Sem fonte verificável; pode estar incompleto ou adulterado |
 | `reconstruido` | Texto reconstituído por terceiros; ordem ou trechos podem ter sido inferidos |
+| `exclusivo` | Não é grau de confiança: material que saiu primeiro no MasterWhats, sem fonte publicada. Anda junto com a fonte `masterwhats-exclusivo` (kind `exclusivo`); o build recusa uma sem a outra. A tela mostra "Exclusivo do MasterWhats" em toda bolha |
 
 Fonte e selo efetivos de uma mensagem: os dela, senão os da conversa
 (`provenance_of` em Python, `provenanceOf` em `scripts/lib/corpus.mjs`). O build

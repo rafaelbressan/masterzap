@@ -1,0 +1,78 @@
+{
+  "metadata": {
+    "participants": ["DV", "Fulano de Tal"],
+    "contact": "Fulano de Tal",
+    "saved_as": "Fulano Banco",
+    "phone": "5561999999999",
+    "note": "Exemplo do formato: copie, troque o conteúdo e salve como data/entrada/<conversa>.json."
+  },
+  "messages": [
+    {
+      "id": 1,
+      "timestamp": "2024-05-02T09:10:00",
+      "date": "2024-05-02",
+      "time": "09:10:00",
+      "sender": "Fulano de Tal",
+      "type": "text",
+      "content": "Bom dia, Daniel (exemplo)",
+      "source_ref": ""
+    },
+    {
+      "id": 2,
+      "timestamp": "2024-05-02T09:11:30",
+      "date": "2024-05-02",
+      "time": "09:11:30",
+      "sender": "DV",
+      "type": "text",
+      "content": "Bom dia! Pode falar? (exemplo)",
+      "quoted": "Bom dia, Daniel (exemplo)",
+      "quoted_sender": "Fulano de Tal",
+      "source_ref": ""
+    },
+    {
+      "id": 3,
+      "timestamp": "2024-05-02T09:12:04",
+      "date": "2024-05-02",
+      "time": "09:12:04",
+      "sender": "Fulano de Tal",
+      "type": "call",
+      "content": "Chamada de voz — duração 03:50",
+      "duration": "03:50",
+      "source_ref": ""
+    },
+    {
+      "id": 4,
+      "timestamp": "2024-05-02T09:20:00",
+      "date": "2024-05-02",
+      "time": "09:20:00",
+      "sender": "Fulano de Tal",
+      "type": "contact",
+      "content": "[cartão de contato] Beltrano — +55 61 98888-8888",
+      "forwarded": true,
+      "source_ref": ""
+    },
+    {
+      "id": 5,
+      "timestamp": "2024-05-02T09:25:00",
+      "date": "2024-05-02",
+      "time": "09:25:00",
+      "sender": "DV",
+      "type": "image",
+      "content": "[imagem]",
+      "attachment": "fulano-de-tal-2024-05-02.webp",
+      "source_ref": "UOL — Natália Portinari, 13/11/2026",
+      "notes": "A matéria mostra só o começo da imagem."
+    },
+    {
+      "id": 6,
+      "timestamp": null,
+      "date": "2024-06",
+      "time": null,
+      "sender": "DV",
+      "type": "text",
+      "content": "Fechado (exemplo)",
+      "source_ref": "",
+      "notes": "O print não mostra o dia."
+    }
+  ]
+}

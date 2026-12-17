@@ -1,0 +1,23 @@
+{
+  "metadata": {"participants": ["DV", "Fulano de Tal"], "phone": null, "saved_as": null,
+               "note": "Conversa de exemplo, com os erros mais comuns."},
+  "messages": [
+    {"id": 1, "timestamp": "2024-05-02T09:10:00-03:00", "date": "2024-05-02", "time": "09:10:00",
+     "sender": "Fulano de Tal", "content": "Bom dia", "type": "text", "source_ref": ""},
+    {"id": 2, "timestamp": "2024-05-02T09:11:00-03:00", "date": "2024-05-02", "time": "09:11:00",
+     "sender": null, "content": "Tudo certo?", "type": "text", "source_ref": ""},
+    {"id": 3, "timestamp": "2024-05-02T09:12:00-03:00", "date": "2024-05-02", "time": "09:12:00",
+     "sender": null, "content": "Chamada de voz — duração 01:10", "type": "call", "source_ref": ""},
+    {"id": 4, "timestamp": "2024-05-02T09:20:00-03:00", "date": "2024-05-02", "time": "09:20:00",
+     "sender": "DV", "content": "Pode ser", "type": "text", "quoted": "Amanhã de manhã?", "source_ref": ""},
+    {"id": 5, "timestamp": "2024-05-02T09:21:00-03:00", "date": "2024-05-02", "time": "09:21:00",
+     "sender": "DV", "content": "Saiu na coluna", "type": "text",
+     "source_ref": "UOL - coluna Fabio Serapiao, 29/09/2026"},
+    {"id": 6, "timestamp": "2024-05-02T09:22:00-03:00", "date": "2024-05-02", "time": "09:22:00",
+     "sender": "Fulano de Tal", "content": "[imagem]", "type": "image",
+     "attachment": "WhatsApp-Image-2026-01-01-at-10.00.00.webp", "source_ref": ""},
+    {"id": 7, "timestamp": "2024-05-02T09:23:00-03:00", "date": "2024-05-02", "time": "09:23:00",
+     "sender": "Fulano de Tal", "content": "[áudio de visualização única]", "type": "audio_view_once",
+     "source_ref": "", "notes": "Texto colado em 01/01/2026. Áudio sem transcrição."}
+  ]
+}

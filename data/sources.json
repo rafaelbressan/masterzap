@@ -1552,6 +1552,58 @@
       "download": null,
       "archive_url": null,
       "sha256": null
+    },
+    {
+      "id": "masterwhats-exclusivo",
+      "kind": "exclusivo",
+      "titulo": "Material obtido pelo MasterWhats",
+      "orgao_ou_veiculo": null,
+      "data": null,
+      "how": "Material obtido pelo MasterWhats e publicado aqui primeiro. A origem não é divulgada.",
+      "file": null,
+      "url": null,
+      "download": null,
+      "archive_url": null,
+      "sha256": null
+    },
+    {
+      "id": "uol-serapiao-2026-09-29",
+      "kind": "imprensa",
+      "titulo": "Vorcaro e ex-ministro de Bolsonaro tentaram conter crise de Moraes e Musk — UOL (coluna Fábio Serapião), 29/09/2026",
+      "orgao_ou_veiculo": "UOL",
+      "data": "2026-09-29",
+      "how": "Coluna de Fábio Serapião no UOL, que reproduz as mensagens.",
+      "file": null,
+      "url": "https://noticias.uol.com.br/colunas/fabio-serapiao/2026/09/29/vorcaro-e-ex-ministro-de-bolsonaro-tentaram-conter-crise-de-moraes-e-musk.htm",
+      "download": null,
+      "archive_url": null,
+      "sha256": null
+    },
+    {
+      "id": "ipj-a-576-2026",
+      "kind": "laudo-pf",
+      "titulo": "IPJ-A nº 576/2026 — SAPJ/CINQ/DICOR/PF",
+      "orgao_ou_veiculo": "Polícia Federal",
+      "data": "2026",
+      "how": "Captura de tela de uma figura do documento (Figura 14); o PDF não está no repositório.",
+      "file": null,
+      "url": null,
+      "download": null,
+      "archive_url": null,
+      "sha256": null
+    },
+    {
+      "id": "reportagem-sem-veiculo",
+      "kind": "imprensa",
+      "titulo": "Reportagem de veículo não identificado",
+      "orgao_ou_veiculo": "Não identificado",
+      "data": "2026",
+      "how": "Texto de reportagem que reproduz as mensagens; o veículo não foi identificado.",
+      "file": null,
+      "url": null,
+      "download": null,
+      "archive_url": null,
+      "sha256": null
     }
   ]
 }

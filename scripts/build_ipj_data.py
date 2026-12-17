@@ -457,16 +457,30 @@ def add_document_conversations(conversations, appends):
             }
 
 
-def add_fork_conversations(conversations, appends):
-    """The fork's new conversations (data/fork/), one source per conversation.
+# Folders of conversations in the same shape (conversas.json + mensagens.jsonl):
+# data/fork/, what came from the fork 1uc4sm4theus/masterzap until 2026-11;
+# data/contribuicoes/, what is sent directly since (scripts/importar_entrada.py).
+FOLDERS = {
+    "fork": ("Transcrição do fork 1uc4sm4theus/masterzap; cada mensagem "
+             "diz de onde veio. A conversa completa não é pública."),
+    "contribuicoes": "Trechos da conversa; cada mensagem diz de onde veio. A conversa completa não é pública.",
+}
 
-    data/fork/conversas.json gives each conversation's contact, its default
-    source and seal (the fork's own description of where the messages came
-    from); a line from elsewhere carries its own source_id and verification.
-    A line for a conversation not in conversas.json is what the fork added to
-    one that already exists here: it goes to ``appends``, with its own source.
+
+def add_fork_conversations(conversations, appends):
+    for folder, default_note in FOLDERS.items():
+        add_folder_conversations(conversations, appends, folder, default_note)
+
+
+def add_folder_conversations(conversations, appends, folder, default_note):
+    """The new conversations of data/<folder>/, one source per conversation.
+
+    conversas.json gives each conversation's contact, its default source and
+    seal; a line from elsewhere carries its own source_id and verification.
+    A line for a conversation not in conversas.json is an addition to one that
+    already exists here: it goes to ``appends``, with its own source.
     """
-    meta_path = ROOT / "data" / "fork" / "conversas.json"
+    meta_path = ROOT / "data" / folder / "conversas.json"
     if not meta_path.exists():
         return
     with open(meta_path, encoding="utf-8") as f:
@@ -474,20 +488,20 @@ def add_fork_conversations(conversations, appends):
     with open(ROOT / "data" / "sources.json", encoding="utf-8") as f:
         titles = {s["id"]: s["titulo"] for s in json.load(f)["sources"]}
     by_conv = defaultdict(list)
-    for row in read_jsonl(ROOT / "data" / "fork" / "mensagens.jsonl"):
+    for row in read_jsonl(ROOT / "data" / folder / "mensagens.jsonl"):
         if row["conv"] in convs:
             by_conv[row["conv"]].append(row)
         else:
             if not (row.get("source_id") and row.get("verification")):
-                sys.exit(f"data/fork: {row['conv']} msg {row['id']}: um acréscimo a uma "
+                sys.exit(f"data/{folder}: {row['conv']} msg {row['id']}: um acréscimo a uma "
                          "conversa existente precisa de source_id e verification próprios")
-            appends[row["conv"]].append({**row, "_where": "data/fork"})
+            appends[row["conv"]].append({**row, "_where": f"data/{folder}"})
     for conv_id, info in convs.items():
         if conv_id in conversations:
-            sys.exit(f"data/fork: {conv_id} já existe; uma conversa nova do fork não pode ter "
+            sys.exit(f"data/{folder}: {conv_id} já existe; uma conversa nova não pode ter "
                      "o id de uma que já existe (os acréscimos ficam fora de conversas.json).")
         rows = by_conv[conv_id]
-        refuse_anchors("data/fork", conv_id, rows)
+        refuse_anchors(f"data/{folder}", conv_id, rows)
         # In the file's order: the converter put each day in the fork's order.
         messages = [row_message(r["id"], r) for r in rows]
         resolve_quotes(conv_id, messages)
@@ -495,8 +509,7 @@ def add_fork_conversations(conversations, appends):
             "metadata": contact_metadata(
                 rows, info["name"], info["saved_as"], messages,
                 titles[info["source_id"]], info["source_id"],
-                info.get("note") or ("Transcrição do fork 1uc4sm4theus/masterzap; cada mensagem "
-                                     "diz de onde veio. A conversa completa não é pública."),
+                info.get("note") or default_note,
                 verification=info["verification"]),
             "messages": messages,
         }
@@ -506,7 +519,7 @@ def add_fork_conversations(conversations, appends):
             # member ("Fabio Faria" for "Fábio Faria" would be a stranger).
             strangers = sorted({m["sender"] for m in messages} - {"DV", "system", *info["members"]})
             if strangers:
-                sys.exit(f"data/fork: {conv_id}: {strangers} escrevem no grupo sem estar em members")
+                sys.exit(f"data/{folder}: {conv_id}: {strangers} escrevem no grupo sem estar em members")
             meta = conversations[conv_id]["metadata"]
             meta.update(participants=["DV", *info["members"]], contact=info["name"],
                         is_group=True, members=info["members"], saved_as=None,
@@ -653,9 +666,12 @@ def build_index(messages):
     return {"dates": dates}
 
 
-def main():
-    OUT_DIR.mkdir(parents=True, exist_ok=True)
+def build_all():
+    """Every conversation this script makes, by id, as it would write it.
 
+    scripts/conferir.py compares them with data/conversations/ to tell a file
+    edited by hand (or put there by mistake) from one the build made.
+    """
     conversations = dict([build_moraes_conversation()])
     conversations.update(build_other_conversations())
     appends = defaultdict(list)
@@ -664,9 +680,15 @@ def main():
     add_fork_conversations(conversations, appends)
     add_document_conversations(conversations, appends)
     append_messages(conversations, appends)
-
-    for conv_id, payload in sorted(conversations.items()):
+    for payload in conversations.values():
         payload["index"] = build_index(payload["messages"])
+    return conversations
+
+
+def main():
+    OUT_DIR.mkdir(parents=True, exist_ok=True)
+    conversations = build_all()
+    for conv_id, payload in sorted(conversations.items()):
         path = OUT_DIR / f"{conv_id}.json"
         with open(path, "w", encoding="utf-8") as f:
             json.dump(payload, f, ensure_ascii=False, indent=2)
