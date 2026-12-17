@@ -1,5 +1,9 @@
 # Conversas do fork 1uc4sm4theus/masterzap
 
+> **Congelado em novembro de 2026.** Desde dezembro, as conversas chegam direto,
+> por `data/entrada/` (ver [`../entrada/LEIA-ME.md`](../entrada/LEIA-ME.md)), e
+> ficam em [`data/contribuicoes/`](../contribuicoes/). Nada novo entra aqui.
+
 Conversas que o fork tem e o MasterWhats não tinha. A regra é ter tudo o que o
 fork tem, sem exceção. Fica de fora só o que não é do Vorcaro: os grampos do
 Lula (`roberto-teixeira`).

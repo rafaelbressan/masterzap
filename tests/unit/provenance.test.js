@@ -1,7 +1,7 @@
 import { describe, it, expect, beforeEach } from 'vitest';
 import { readFileSync } from 'fs';
 import { join } from 'path';
-import { noteOf, SEALS, SEAL_ICONS, setSources, sealToMark, provenanceOf, sealDescription, conversationSealLine, headerSeal } from '../../src/lib/provenance.js';
+import { noteOf, SEALS, SEAL_ICONS, setSources, sealToMark, provenanceOf, sealDescription, conversationSealLine, headerSeal, transcriptCredit } from '../../src/lib/provenance.js';
 
 const ROOT = join(import.meta.dirname, '../..');
 
@@ -88,6 +88,20 @@ describe('provenance text', () => {
   it('lists three or more exceptions as a sentence, not "e … e …"', () => {
     const conv = { source_id: 'pf', verification: 'verificado', verification_counts: { imprensa: 1, 'nao-verificado': 2, reconstruido: 1 } };
     expect(conversationSealLine(conv)).toMatch(/· 1 mensagem marcada como Imprensa, 2 mensagens marcadas como Não verificado e 1 mensagem marcada como Reconstruído$/);
+  });
+
+  it('says "Exclusivo do MasterWhats" where a seal would go, and marks every such bubble', () => {
+    expect(SEALS.exclusivo.label).toBe('Exclusivo do MasterWhats');
+    expect(SEAL_ICONS.exclusivo).toMatch(/^<svg/);
+    const excl = { source_id: 'mw', verification: 'exclusivo' };
+    expect(sealToMark({}, excl)).toBe('exclusivo');
+    expect(sealToMark({ verification: 'exclusivo' }, { source_id: 'pf', verification: 'verificado' })).toBe('exclusivo');
+    expect(transcriptCredit({}, excl)).toBe('transcrição');
+  });
+
+  it('counts exclusive messages like any other mark', () => {
+    const conv = { source_id: 'pf', verification: 'verificado', verification_counts: { verificado: 10, exclusivo: 3 } };
+    expect(conversationSealLine(conv)).toMatch(/· 3 mensagens marcadas como Exclusivo do MasterWhats$/);
   });
 
   it('falls back to the conversation\'s source when the record has no title', () => {

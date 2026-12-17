@@ -1,0 +1,66 @@
+{
+  "_leia": "Cada linha liga uma fonte a data/sources.json. Em source_ref, copie e cole o padrao inteiro (depois dele pode vir a página). Fonte nova: uma linha no fim desta lista e o registro em data/sources.json, com o mesmo source_id. A de padrao vazio é a das mensagens sem fonte publicada (exclusivo do MasterWhats). Ver data/entrada/LEIA-ME.md#fonte-desconhecida.",
+  "fontes": [
+    {
+      "padrao": "IPJ-A nº 3298613/2026",
+      "source_id": "ipj-a-3298613-2026",
+      "verification": "verificado",
+      "destino": "contribuicoes"
+    },
+    {
+      "padrao": "Captura de tela — IPJ-A nº 576/2026",
+      "source_id": "ipj-a-576-2026",
+      "verification": "nao-verificado",
+      "destino": "contribuicoes"
+    },
+    {
+      "padrao": "Relatório da PF citado pela piauí",
+      "source_id": "fork-fabio-faria-relatorio-da-pf-citado-pela-piaui-em",
+      "verification": "imprensa",
+      "destino": "contribuicoes"
+    },
+    {
+      "padrao": "piauí — reportagem sobre o relatório da PF",
+      "source_id": "fork-fabio-faria-piaui-reportagem-sobre-o-relatorio-da-pf",
+      "verification": "imprensa",
+      "destino": "contribuicoes"
+    },
+    {
+      "padrao": "piauí — infográfico 'O WhatsApp de Vorcaro'",
+      "source_id": "fork-fabio-faria-piaui-infografico-o-whatsapp-de-vorcaro",
+      "verification": "imprensa",
+      "destino": "contribuicoes"
+    },
+    {
+      "padrao": "UOL — Natália Portinari, 13/11/2026",
+      "source_id": "uol-portinari-2026-11-13",
+      "verification": "imprensa",
+      "destino": "contribuicoes"
+    },
+    {
+      "padrao": "UOL — coluna Fábio Serapião, 29/09/2026",
+      "source_id": "uol-serapiao-2026-09-29",
+      "verification": "imprensa",
+      "destino": "contribuicoes"
+    },
+    {
+      "padrao": "Reportagem",
+      "source_id": "reportagem-sem-veiculo",
+      "verification": "nao-verificado",
+      "destino": "contribuicoes"
+    },
+    {
+      "padrao": "PF, petição Jaques Wagner",
+      "source_id": "inq-5026-representacao-pf-2026-06-09",
+      "verification": "verificado",
+      "destino": "inq-5026",
+      "pagina": "p\\. (\\d+)"
+    },
+    {
+      "padrao": "",
+      "source_id": "masterwhats-exclusivo",
+      "verification": "exclusivo",
+      "destino": "contribuicoes"
+    }
+  ]
+}

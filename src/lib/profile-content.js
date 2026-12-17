@@ -146,6 +146,25 @@ export const OTHER_PROFILES = {
     }],
   },
 
+  'jarbas': {
+    about: 'Exclusivo do MasterWhats',
+    sections: [{
+      title: 'Jarbas',
+      paragraphs: [
+        { text: 'Três mensagens de 24 de maio de 2025, exclusivas do MasterWhats. Jarbas convida Vorcaro para o lançamento do {Instituto Iter}[action:search@jarbas:Instituto Iter], que a mensagem apresenta como criado pelo ministro do STF André Mendonça, e para um evento do instituto em Minas Gerais em 2 de junho de 2025.' },
+      ],
+    }],
+  },
+  'rodrigo-salomao': {
+    about: 'Exclusivo do MasterWhats',
+    sections: [{
+      title: 'Rodrigo Salomão',
+      paragraphs: [
+        { text: 'Conversa de dezembro de 2023 a novembro de 2025, exclusiva do MasterWhats. Vorcaro passa a Salomão processos do caso do {Estacionamento}[action:search@rodrigo-salomao:Estacionamento] no STJ e no TJMG, e Salomão dá notícias deles até novembro de 2025.' },
+        { text: 'Em julho de 2024, Salomão pede a Vorcaro um contato no banco para uma operação de empréstimo do {Vasco}[action:search@rodrigo-salomao:Vasco], de "{60/70mi}[action:search@rodrigo-salomao:60/70mi]", e diz que o primo e sócio está na vice-presidência do clube.' },
+      ],
+    }],
+  },
   'vivi-moraes': {
     about: 'Barci de Moraes Sociedade de Advogados',
     sections: [{
@@ -745,6 +764,17 @@ export const CONTACT_PROFILES = {
       title: 'Fábio Medina Osório',
       paragraphs: [
         { text: 'Origem: O Globo (coluna Lauro Jardim), nov/2026: \'Vorcaro pediu ajuda a ex-ministro da AGU para destruir o Itaú\' — https://oglobo.globo.com/blogs/lauro-jardim/post/2026/11/vorcaro-pediu-ajuda-a-ex-ministro-da-agu-para-destruir-o-itau.ghtml. Por isso levam o selo "imprensa". Cada mensagem diz de onde veio.' },
+      ],
+    }],
+  },
+  'guilherme-sodre': {
+    about: 'Representação da PF no Inq 5.026',
+    sections: [{
+      title: 'Guilherme Sodré',
+      paragraphs: [
+        { text: 'Apresenta-se como "Guilherme ou Guiga". A conversa está nas páginas 77 a 79 da representação da PF no Inq 5.026, de junho de 2026, que tem o PDF no repositório: por isso as mensagens levam o selo "Verificado".' },
+        { text: 'Segundo a PF, em 7 de agosto de 2024, seis dias antes da inclusão da Emenda nº 11, Sodré pede a Vorcaro contato urgente sobre "{um tema importante}[action:search@guilherme-sodre:tema importante]" e que o assunto fique em sigilo. Depois de uma chamada, avisa que o encontro seria naquele dia, em Brasília, e que "{Lucas, Chefe de Gabinete}[action:search@guilherme-sodre:Chefe de Gabinete]" acertaria os detalhes.' },
+        { text: 'Em 12 de agosto, depois de nova chamada, encaminha a Vorcaro o contato do senador Jaques Wagner, com a mensagem "{Boa sorte}[action:search@guilherme-sodre:Boa sorte]".' },
       ],
     }],
   },

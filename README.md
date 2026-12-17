@@ -2,7 +2,7 @@
 
 # MasterWhats
 
-> Visualizador interativo das 93.827 mensagens de WhatsApp extraídas dos celulares apreendidos de Daniel Vorcaro (Banco Master), em 82 conversas — de Martha Graeff a Alexandre de Moraes.
+> Visualizador interativo das 93.990 mensagens de WhatsApp extraídas dos celulares apreendidos de Daniel Vorcaro (Banco Master), em 85 conversas — de Martha Graeff a Alexandre de Moraes.
 
 **[Acesse ao vivo: www.masterwhats.com.br](https://www.masterwhats.com.br/)**
 
@@ -17,7 +17,8 @@ As mensagens vêm dos celulares apreendidos de Daniel Vorcaro — ex-dono do Ban
 
 - **Março de 2026 — as conversas com Martha Graeff.** 65.772 mensagens trocadas com a então noiva vazaram para a imprensa e revelaram conexões com autoridades dos Três Poderes, apelidos que viralizaram nas redes e detalhes do maior escândalo bancário da história do Brasil.
 - **Setembro de 2026 — o relatório da PF sobre Alexandre de Moraes.** Caiu o sigilo da IPJ-A nº 3298613/2026, em que a Polícia Federal reconstrói, a partir do iPhone de Vorcaro, seus contatos com o ministro do STF e outras 22 pessoas. Não é um export de WhatsApp: as mensagens estavam em imagens dentro do laudo e foram transcritas uma a uma — veja [`data/ipj-3298613/README.md`](data/ipj-3298613/README.md).
-- **Depois — imprensa, outros inquéritos e fontes anônimas.** Mais 27.440 mensagens: trechos publicados pela imprensa (O Globo, piauí, Veja, UOL, Poder360, Metrópoles e outros), duas representações da PF ao STF (Inq 5.026 e Pet 15.497), quatro grupos de WhatsApp e as conversas inteiras com Ana Matos, Flávio Carneiro, Fred Kachar e Lilian Tahan, de fonte anônima. O que não tem fonte verificável leva o selo "Não verificado"; cada mensagem mostra o selo da sua fonte.
+- **Depois — imprensa, outros inquéritos, fontes anônimas e vazamentos exclusivos.** Mais 27.603 mensagens: trechos publicados pela imprensa (O Globo, piauí, Veja, UOL, Poder360, Metrópoles e outros), duas representações da PF ao STF (Inq 5.026 e Pet 15.497), quatro grupos de WhatsApp e as conversas inteiras com Ana Matos, Flávio Carneiro, Fred Kachar e Lilian Tahan, de fonte anônima. O que não tem fonte verificável leva o selo "Não verificado"; cada mensagem mostra o selo da sua fonte.
+- **Vazamentos exclusivos.** O MasterWhats também publica material que chegou até nós e que nenhum veículo publicou antes. Cada mensagem assim é marcada como **"Exclusivo do MasterWhats"**, e a origem não é divulgada. Para mandar uma conversa, veja [`data/entrada/LEIA-ME.md`](data/entrada/LEIA-ME.md).
 
 O MasterWhats transforma essas conversas em uma experiência de leitura no estilo WhatsApp Web: navegável, pesquisável e compartilhável. Cada contato tem um perfil que explica quem é a pessoa, o que o material revela e de onde vem a informação. Um novo vazamento entra como mais uma conversa.
 
@@ -41,7 +42,7 @@ O nome do repositório — **masterzap** — é uma referência ao projeto origi
 |-------|---------|
 | **Frontend** | Vanilla JS — zero frameworks |
 | **Build** | Vite |
-| **Dados** | 93.827 mensagens em 82 conversas, divididas em arquivos JSON por data |
+| **Dados** | 93.990 mensagens em 85 conversas, divididas em arquivos JSON por data |
 | **Carregamento** | Lazy loading com cache LRU por dia |
 | **Deploy** | Vercel com headers de segurança (HSTS, CSP, X-Frame-Options) |
 | **SEO** | Open Graph, Twitter Cards, JSON-LD, sitemap |
@@ -85,7 +86,7 @@ tests/e2e/            # Testes E2E (Playwright)
 Tudo que o site mostra sai limpo, sem precisar do site:
 
 - **Por conversa** — no menu `⋮` de cada chat, "Exportar (.md)" ou "Exportar (.json)".
-- **Tudo** — no menu `⋮` da lista de conversas, "Exportar tudo (.zip)": os 82 pares `.md`/`.json` mais um `README.md`.
+- **Tudo** — no menu `⋮` da lista de conversas, "Exportar tudo (.zip)": os 85 pares `.md`/`.json` mais um `README.md`.
 - **Por URL** — `/export/masterwhats-<conversa>.md`, `/export/masterwhats-<conversa>.json`, `/export/masterwhats.md`, `/export/masterwhats.json`, `/export/masterwhats-export.zip`.
 
 O `.md` se explica sozinho: proveniência (fonte, documento e seu sha256, período, fuso), quem é o contato com fontes, e as mensagens dia a dia — as do relatório da PF citam `laudo p. N, fig. M`. O `.json` traz os mesmos metadados e perfil, mais todas as mensagens com os campos originais e `timestamp` com fuso (`-03:00`). Gerado no build por `scripts/export.mjs`, que importa os perfis do próprio app para não descolar.
@@ -130,7 +131,7 @@ A arquitetura já está ~80% preparada para escalar. O `DataStore` é agnóstico
 
 | Prioridade | Item | Status |
 |------------|------|--------|
-| Alta | Suporte a múltiplas conversas vazadas | Feito — 82 conversas de várias fontes |
+| Alta | Suporte a múltiplas conversas vazadas | Feito — 85 conversas de várias fontes |
 | Alta | Cache de índice de busca por conversa | Feito — cache por conversa |
 | Média | Busca cruzada entre conversas | Não iniciado |
 | Média | Suporte a mídias (imagens, áudio, vídeo) | Aguardando disponibilidade do conteúdo |
@@ -145,7 +146,7 @@ As informações compiladas neste projeto são de domínio público, extraídas 
 
 ## English Summary
 
-**MasterWhats** is an interactive viewer for 93,827 WhatsApp messages recovered from the seized phones of Daniel Vorcaro (former owner of Banco Master, arrested by Brazil's Federal Police), across 82 conversations: the leaked exchanges with Martha Graeff, the Federal Police report on his contacts with Supreme Court Justice Alexandre de Moraes (unsealed in September 2026), and 27,440 more messages from press reports, other Federal Police filings, four WhatsApp groups and full conversations from an anonymous source. Every message carries a seal saying where it comes from: verified, press, unverified or reconstructed. Built with vanilla JS and Vite, it features smart search with accent support, calendar navigation, direct message link sharing, investigative profiles, and a fully responsive WhatsApp Web-like interface optimized for mobile.
+**MasterWhats** is an interactive viewer for 93,990 WhatsApp messages recovered from the seized phones of Daniel Vorcaro (former owner of Banco Master, arrested by Brazil's Federal Police), across 85 conversations: the leaked exchanges with Martha Graeff, the Federal Police report on his contacts with Supreme Court Justice Alexandre de Moraes (unsealed in September 2026), and 27,440 more messages from press reports, other Federal Police filings, four WhatsApp groups and full conversations from an anonymous source. Every message carries a seal saying where it comes from: verified, press, unverified or reconstructed. Built with vanilla JS and Vite, it features smart search with accent support, calendar navigation, direct message link sharing, investigative profiles, and a fully responsive WhatsApp Web-like interface optimized for mobile.
 
 The repo name "masterzap" references the original [MasterZap](https://www.reddit.com/r/brasil/s/xQeqrG27p8) project by Lucas Matheus (built on Replit with Grok), which inspired this reimagined version.
 

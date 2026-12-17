@@ -123,6 +123,30 @@ class Provenance(unittest.TestCase):
         self.assertTrue(validate_provenance({"source_id": "p", "verification": "verificado"}, [msg()], sources, "t"))
         self.assertEqual(validate_provenance({"source_id": "p", "verification": "nao-verificado"}, [msg()], sources, "t"), [])
 
+    def test_exclusive_source_and_exclusive_mark_go_together(self):
+        # Material only the MasterWhats has: the source says so and the mark
+        # says so, never one without the other.
+        from message_schema import validate_provenance
+        sources = {"x": {"kind": "exclusivo"}, "j": {"kind": "imprensa"}}
+        self.assertEqual(validate_provenance({"source_id": "x", "verification": "exclusivo"}, [msg()], sources, "t"), [])
+        self.assertTrue(validate_provenance({"source_id": "x", "verification": "nao-verificado"}, [msg()], sources, "t"))
+        self.assertTrue(validate_provenance({"source_id": "x", "verification": "verificado"}, [msg()], sources, "t"))
+        self.assertTrue(validate_provenance({"source_id": "j", "verification": "exclusivo"}, [msg()], sources, "t"))
+        # A press message inside an exclusive conversation keeps its own.
+        excl = {"source_id": "x", "verification": "exclusivo"}
+        self.assertEqual(validate_provenance(excl, [msg(source_id="j", verification="imprensa")], sources, "t"), [])
+        self.assertTrue(validate_provenance(excl, [msg(source_id="j")], sources, "t"))
+
+    def test_exclusive_is_a_source_kind(self):
+        import tempfile
+        from message_schema import validate_sources
+        src = {"id": "masterwhats-exclusivo", "kind": "exclusivo", "titulo": "Material obtido pelo MasterWhats",
+               "orgao_ou_veiculo": None, "data": None, "how": "h"}
+        with tempfile.TemporaryDirectory() as tmp:
+            self.assertEqual(validate_sources([src], Path(tmp)), [])
+            # A date on exclusive material would say when it arrived.
+            self.assertTrue(validate_sources([{**src, "data": "2026-01"}], Path(tmp)))
+
     def test_sources_file_hash_must_match(self):
         import tempfile
         from message_schema import validate_sources

@@ -360,18 +360,21 @@ CALLS = []
 
 
 def check(problems):
-    """Fail the build on any schema problem, printing the first few."""
+    """Fail the build on any schema problem, printing every one."""
     if not problems:
         return
-    for problem in problems[:20]:
+    print("\nOs dados não passaram na validação. Quem manda conversas: veja data/entrada/LEIA-ME.md.\n")
+    for problem in problems:
         print(f"Error: {problem}")
-    if len(problems) > 20:
-        print(f"... e mais {len(problems) - 20}")
     sys.exit(1)
 
 
 def main():
     global SOURCES
+    # A file put in data/conversations/ by hand, or edited there, is named
+    # with where it should go, before any schema error about it.
+    from conferir import gate_generated
+    gate_generated()
     source_list, SOURCES = load_sources()
     check(validate_sources(source_list, ROOT))
 

@@ -36,6 +36,12 @@ jobs:
         with:
           python-version: '3.12'
 
+      # First and fast: what a contributor sent, explained in Portuguese, on
+      # the run's summary page and as annotations on the files
+      # (data/entrada/LEIA-ME.md).
+      - name: Conferência dos dados enviados
+        run: python3 scripts/conferir.py --github
+
       - run: npm ci
 
       - name: Playwright browser

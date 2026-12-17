@@ -1,0 +1,176 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Conversa para o MasterWhats (data/entrada/)",
+  "description": "Uma conversa no formato de entrada. Guia: data/entrada/LEIA-ME.md",
+  "type": "object",
+  "required": [
+    "metadata",
+    "messages"
+  ],
+  "properties": {
+    "metadata": {
+      "type": "object",
+      "description": "Quem é o contato.",
+      "required": [
+        "participants"
+      ],
+      "properties": {
+        "participants": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "\"DV\" e o nome do contato, ex.: [\"DV\", \"Fulano de Tal\"]."
+        },
+        "contact": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Como o contato aparece no site."
+        },
+        "saved_as": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Como o contato estava salvo no celular, se o print mostra."
+        },
+        "phone": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^\\d{10,15}$",
+          "description": "Telefone só com dígitos, com país e DDD (5561999999999); null se não aparece."
+        },
+        "note": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Observação sobre a conversa inteira, para o leitor. Nunca diga como ou quando o material chegou."
+        }
+      }
+    },
+    "messages": {
+      "type": "array",
+      "description": "As mensagens, na ordem do print.",
+      "items": {
+        "type": "object",
+        "required": [
+          "date",
+          "sender",
+          "type",
+          "content"
+        ],
+        "properties": {
+          "id": {
+            "description": "Qualquer número: o conversor ignora e numera sozinho."
+          },
+          "timestamp": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}$",
+            "description": "Data e hora de Brasília, SEM fuso: 2024-05-02T09:10:00. null se o print não mostra a hora."
+          },
+          "date": {
+            "type": "string",
+            "pattern": "^\\d{4}-\\d{2}(-\\d{2})?$",
+            "description": "O dia (2024-05-02) ou, se só souber o mês, o mês (2024-06)."
+          },
+          "time": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "pattern": "^\\d{2}:\\d{2}:\\d{2}$",
+            "description": "A hora (09:10:00); null se não aparece."
+          },
+          "sender": {
+            "type": "string",
+            "description": "Quem mandou: \"DV\" (bolha à direita) ou o nome do contato, igual em todas as mensagens. Aviso do WhatsApp: \"system\"."
+          },
+          "type": {
+            "enum": [
+              "text",
+              "image",
+              "video",
+              "audio",
+              "sticker",
+              "document",
+              "deleted",
+              "call",
+              "system",
+              "contact",
+              "link",
+              "location",
+              "image_view_once",
+              "audio_view_once"
+            ],
+            "description": "O tipo da mensagem."
+          },
+          "content": {
+            "type": "string",
+            "description": "O texto, como está no print."
+          },
+          "source_ref": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "De onde veio: uma linha (padrao) de data/contribuicoes/fontes-mapa.json, copiada e colada inteira; depois dela pode vir a página. VAZIO se não há fonte publicada (vira \"Exclusivo do MasterWhats\"). Nunca escreva quando ou de quem recebeu."
+          },
+          "quoted": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "Se é resposta: o texto citado."
+          },
+          "quoted_sender": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "Quem escreveu o texto citado (aparece em cima dele no print)."
+          },
+          "forwarded": {
+            "type": "boolean",
+            "description": "true se aparece \"Encaminhada\"."
+          },
+          "duration": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "Duração de chamada ou áudio (03:50)."
+          },
+          "attachment": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "not": {
+              "pattern": "(?i)whatsapp[- _](image|video|audio|ptt)[- _]\\d{4}"
+            },
+            "description": "Nome do arquivo da mídia, com o assunto (fulano-2024-05-02.webp). Nunca o nome que o WhatsApp dá (traz a data em que chegou)."
+          },
+          "notes": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "Observação para o leitor. Nunca diga como ou quando o material chegou."
+          },
+          "corrige": {
+            "type": "integer",
+            "description": "Só para corrigir uma mensagem que já está no site: o número dela."
+          }
+        }
+      }
+    }
+  }
+}

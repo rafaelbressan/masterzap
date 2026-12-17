@@ -30,7 +30,9 @@ NO_DATE = "sem-data"
 # an exact date.
 DATE_PRECISIONS = ("day", "month", "year", "none")
 
-VERIFICATIONS = ("verificado", "imprensa", "nao-verificado", "reconstruido")
+# "exclusivo" is not a degree of trust: it says the material was published
+# first by the MasterWhats, and goes with a source of kind "exclusivo".
+VERIFICATIONS = ("verificado", "imprensa", "nao-verificado", "reconstruido", "exclusivo")
 
 # The types src/components/ChatView.js knows how to draw.
 TYPES = (
@@ -231,7 +233,7 @@ def sort_key(msg):
 # ── provenance ──────────────────────────────────────────────────────────────
 
 SOURCE_KINDS = (
-    "laudo-pf", "peticao-stf", "imprensa", "vazamento", "print", "iped", "fornecido",
+    "laudo-pf", "peticao-stf", "imprensa", "vazamento", "print", "iped", "fornecido", "exclusivo",
 )
 SOURCE_REQUIRED = ("id", "kind", "titulo", "orgao_ou_veiculo", "data", "how")
 
@@ -246,6 +248,12 @@ def validate_sources(sources, root):
         sid = src.get("id")
         where = f"sources.json {sid!r}"
         for key in SOURCE_REQUIRED:
+            # Exclusive material names no outlet and no date: a date would say
+            # when it arrived.
+            if src.get("kind") == "exclusivo" and key in ("orgao_ou_veiculo", "data"):
+                if src.get(key):
+                    problems.append(f"{where}: material exclusivo não tem {key}")
+                continue
             if not src.get(key):
                 problems.append(f"{where}: falta {key}")
         if sid in seen:
@@ -292,7 +300,7 @@ def validate_provenance(metadata, messages, sources, where):
         problems.append(f"{where}: verification da conversa inválida {metadata.get('verification')!r}")
     if problems:
         return problems
-    unofficial = unfiled = 0
+    unofficial = unfiled = mismatched = 0
     for msg in messages:
         if "source_id" in msg and msg["source_id"] not in sources:
             problems.append(f"{where} msg {msg.get('id')}: source_id inválido {msg['source_id']!r}")
@@ -302,10 +310,15 @@ def validate_provenance(metadata, messages, sources, where):
             if other not in sources:
                 problems.append(f"{where} msg {msg.get('id')}: also_in aponta para fonte inexistente {other!r}")
         source_id, seal = provenance_of(msg, metadata)
+        if (seal == "exclusivo") != (sources[source_id].get("kind") == "exclusivo"):
+            mismatched += 1
         if seal == "verificado" and sources[source_id].get("kind") not in OFFICIAL_KINDS:
             unofficial += 1
         elif seal == "verificado" and not sources[source_id].get("file"):
             unfiled += 1
+    if mismatched:
+        problems.append(f"{where}: {mismatched} mensagens com a marca 'exclusivo' sem a fonte exclusiva, "
+                        "ou com a fonte exclusiva e outra marca (as duas andam juntas)")
     if unofficial:
         problems.append(f"{where}: {unofficial} mensagens 'verificado' sem documento oficial como fonte "
                         f"(kind precisa ser {' ou '.join(OFFICIAL_KINDS)})")

@@ -4,7 +4,6 @@
       "DV",
       "Rodrigo Salomão"
     ],
-    "contact": "Rodrigo Salomão",
     "saved_as": null,
     "phone": "5521993938649",
     "date_range": {
@@ -12,13 +11,15 @@
       "end": "2025-11-04"
     },
     "total_messages": 45,
-    "source": "Capturas de tela da conversa de WhatsApp (11 imagens, salomao-1 a salomao-10)",
-    "note": "Transcrição baseada nas capturas de tela informadas. A mensagem 14 não exibe o horário; o dia foi inferido pela posição entre mensagens de 02/02/2024."
+    "source": "Material obtido pelo MasterWhats",
+    "source_id": "masterwhats-exclusivo",
+    "verification": "exclusivo",
+    "note": "A mensagem 14 não exibe o horário; o dia foi inferido pela posição entre mensagens de 02/02/2024."
   },
   "messages": [
     {
       "id": 1,
-      "timestamp": "2023-12-14T17:07:16-03:00",
+      "timestamp": "2023-12-14T17:07:16",
       "date": "2023-12-14",
       "time": "17:07:16",
       "sender": "DV",
@@ -27,11 +28,13 @@
       "is_edited": false,
       "attachment": null,
       "urls": [],
-      "forwarded": true
+      "forwarded": true,
+      "source_id": "masterwhats-exclusivo",
+      "verification": "exclusivo"
     },
     {
       "id": 2,
-      "timestamp": "2023-12-14T17:07:34-03:00",
+      "timestamp": "2023-12-14T17:07:34",
       "date": "2023-12-14",
       "time": "17:07:34",
       "sender": "DV",
@@ -40,11 +43,13 @@
       "is_edited": false,
       "attachment": null,
       "urls": [],
-      "forwarded": true
+      "forwarded": true,
+      "source_id": "masterwhats-exclusivo",
+      "verification": "exclusivo"
     },
     {
       "id": 3,
-      "timestamp": "2023-12-14T17:17:34-03:00",
+      "timestamp": "2023-12-14T17:17:34",
       "date": "2023-12-14",
       "time": "17:17:34",
       "sender": "DV",
@@ -52,11 +57,13 @@
       "type": "contact",
       "is_edited": false,
       "attachment": null,
-      "urls": []
+      "urls": [],
+      "source_id": "masterwhats-exclusivo",
+      "verification": "exclusivo"
     },
     {
       "id": 4,
-      "timestamp": "2023-12-14T17:17:34-03:00",
+      "timestamp": "2023-12-14T17:17:34",
       "date": "2023-12-14",
       "time": "17:17:34",
       "sender": "DV",
@@ -64,11 +71,13 @@
       "type": "text",
       "is_edited": false,
       "attachment": null,
-      "urls": []
+      "urls": [],
+      "source_id": "masterwhats-exclusivo",
+      "verification": "exclusivo"
     },
     {
       "id": 5,
-      "timestamp": "2023-12-14T17:17:34-03:00",
+      "timestamp": "2023-12-14T17:17:34",
       "date": "2023-12-14",
       "time": "17:17:34",
       "sender": "DV",
@@ -76,11 +85,13 @@
       "type": "text",
       "is_edited": false,
       "attachment": null,
-      "urls": []
+      "urls": [],
+      "source_id": "masterwhats-exclusivo",
+      "verification": "exclusivo"
     },
     {
       "id": 6,
-      "timestamp": "2023-12-14T17:17:34-03:00",
+      "timestamp": "2023-12-14T17:17:34",
       "date": "2023-12-14",
       "time": "17:17:34",
       "sender": "DV",
@@ -88,11 +99,13 @@
       "type": "text",
       "is_edited": false,
       "attachment": null,
-      "urls": []
+      "urls": [],
+      "source_id": "masterwhats-exclusivo",
+      "verification": "exclusivo"
     },
     {
       "id": 7,
-      "timestamp": "2023-12-14T17:17:34-03:00",
+      "timestamp": "2023-12-14T17:17:34",
       "date": "2023-12-14",
       "time": "17:17:34",
       "sender": "DV",
@@ -100,11 +113,13 @@
       "type": "text",
       "is_edited": false,
       "attachment": null,
-      "urls": []
+      "urls": [],
+      "source_id": "masterwhats-exclusivo",
+      "verification": "exclusivo"
     },
     {
       "id": 8,
-      "timestamp": "2023-12-14T17:26:55-03:00",
+      "timestamp": "2023-12-14T17:26:55",
       "date": "2023-12-14",
       "time": "17:26:55",
       "sender": "Rodrigo Salomão",
@@ -112,11 +127,13 @@
       "type": "text",
       "is_edited": false,
       "attachment": null,
-      "urls": []
+      "urls": [],
+      "source_id": "masterwhats-exclusivo",
+      "verification": "exclusivo"
     },
     {
       "id": 9,
-      "timestamp": "2024-02-02T10:20:40-03:00",
+      "timestamp": "2024-02-02T10:20:40",
       "date": "2024-02-02",
       "time": "10:20:40",
       "sender": "Rodrigo Salomão",
@@ -124,11 +141,13 @@
       "type": "text",
       "is_edited": false,
       "attachment": null,
-      "urls": []
+      "urls": [],
+      "source_id": "masterwhats-exclusivo",
+      "verification": "exclusivo"
     },
     {
       "id": 10,
-      "timestamp": "2024-02-02T12:55:55-03:00",
+      "timestamp": "2024-02-02T12:55:55",
       "date": "2024-02-02",
       "time": "12:55:55",
       "sender": "Rodrigo Salomão",
@@ -136,11 +155,13 @@
       "type": "text",
       "is_edited": false,
       "attachment": null,
-      "urls": []
+      "urls": [],
+      "source_id": "masterwhats-exclusivo",
+      "verification": "exclusivo"
     },
     {
       "id": 11,
-      "timestamp": "2024-02-02T13:00:57-03:00",
+      "timestamp": "2024-02-02T13:00:57",
       "date": "2024-02-02",
       "time": "13:00:57",
       "sender": "DV",
@@ -148,11 +169,13 @@
       "type": "text",
       "is_edited": false,
       "attachment": null,
-      "urls": []
+      "urls": [],
+      "source_id": "masterwhats-exclusivo",
+      "verification": "exclusivo"
     },
     {
       "id": 12,
-      "timestamp": "2024-02-02T13:01:10-03:00",
+      "timestamp": "2024-02-02T13:01:10",
       "date": "2024-02-02",
       "time": "13:01:10",
       "sender": "DV",
@@ -160,11 +183,13 @@
       "type": "text",
       "is_edited": false,
       "attachment": null,
-      "urls": []
+      "urls": [],
+      "source_id": "masterwhats-exclusivo",
+      "verification": "exclusivo"
     },
     {
       "id": 13,
-      "timestamp": "2024-02-02T13:02:09-03:00",
+      "timestamp": "2024-02-02T13:02:09",
       "date": "2024-02-02",
       "time": "13:02:09",
       "sender": "Rodrigo Salomão",
@@ -172,7 +197,9 @@
       "type": "text",
       "is_edited": false,
       "attachment": null,
-      "urls": []
+      "urls": [],
+      "source_id": "masterwhats-exclusivo",
+      "verification": "exclusivo"
     },
     {
       "id": 14,
@@ -185,13 +212,17 @@
       "is_edited": false,
       "attachment": null,
       "urls": [],
-      "timestamp_unknown": true,
-      "reply_to_id": 3,
-      "notes": "Horário não visível na captura (cortado); posição entre 13:02:09 e 13:06:17."
+      "quoted": "[cartão de contato] Thiago Azevedo Sette — +55 31 99245-0366",
+      "quoted_sender": "DV",
+      "note": "Horário desconhecido; posição entre 13:02:09 e 13:06:17.",
+      "source_id": "masterwhats-exclusivo",
+      "verification": "exclusivo",
+      "quoted_id": 3,
+      "quoted_type": "contact"
     },
     {
       "id": 15,
-      "timestamp": "2024-02-02T13:06:17-03:00",
+      "timestamp": "2024-02-02T13:06:17",
       "date": "2024-02-02",
       "time": "13:06:17",
       "sender": "DV",
@@ -199,11 +230,13 @@
       "type": "text",
       "is_edited": false,
       "attachment": null,
-      "urls": []
+      "urls": [],
+      "source_id": "masterwhats-exclusivo",
+      "verification": "exclusivo"
     },
     {
       "id": 16,
-      "timestamp": "2024-02-02T13:06:19-03:00",
+      "timestamp": "2024-02-02T13:06:19",
       "date": "2024-02-02",
       "time": "13:06:19",
       "sender": "DV",
@@ -211,11 +244,13 @@
       "type": "text",
       "is_edited": false,
       "attachment": null,
-      "urls": []
+      "urls": [],
+      "source_id": "masterwhats-exclusivo",
+      "verification": "exclusivo"
     },
     {
       "id": 17,
-      "timestamp": "2024-02-02T13:11:21-03:00",
+      "timestamp": "2024-02-02T13:11:21",
       "date": "2024-02-02",
       "time": "13:11:21",
       "sender": "Rodrigo Salomão",
@@ -223,11 +258,13 @@
       "type": "text",
       "is_edited": false,
       "attachment": null,
-      "urls": []
+      "urls": [],
+      "source_id": "masterwhats-exclusivo",
+      "verification": "exclusivo"
     },
     {
       "id": 18,
-      "timestamp": "2024-02-02T13:49:04-03:00",
+      "timestamp": "2024-02-02T13:49:04",
       "date": "2024-02-02",
       "time": "13:49:04",
       "sender": "Rodrigo Salomão",
@@ -235,11 +272,13 @@
       "type": "text",
       "is_edited": false,
       "attachment": null,
-      "urls": []
+      "urls": [],
+      "source_id": "masterwhats-exclusivo",
+      "verification": "exclusivo"
     },
     {
       "id": 19,
-      "timestamp": "2024-02-02T13:49:20-03:00",
+      "timestamp": "2024-02-02T13:49:20",
       "date": "2024-02-02",
       "time": "13:49:20",
       "sender": "Rodrigo Salomão",
@@ -247,11 +286,13 @@
       "type": "text",
       "is_edited": false,
       "attachment": null,
-      "urls": []
+      "urls": [],
+      "source_id": "masterwhats-exclusivo",
+      "verification": "exclusivo"
     },
     {
       "id": 20,
-      "timestamp": "2024-04-26T19:26:22-03:00",
+      "timestamp": "2024-04-26T19:26:22",
       "date": "2024-04-26",
       "time": "19:26:22",
       "sender": "Rodrigo Salomão",
@@ -259,11 +300,13 @@
       "type": "text",
       "is_edited": false,
       "attachment": null,
-      "urls": []
+      "urls": [],
+      "source_id": "masterwhats-exclusivo",
+      "verification": "exclusivo"
     },
     {
       "id": 21,
-      "timestamp": "2024-04-26T19:27:16-03:00",
+      "timestamp": "2024-04-26T19:27:16",
       "date": "2024-04-26",
       "time": "19:27:16",
       "sender": "DV",
@@ -271,11 +314,13 @@
       "type": "text",
       "is_edited": false,
       "attachment": null,
-      "urls": []
+      "urls": [],
+      "source_id": "masterwhats-exclusivo",
+      "verification": "exclusivo"
     },
     {
       "id": 22,
-      "timestamp": "2024-04-26T19:29:28-03:00",
+      "timestamp": "2024-04-26T19:29:28",
       "date": "2024-04-26",
       "time": "19:29:28",
       "sender": "Rodrigo Salomão",
@@ -283,11 +328,13 @@
       "type": "text",
       "is_edited": false,
       "attachment": null,
-      "urls": []
+      "urls": [],
+      "source_id": "masterwhats-exclusivo",
+      "verification": "exclusivo"
     },
     {
       "id": 23,
-      "timestamp": "2024-04-26T19:35:01-03:00",
+      "timestamp": "2024-04-26T19:35:01",
       "date": "2024-04-26",
       "time": "19:35:01",
       "sender": "DV",
@@ -295,11 +342,13 @@
       "type": "text",
       "is_edited": false,
       "attachment": null,
-      "urls": []
+      "urls": [],
+      "source_id": "masterwhats-exclusivo",
+      "verification": "exclusivo"
     },
     {
       "id": 24,
-      "timestamp": "2024-04-26T19:35:46-03:00",
+      "timestamp": "2024-04-26T19:35:46",
       "date": "2024-04-26",
       "time": "19:35:46",
       "sender": "Rodrigo Salomão",
@@ -307,11 +356,13 @@
       "type": "text",
       "is_edited": false,
       "attachment": null,
-      "urls": []
+      "urls": [],
+      "source_id": "masterwhats-exclusivo",
+      "verification": "exclusivo"
     },
     {
       "id": 25,
-      "timestamp": "2024-04-27T11:18:58-03:00",
+      "timestamp": "2024-04-27T11:18:58",
       "date": "2024-04-27",
       "time": "11:18:58",
       "sender": "Rodrigo Salomão",
@@ -319,11 +370,13 @@
       "type": "contact",
       "is_edited": false,
       "attachment": null,
-      "urls": []
+      "urls": [],
+      "source_id": "masterwhats-exclusivo",
+      "verification": "exclusivo"
     },
     {
       "id": 26,
-      "timestamp": "2024-07-03T08:11:49-03:00",
+      "timestamp": "2024-07-03T08:11:49",
       "date": "2024-07-03",
       "time": "08:11:49",
       "sender": "Rodrigo Salomão",
@@ -332,11 +385,12 @@
       "is_edited": false,
       "attachment": null,
       "urls": [],
-      "notes": "Marcada como destaque na captura."
+      "source_id": "masterwhats-exclusivo",
+      "verification": "exclusivo"
     },
     {
       "id": 27,
-      "timestamp": "2024-07-03T08:12:38-03:00",
+      "timestamp": "2024-07-03T08:12:38",
       "date": "2024-07-03",
       "time": "08:12:38",
       "sender": "Rodrigo Salomão",
@@ -344,11 +398,13 @@
       "type": "text",
       "is_edited": false,
       "attachment": null,
-      "urls": []
+      "urls": [],
+      "source_id": "masterwhats-exclusivo",
+      "verification": "exclusivo"
     },
     {
       "id": 28,
-      "timestamp": "2024-07-03T08:13:49-03:00",
+      "timestamp": "2024-07-03T08:13:49",
       "date": "2024-07-03",
       "time": "08:13:49",
       "sender": "Rodrigo Salomão",
@@ -356,11 +412,13 @@
       "type": "text",
       "is_edited": false,
       "attachment": null,
-      "urls": []
+      "urls": [],
+      "source_id": "masterwhats-exclusivo",
+      "verification": "exclusivo"
     },
     {
       "id": 29,
-      "timestamp": "2024-07-03T11:16:13-03:00",
+      "timestamp": "2024-07-03T11:16:13",
       "date": "2024-07-03",
       "time": "11:16:13",
       "sender": "DV",
@@ -368,11 +426,13 @@
       "type": "text",
       "is_edited": false,
       "attachment": null,
-      "urls": []
+      "urls": [],
+      "source_id": "masterwhats-exclusivo",
+      "verification": "exclusivo"
     },
     {
       "id": 30,
-      "timestamp": "2024-07-03T11:31:48-03:00",
+      "timestamp": "2024-07-03T11:31:48",
       "date": "2024-07-03",
       "time": "11:31:48",
       "sender": "Rodrigo Salomão",
@@ -380,11 +440,13 @@
       "type": "text",
       "is_edited": false,
       "attachment": null,
-      "urls": []
+      "urls": [],
+      "source_id": "masterwhats-exclusivo",
+      "verification": "exclusivo"
     },
     {
       "id": 31,
-      "timestamp": "2024-07-09T09:53:24-03:00",
+      "timestamp": "2024-07-09T09:53:24",
       "date": "2024-07-09",
       "time": "09:53:24",
       "sender": "Rodrigo Salomão",
@@ -392,11 +454,13 @@
       "type": "text",
       "is_edited": false,
       "attachment": null,
-      "urls": []
+      "urls": [],
+      "source_id": "masterwhats-exclusivo",
+      "verification": "exclusivo"
     },
     {
       "id": 32,
-      "timestamp": "2024-07-09T09:53:38-03:00",
+      "timestamp": "2024-07-09T09:53:38",
       "date": "2024-07-09",
       "time": "09:53:38",
       "sender": "DV",
@@ -404,11 +468,13 @@
       "type": "text",
       "is_edited": false,
       "attachment": null,
-      "urls": []
+      "urls": [],
+      "source_id": "masterwhats-exclusivo",
+      "verification": "exclusivo"
     },
     {
       "id": 33,
-      "timestamp": "2024-07-09T09:53:41-03:00",
+      "timestamp": "2024-07-09T09:53:41",
       "date": "2024-07-09",
       "time": "09:53:41",
       "sender": "DV",
@@ -416,11 +482,13 @@
       "type": "text",
       "is_edited": false,
       "attachment": null,
-      "urls": []
+      "urls": [],
+      "source_id": "masterwhats-exclusivo",
+      "verification": "exclusivo"
     },
     {
       "id": 34,
-      "timestamp": "2024-07-09T09:55:43-03:00",
+      "timestamp": "2024-07-09T09:55:43",
       "date": "2024-07-09",
       "time": "09:55:43",
       "sender": "Rodrigo Salomão",
@@ -428,11 +496,13 @@
       "type": "text",
       "is_edited": false,
       "attachment": null,
-      "urls": []
+      "urls": [],
+      "source_id": "masterwhats-exclusivo",
+      "verification": "exclusivo"
     },
     {
       "id": 35,
-      "timestamp": "2024-07-09T09:55:56-03:00",
+      "timestamp": "2024-07-09T09:55:56",
       "date": "2024-07-09",
       "time": "09:55:56",
       "sender": "Rodrigo Salomão",
@@ -440,11 +510,13 @@
       "type": "text",
       "is_edited": false,
       "attachment": null,
-      "urls": []
+      "urls": [],
+      "source_id": "masterwhats-exclusivo",
+      "verification": "exclusivo"
     },
     {
       "id": 36,
-      "timestamp": "2025-03-14T10:52:56-03:00",
+      "timestamp": "2025-03-14T10:52:56",
       "date": "2025-03-14",
       "time": "10:52:56",
       "sender": "Rodrigo Salomão",
@@ -452,11 +524,13 @@
       "type": "text",
       "is_edited": false,
       "attachment": null,
-      "urls": []
+      "urls": [],
+      "source_id": "masterwhats-exclusivo",
+      "verification": "exclusivo"
     },
     {
       "id": 37,
-      "timestamp": "2025-03-18T20:22:58-03:00",
+      "timestamp": "2025-03-18T20:22:58",
       "date": "2025-03-18",
       "time": "20:22:58",
       "sender": "Rodrigo Salomão",
@@ -464,11 +538,13 @@
       "type": "text",
       "is_edited": false,
       "attachment": null,
-      "urls": []
+      "urls": [],
+      "source_id": "masterwhats-exclusivo",
+      "verification": "exclusivo"
     },
     {
       "id": 38,
-      "timestamp": "2025-03-18T20:43:28-03:00",
+      "timestamp": "2025-03-18T20:43:28",
       "date": "2025-03-18",
       "time": "20:43:28",
       "sender": "DV",
@@ -476,11 +552,13 @@
       "type": "text",
       "is_edited": false,
       "attachment": null,
-      "urls": []
+      "urls": [],
+      "source_id": "masterwhats-exclusivo",
+      "verification": "exclusivo"
     },
     {
       "id": 39,
-      "timestamp": "2025-03-18T21:46:36-03:00",
+      "timestamp": "2025-03-18T21:46:36",
       "date": "2025-03-18",
       "time": "21:46:36",
       "sender": "Rodrigo Salomão",
@@ -488,11 +566,13 @@
       "type": "text",
       "is_edited": false,
       "attachment": null,
-      "urls": []
+      "urls": [],
+      "source_id": "masterwhats-exclusivo",
+      "verification": "exclusivo"
     },
     {
       "id": 40,
-      "timestamp": "2025-03-18T21:50:29-03:00",
+      "timestamp": "2025-03-18T21:50:29",
       "date": "2025-03-18",
       "time": "21:50:29",
       "sender": "Rodrigo Salomão",
@@ -500,11 +580,13 @@
       "type": "text",
       "is_edited": false,
       "attachment": null,
-      "urls": []
+      "urls": [],
+      "source_id": "masterwhats-exclusivo",
+      "verification": "exclusivo"
     },
     {
       "id": 41,
-      "timestamp": "2025-11-04T17:13:07-03:00",
+      "timestamp": "2025-11-04T17:13:07",
       "date": "2025-11-04",
       "time": "17:13:07",
       "sender": "Rodrigo Salomão",
@@ -513,11 +595,13 @@
       "is_edited": false,
       "attachment": "_ 190000019368 - eproc - _.pdf",
       "urls": [],
-      "forwarded": true
+      "forwarded": true,
+      "source_id": "masterwhats-exclusivo",
+      "verification": "exclusivo"
     },
     {
       "id": 42,
-      "timestamp": "2025-11-04T17:13:33-03:00",
+      "timestamp": "2025-11-04T17:13:33",
       "date": "2025-11-04",
       "time": "17:13:33",
       "sender": "Rodrigo Salomão",
@@ -525,11 +609,13 @@
       "type": "text",
       "is_edited": false,
       "attachment": null,
-      "urls": []
+      "urls": [],
+      "source_id": "masterwhats-exclusivo",
+      "verification": "exclusivo"
     },
     {
       "id": 43,
-      "timestamp": "2025-11-04T17:19:43-03:00",
+      "timestamp": "2025-11-04T17:19:43",
       "date": "2025-11-04",
       "time": "17:19:43",
       "sender": "Rodrigo Salomão",
@@ -537,11 +623,13 @@
       "type": "text",
       "is_edited": false,
       "attachment": null,
-      "urls": []
+      "urls": [],
+      "source_id": "masterwhats-exclusivo",
+      "verification": "exclusivo"
     },
     {
       "id": 44,
-      "timestamp": "2025-11-04T17:24:29-03:00",
+      "timestamp": "2025-11-04T17:24:29",
       "date": "2025-11-04",
       "time": "17:24:29",
       "sender": "DV",
@@ -549,11 +637,13 @@
       "type": "text",
       "is_edited": false,
       "attachment": null,
-      "urls": []
+      "urls": [],
+      "source_id": "masterwhats-exclusivo",
+      "verification": "exclusivo"
     },
     {
       "id": 45,
-      "timestamp": "2025-11-04T17:24:31-03:00",
+      "timestamp": "2025-11-04T17:24:31",
       "date": "2025-11-04",
       "time": "17:24:31",
       "sender": "DV",
@@ -561,7 +651,9 @@
       "type": "text",
       "is_edited": false,
       "attachment": null,
-      "urls": []
+      "urls": [],
+      "source_id": "masterwhats-exclusivo",
+      "verification": "exclusivo"
     }
   ],
   "index": {

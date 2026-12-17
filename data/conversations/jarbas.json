@@ -4,22 +4,22 @@
       "DV",
       "Jarbas"
     ],
-    "saved_as": "jarbas",
+    "saved_as": null,
     "phone": null,
     "date_range": {
       "start": "2025-05-24",
       "end": "2025-05-24"
     },
     "total_messages": 3,
-    "sources": [
-      "Capturas de tela do usuário — WhatsApp Chat - Jarbas (24/05/2025)"
-    ],
-    "note": "Conversa entre DV e contato salvo como 'Jarbas'. Número redatado nas capturas. Três mensagens visíveis em 24/05/2025: convite ao lançamento do Instituto Iter em BH e convite especial individual para evento em MG no dia 02/06/2025."
+    "source": "Material obtido pelo MasterWhats",
+    "source_id": "masterwhats-exclusivo",
+    "verification": "exclusivo",
+    "note": "Conversa entre DV e contato salvo como 'Jarbas'. Três mensagens visíveis em 24/05/2025: convite ao lançamento do Instituto Iter em BH e convite especial individual para evento em MG no dia 02/06/2025."
   },
   "messages": [
     {
       "id": 1,
-      "timestamp": "2025-05-24T10:49:21-03:00",
+      "timestamp": "2025-05-24T10:49:21",
       "date": "2025-05-24",
       "time": "10:49:21",
       "sender": "Jarbas",
@@ -28,14 +28,13 @@
       "is_edited": false,
       "attachment": null,
       "urls": [],
-      "forwarded": false,
-      "quoted": null,
-      "source_ref": "Captura de tela do usuário (imagem 2 — 24/05/2025)",
-      "notes": "Convite ao lançamento do Instituto Iter em BH. Texto parcialmente truncado na captura; transcrito conforme visível."
+      "note": "Convite ao lançamento do Instituto Iter em BH. Transcrito em parte.",
+      "source_id": "masterwhats-exclusivo",
+      "verification": "exclusivo"
     },
     {
       "id": 2,
-      "timestamp": "2025-05-24T10:49:36-03:00",
+      "timestamp": "2025-05-24T10:49:36",
       "date": "2025-05-24",
       "time": "10:49:36",
       "sender": "Jarbas",
@@ -43,15 +42,16 @@
       "type": "text",
       "is_edited": false,
       "attachment": null,
-      "urls": ["http://bit.ly/3S5Uxs5"],
-      "forwarded": false,
-      "quoted": null,
-      "source_ref": "Capturas de tela do usuário (imagens 1 e 3 — 24/05/2025)",
-      "notes": "Convite especial individual para evento do Instituto Iter em MG em 02/06/2025. Texto idêntico nas imagens 1 e 3."
+      "urls": [
+        "http://bit.ly/3S5Uxs5"
+      ],
+      "note": "Convite especial individual para evento do Instituto Iter em MG em 02/06/2025.",
+      "source_id": "masterwhats-exclusivo",
+      "verification": "exclusivo"
     },
     {
       "id": 3,
-      "timestamp": "2025-05-24T10:49:39-03:00",
+      "timestamp": "2025-05-24T10:49:39",
       "date": "2025-05-24",
       "time": "10:49:39",
       "sender": "Jarbas",
@@ -60,10 +60,9 @@
       "is_edited": false,
       "attachment": null,
       "urls": [],
-      "forwarded": false,
-      "quoted": null,
-      "source_ref": "Captura de tela do usuário (imagem 3 — 24/05/2025)",
-      "notes": "Imagem enviada logo após o convite especial; conteúdo não visível na captura (ícone roxo de câmera)."
+      "note": "Imagem enviada logo após o convite especial; conteúdo não transcrito (ícone roxo de câmera).",
+      "source_id": "masterwhats-exclusivo",
+      "verification": "exclusivo"
     }
   ],
   "index": {
